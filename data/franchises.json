@@ -1,0 +1,675 @@
+[
+  {
+    "id": "bleach",
+    "name": "Bleach",
+    "category": "Anime",
+    "tagline": "Cross into the Soul Society.",
+    "description": "Soul Reapers, stolen powers, and the bonds that bridge two worlds.",
+    "accent": "#ff883d",
+    "logo": "/assets/anime/bleach-logo.png",
+    "cover": "/assets/anime/bleach-cover.jpg",
+    "sourceUrl": "https://bleach-anime.com/en/",
+    "characters": [
+      {
+        "id": "bleach-ichigo-kurosaki",
+        "name": "Ichigo Kurosaki",
+        "image": "/assets/anime/bleach-ichigo-kurosaki.png",
+        "description": "A teenager with Soul Reaper powers who wields Zangetsu to protect his friends and the living world.",
+        "franchise": "Bleach",
+        "section": "Substitute Soul Reaper",
+        "sourceUrl": "https://bleach-anime.com/en/character/",
+        "imageSource": "https://bleach-anime.com/assets/img/character/chara_01.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bleach-rukia-kuchiki",
+        "name": "Rukia Kuchiki",
+        "image": "/assets/anime/bleach-rukia-kuchiki.png",
+        "description": "The Soul Reaper who brings Ichigo into her world. Her icy Zanpakuto is Sode no Shirayuki.",
+        "franchise": "Bleach",
+        "section": "Soul Society",
+        "sourceUrl": "https://bleach-anime.com/en/character/",
+        "imageSource": "https://bleach-anime.com/assets/img/character/chara_20.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bleach-byakuya-kuchiki",
+        "name": "Byakuya Kuchiki",
+        "image": "/assets/anime/bleach-byakuya-kuchiki.png",
+        "description": "The disciplined captain of Squad 6 and head of the Kuchiki clan, wielder of the petal-like blades of Senbonzakura.",
+        "franchise": "Bleach",
+        "section": "Soul Society",
+        "sourceUrl": "https://bleach-anime.com/en/character/",
+        "imageSource": "https://bleach-anime.com/assets/img/character/chara_11.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bleach-renji-abarai",
+        "name": "Renji Abarai",
+        "image": "/assets/anime/bleach-renji-abarai.png",
+        "description": "Squad 6 lieutenant and Rukia’s childhood friend, known for his fierce resolve and the transforming blade Zabimaru.",
+        "franchise": "Bleach",
+        "section": "Soul Society",
+        "sourceUrl": "https://bleach-anime.com/en/character/",
+        "imageSource": "https://bleach-anime.com/assets/img/character/chara_12.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bleach-orihime-inoue",
+        "name": "Orihime Inoue",
+        "image": "/assets/anime/bleach-orihime-inoue.png",
+        "description": "Ichigo’s compassionate friend whose extraordinary spiritual abilities shield allies and reject injuries.",
+        "franchise": "Bleach",
+        "section": "Karakura Town",
+        "sourceUrl": "https://bleach-anime.com/en/character/",
+        "imageSource": "https://bleach-anime.com/assets/img/character/chara_03.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bleach-toshiro-hitsugaya",
+        "name": "Toshiro Hitsugaya",
+        "image": "/assets/anime/bleach-toshiro-hitsugaya.png",
+        "description": "A prodigious Squad 10 captain who commands ice and water through his dragon-like Zanpakuto, Hyorinmaru.",
+        "franchise": "Bleach",
+        "section": "Soul Society",
+        "sourceUrl": "https://bleach-anime.com/en/character/",
+        "imageSource": "https://bleach-anime.com/assets/img/character/chara_16.png",
+        "imageFit": "contain"
+      }
+    ],
+    "logoSource": "https://bleach-anime.com/en/assets/img/common/logo.png",
+    "coverSource": "https://bleach-anime.com/assets/img/top/main_10.jpg",
+    "coverPosition": "center 32%"
+  },
+  {
+    "id": "naruto",
+    "name": "Naruto",
+    "category": "Anime",
+    "tagline": "Find your ninja way.",
+    "description": "Rivals, legends, and the unbreakable will of the Hidden Leaf.",
+    "accent": "#ffa84a",
+    "logo": "/assets/anime/naruto-logo.webp",
+    "cover": "/assets/anime/naruto-cover.webp",
+    "sourceUrl": "https://naruto-official.com/en/anime/naruto1",
+    "characters": [
+      {
+        "id": "naruto-naruto-uzumaki",
+        "name": "Naruto Uzumaki",
+        "image": "/assets/anime/naruto-naruto-uzumaki.png",
+        "description": "An energetic Hidden Leaf ninja with the Nine-Tails sealed inside him, determined to earn recognition and become Hokage.",
+        "franchise": "Naruto",
+        "section": "Hidden Leaf Village",
+        "sourceUrl": "https://naruto-game-sc.bn-ent.net/character/detail.php?c=chara002",
+        "imageSource": "https://naruto-game-sc.bn-ent.net/images/character/detail/chara002/ill.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "naruto-sasuke-uchiha",
+        "name": "Sasuke Uchiha",
+        "image": "/assets/anime/naruto-sasuke-uchiha.png",
+        "description": "A gifted Uchiha survivor and Naruto’s rival, driven by the secrets of his family and the power of the Sharingan.",
+        "franchise": "Naruto",
+        "section": "Uchiha Clan",
+        "sourceUrl": "https://naruto-game-sc.bn-ent.net/character/detail.php?c=chara009",
+        "imageSource": "https://naruto-game-sc.bn-ent.net/images/character/detail/chara009/ill.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "naruto-sakura-haruno",
+        "name": "Sakura Haruno",
+        "image": "/assets/anime/naruto-sakura-haruno.png",
+        "description": "Team 7’s determined medical ninja, combining precise chakra control with formidable strength learned from Tsunade.",
+        "franchise": "Naruto",
+        "section": "Team 7",
+        "sourceUrl": "https://naruto-game-sc.bn-ent.net/character/detail.php?c=chara017",
+        "imageSource": "https://naruto-game-sc.bn-ent.net/images/character/detail/chara017/ill.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "naruto-kakashi-hatake",
+        "name": "Kakashi Hatake",
+        "image": "/assets/anime/naruto-kakashi-hatake.png",
+        "description": "The masked leader of Team 7, a brilliant strategist famous as the Copy Ninja for his Sharingan and vast arsenal of jutsu.",
+        "franchise": "Naruto",
+        "section": "Team 7",
+        "sourceUrl": "https://naruto-game-sc.bn-ent.net/character/detail.php?c=chara024",
+        "imageSource": "https://naruto-game-sc.bn-ent.net/images/character/detail/chara024/ill.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "naruto-itachi-uchiha",
+        "name": "Itachi Uchiha",
+        "image": "/assets/anime/naruto-itachi-uchiha.png",
+        "description": "Sasuke’s enigmatic older brother and an Akatsuki member whose quiet composure conceals a complicated past.",
+        "franchise": "Naruto",
+        "section": "Akatsuki",
+        "sourceUrl": "https://naruto-game-sc.bn-ent.net/character/detail.php?c=chara079",
+        "imageSource": "https://naruto-game-sc.bn-ent.net/images/character/detail/chara079/ill.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "naruto-hinata-hyuga",
+        "name": "Hinata Hyuga",
+        "image": "/assets/anime/naruto-hinata-hyuga.png",
+        "description": "A kind, tenacious Hyuga kunoichi who uses the Byakugan and Gentle Fist while finding the courage to follow her own path.",
+        "franchise": "Naruto",
+        "section": "Hyuga Clan",
+        "sourceUrl": "https://naruto-game-sc.bn-ent.net/character/detail.php?c=chara038",
+        "imageSource": "https://naruto-game-sc.bn-ent.net/images/character/detail/chara038/ill.png",
+        "imageFit": "contain"
+      }
+    ],
+    "logoSource": "https://naruto-official.com/anime/series/naruto1_logo.webp",
+    "coverSource": "https://naruto-official.com/anime/series/naruto1_visual.webp",
+    "coverPosition": "center 32%"
+  },
+  {
+    "id": "breaking-bad",
+    "name": "Breaking Bad / Better Call Saul",
+    "category": "TV & Film",
+    "tagline": "Chemistry. Consequences.",
+    "description": "Enter Albuquerque, where brilliant minds make dangerous choices.",
+    "accent": "#a4d35a",
+    "logo": "/assets/screen/bb-logo.svg",
+    "cover": "/assets/screen/bb-cover.jpg",
+    "sourceUrl": "https://www.sonypicturesmuseum.com/collection/795/breaking-bad",
+    "characters": [
+      {
+        "id": "bb-walter-white",
+        "name": "Walter White",
+        "image": "/assets/screen/bb-walter-white.jpg",
+        "description": "A chemistry teacher whose brilliance and pride propel his transformation into the criminal Heisenberg.",
+        "franchise": "Breaking Bad / Better Call Saul",
+        "section": "Breaking Bad",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/0/2404.jpg"
+      },
+      {
+        "id": "bb-jesse-pinkman",
+        "name": "Jesse Pinkman",
+        "image": "/assets/screen/bb-jesse-pinkman.jpg",
+        "description": "Walter's former student and reluctant partner, struggling to hold on to his conscience in a brutal world.",
+        "franchise": "Breaking Bad / Better Call Saul",
+        "section": "Breaking Bad",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/0/2408.jpg"
+      },
+      {
+        "id": "bb-saul-goodman",
+        "name": "Saul Goodman",
+        "image": "/assets/screen/bb-saul-goodman.jpg",
+        "description": "Jimmy McGill reinvents himself as Albuquerque's flamboyant criminal lawyer, Saul Goodman.",
+        "franchise": "Breaking Bad / Better Call Saul",
+        "section": "Better Call Saul",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/45/113922.jpg"
+      },
+      {
+        "id": "bb-kim-wexler",
+        "name": "Kim Wexler",
+        "image": "/assets/screen/bb-kim-wexler.jpg",
+        "description": "A fiercely capable attorney whose loyalty to Jimmy pulls her between professional ambition and risky schemes.",
+        "franchise": "Breaking Bad / Better Call Saul",
+        "section": "Better Call Saul",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/45/113923.jpg"
+      },
+      {
+        "id": "bb-gus-fring",
+        "name": "Gus Fring",
+        "image": "/assets/screen/bb-gus-fring.jpg",
+        "description": "The composed owner of Los Pollos Hermanos conceals a meticulous and ruthless criminal operation.",
+        "franchise": "Breaking Bad / Better Call Saul",
+        "section": "Breaking Bad / Better Call Saul",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/107/269599.jpg"
+      },
+      {
+        "id": "bb-mike-ehrmantraut",
+        "name": "Mike Ehrmantraut",
+        "image": "/assets/screen/bb-mike-ehrmantraut.jpg",
+        "description": "A former police officer turned fixer, known for his quiet precision and unwavering devotion to his granddaughter.",
+        "franchise": "Breaking Bad / Better Call Saul",
+        "section": "Breaking Bad / Better Call Saul",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/45/113921.jpg"
+      }
+    ],
+    "secondaryLogo": "/assets/screen/bcs-logo.svg"
+  },
+  {
+    "id": "game-of-thrones",
+    "name": "Game of Thrones",
+    "category": "TV & Film",
+    "tagline": "Every throne has a price.",
+    "description": "Noble houses, ancient magic, and the struggle for the Seven Kingdoms.",
+    "accent": "#8bb8d7",
+    "logo": "/assets/screen/got-logo-clean.png",
+    "cover": "/assets/screen/got-cover-alt.jpg",
+    "sourceUrl": "https://www.hbo.com/game-of-thrones",
+    "characters": [
+      {
+        "id": "got-jon-snow",
+        "name": "Jon Snow",
+        "image": "/assets/screen/got-jon-snow.jpg",
+        "description": "Raised at Winterfell, Jon finds his purpose on the Wall, where duty and identity collide.",
+        "franchise": "Game of Thrones",
+        "section": "House Stark",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/63/158800.jpg"
+      },
+      {
+        "id": "got-daenerys-targaryen",
+        "name": "Daenerys Targaryen",
+        "image": "/assets/screen/got-daenerys-targaryen.jpg",
+        "description": "An exiled Targaryen princess who grows into the Mother of Dragons and a contender for the Iron Throne.",
+        "franchise": "Game of Thrones",
+        "section": "House Targaryen",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/567/1418483.jpg"
+      },
+      {
+        "id": "got-tyrion-lannister",
+        "name": "Tyrion Lannister",
+        "image": "/assets/screen/got-tyrion-lannister.jpg",
+        "description": "A sharp-witted strategist who survives the politics of Westeros with intelligence, humour, and unlikely alliances.",
+        "franchise": "Game of Thrones",
+        "section": "House Lannister",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519071.jpg"
+      },
+      {
+        "id": "got-arya-stark",
+        "name": "Arya Stark",
+        "image": "/assets/screen/got-arya-stark.jpg",
+        "description": "An independent Stark daughter whose journey transforms her into a resourceful and formidable survivor.",
+        "franchise": "Game of Thrones",
+        "section": "House Stark",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519122.jpg"
+      },
+      {
+        "id": "got-sansa-stark",
+        "name": "Sansa Stark",
+        "image": "/assets/screen/got-sansa-stark.jpg",
+        "description": "A daughter of Winterfell who learns to navigate ruthless courts and protect the people of the North.",
+        "franchise": "Game of Thrones",
+        "section": "House Stark",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519103.jpg"
+      },
+      {
+        "id": "got-cersei-lannister",
+        "name": "Cersei Lannister",
+        "image": "/assets/screen/got-cersei-lannister.jpg",
+        "description": "A calculating queen determined to protect her children and preserve her family's power at any cost.",
+        "franchise": "Game of Thrones",
+        "section": "House Lannister",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519051.jpg"
+      }
+    ]
+  },
+  {
+    "id": "marvel",
+    "name": "Marvel",
+    "category": "Comics & Cinema",
+    "tagline": "A universe of extraordinary.",
+    "description": "Earth’s mightiest heroes, cosmic adventures, and the people behind the masks.",
+    "accent": "#ff405e",
+    "sourceUrl": "https://www.marvel.com/",
+    "logo": "/assets/heroes/marvel-logo.svg",
+    "cover": "/assets/heroes/marvel-cover.jpg",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Marvel_Logo.svg",
+    "coverSourceUrl": "https://movies.disney.com/avengers-endgame",
+    "characters": [
+      {
+        "id": "marvel-spider-man",
+        "name": "Spider-Man",
+        "image": "/assets/heroes/marvel-spider-man.jpg",
+        "description": "Peter Parker balances everyday life with protecting New York, armed with spider-like abilities and a quick wit.",
+        "franchise": "Marvel",
+        "section": "Spider-Verse",
+        "sourceUrl": "https://akabab.github.io/superhero-api/api/id/620.json",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/620-spider-man.jpg"
+      },
+      {
+        "id": "marvel-iron-man",
+        "name": "Iron Man",
+        "image": "/assets/heroes/marvel-iron-man.jpg",
+        "description": "Inventor Tony Stark turns his engineering genius into an advanced suit of armour and a mission to protect the world.",
+        "franchise": "Marvel",
+        "section": "Avengers",
+        "sourceUrl": "https://akabab.github.io/superhero-api/api/id/346.json",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/346-iron-man.jpg"
+      },
+      {
+        "id": "marvel-captain-america",
+        "name": "Captain America",
+        "image": "/assets/heroes/marvel-captain-america.jpg",
+        "description": "Steve Rogers is a principled super-soldier whose courage and iconic shield make him a leader of the Avengers.",
+        "franchise": "Marvel",
+        "section": "Avengers",
+        "sourceUrl": "https://akabab.github.io/superhero-api/api/id/149.json",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/149-captain-america.jpg"
+      },
+      {
+        "id": "marvel-thor",
+        "name": "Thor",
+        "image": "/assets/heroes/marvel-thor.jpg",
+        "description": "The Asgardian god of thunder wields enchanted weapons and immense strength in defence of the Nine Realms.",
+        "franchise": "Marvel",
+        "section": "Asgard",
+        "sourceUrl": "https://akabab.github.io/superhero-api/api/id/659.json",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/659-thor.jpg"
+      },
+      {
+        "id": "marvel-black-widow",
+        "name": "Black Widow",
+        "image": "/assets/heroes/marvel-black-widow.jpg",
+        "description": "Natasha Romanoff is an elite spy and Avenger who relies on exceptional skill, resolve, and tactical intelligence.",
+        "franchise": "Marvel",
+        "section": "Avengers",
+        "sourceUrl": "https://akabab.github.io/superhero-api/api/id/107.json",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/107-black-widow.jpg"
+      },
+      {
+        "id": "marvel-loki",
+        "name": "Loki",
+        "image": "/assets/heroes/marvel-loki.jpg",
+        "description": "Asgard’s god of mischief is a gifted sorcerer whose schemes blur the line between adversary and ally.",
+        "franchise": "Marvel",
+        "section": "Asgard",
+        "sourceUrl": "https://akabab.github.io/superhero-api/api/id/414.json",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/414-loki.jpg"
+      }
+    ]
+  },
+  {
+    "id": "dc",
+    "name": "DC",
+    "category": "Comics & Cinema",
+    "tagline": "Icons. Legends. Heroes.",
+    "description": "From the rooftops of Gotham to the skies above Metropolis, legends rise.",
+    "accent": "#3bafff",
+    "sourceUrl": "https://www.dc.com/",
+    "logo": "/assets/heroes/dc-logo.svg",
+    "cover": "/assets/heroes/dc-cover.jpg",
+    "logoSourceUrl": "https://www.dc.com/characters/batman",
+    "coverSourceUrl": "https://www.dc.com/characters/batman",
+    "characters": [
+      {
+        "id": "dc-batman",
+        "name": "Batman",
+        "image": "/assets/heroes/dc-batman.jpg",
+        "description": "Bruce Wayne protects Gotham City through detective work, relentless training, and a formidable arsenal of technology.",
+        "franchise": "DC",
+        "section": "Gotham City",
+        "sourceUrl": "https://www.dc.com/characters/batman",
+        "imageSourceUrl": "https://static.dc.com/dc/files/default_images/Char_Thumb_Batman_20190116_5c3fc4b40fae42.85141247.jpg"
+      },
+      {
+        "id": "dc-superman",
+        "name": "Superman",
+        "image": "/assets/heroes/dc-superman.jpg",
+        "description": "Raised as Clark Kent, the last son of Krypton uses his extraordinary powers to stand for hope and protect Earth.",
+        "franchise": "DC",
+        "section": "Metropolis",
+        "sourceUrl": "https://www.dc.com/characters/superman",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/644-superman.jpg"
+      },
+      {
+        "id": "dc-wonder-woman",
+        "name": "Wonder Woman",
+        "image": "/assets/heroes/dc-wonder-woman.jpg",
+        "description": "Diana of Themyscira is an Amazon warrior and champion of peace, truth, and compassion.",
+        "franchise": "DC",
+        "section": "Themyscira",
+        "sourceUrl": "https://www.dc.com/characters/wonder-woman",
+        "imageSourceUrl": "https://static.dc.com/dc/files/default_images/Char_Thumb_WonderWoman_20190116_5c3fc6aa51d064.76155401.jpg"
+      },
+      {
+        "id": "dc-the-flash",
+        "name": "The Flash",
+        "image": "/assets/heroes/dc-the-flash.jpg",
+        "description": "Barry Allen draws on the Speed Force to become the fastest man alive and defend Central City.",
+        "franchise": "DC",
+        "section": "Central City",
+        "sourceUrl": "https://www.dc.com/characters/the-flash",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/263-flash.jpg"
+      },
+      {
+        "id": "dc-the-joker",
+        "name": "The Joker",
+        "image": "/assets/heroes/dc-the-joker.jpg",
+        "description": "Gotham’s unpredictable criminal mastermind challenges Batman with theatrical schemes and a taste for chaos.",
+        "franchise": "DC",
+        "section": "Gotham City",
+        "sourceUrl": "https://www.dc.com/characters/the-joker",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/370-joker.jpg"
+      },
+      {
+        "id": "dc-harley-quinn",
+        "name": "Harley Quinn",
+        "image": "/assets/heroes/dc-harley-quinn.jpg",
+        "description": "Harleen Quinzel is a former psychiatrist turned unpredictable antihero, known for her acrobatics and rebellious streak.",
+        "franchise": "DC",
+        "section": "Gotham City",
+        "sourceUrl": "https://www.dc.com/characters/harley-quinn",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/309-harley-quinn.jpg"
+      }
+    ]
+  },
+  {
+    "id": "star-wars",
+    "name": "Star Wars",
+    "category": "TV & Film",
+    "tagline": "A galaxy far, far away.",
+    "description": "Jedi, rebels, and the dark side. Find your place in a galaxy of legends.",
+    "accent": "#f9c55b",
+    "sourceUrl": "https://www.starwars.com/",
+    "logo": "/assets/heroes/star-wars-logo.png",
+    "cover": "/assets/heroes/star-wars-cover.jpg",
+    "logoSourceUrl": "https://www.starwars.com/",
+    "coverSourceUrl": "https://www.starwars.com/films/star-wars-episode-iv-a-new-hope",
+    "characters": [
+      {
+        "id": "star-wars-luke-skywalker",
+        "name": "Luke Skywalker",
+        "image": "/assets/heroes/star-wars-luke-skywalker.jpg",
+        "description": "A farmboy from Tatooine becomes a Jedi Knight and a central figure in the struggle against the Galactic Empire.",
+        "franchise": "Star Wars",
+        "section": "Rebel Alliance",
+        "sourceUrl": "https://www.starwars.com/databank/luke-skywalker",
+        "imageSourceUrl": "https://lumiere-a.akamaihd.net/v1/images/luke-skywalker-main_7ffe21c7.jpeg?width=900"
+      },
+      {
+        "id": "star-wars-darth-vader",
+        "name": "Darth Vader",
+        "image": "/assets/heroes/star-wars-darth-vader.jpg",
+        "description": "Once the Jedi Anakin Skywalker, this formidable Sith Lord serves as the Empire’s feared enforcer.",
+        "franchise": "Star Wars",
+        "section": "Galactic Empire",
+        "sourceUrl": "https://www.starwars.com/databank/darth-vader",
+        "imageSourceUrl": "https://lumiere-a.akamaihd.net/v1/images/darth-vader-take-her-away_f83d039f.jpeg?width=900"
+      },
+      {
+        "id": "star-wars-leia-organa",
+        "name": "Leia Organa",
+        "image": "/assets/heroes/star-wars-leia-organa.jpg",
+        "description": "A courageous leader and skilled diplomat, Leia dedicates her life to resisting tyranny across the galaxy.",
+        "franchise": "Star Wars",
+        "section": "Rebel Alliance",
+        "sourceUrl": "https://www.starwars.com/databank/leia-organa",
+        "imageSourceUrl": "https://lumiere-a.akamaihd.net/v1/images/leia-organa-main_9af6ff81.jpeg?width=900"
+      },
+      {
+        "id": "star-wars-han-solo",
+        "name": "Han Solo",
+        "image": "/assets/heroes/star-wars-han-solo.jpg",
+        "description": "The Millennium Falcon’s daring captain is a resourceful smuggler whose loyalty helps turn the tide for the Rebellion.",
+        "franchise": "Star Wars",
+        "section": "Rebel Alliance",
+        "sourceUrl": "https://www.starwars.com/databank/han-solo",
+        "imageSourceUrl": "https://lumiere-a.akamaihd.net/v1/images/han-solo-main_a4c8ff79.jpeg?width=900"
+      },
+      {
+        "id": "star-wars-obi-wan-kenobi",
+        "name": "Obi-Wan Kenobi",
+        "image": "/assets/heroes/star-wars-obi-wan-kenobi.jpg",
+        "description": "A disciplined Jedi Master, Obi-Wan mentors Anakin and Luke Skywalker while upholding the ideals of the Jedi.",
+        "franchise": "Star Wars",
+        "section": "Jedi Order",
+        "sourceUrl": "https://www.starwars.com/databank/obi-wan-kenobi",
+        "imageSourceUrl": "https://lumiere-a.akamaihd.net/v1/images/obi-wan-kenobi-main_3286c63c.jpeg?width=900"
+      },
+      {
+        "id": "star-wars-yoda",
+        "name": "Yoda",
+        "image": "/assets/heroes/star-wars-yoda.jpg",
+        "description": "A wise and powerful Jedi Master who trains generations of Jedi in the ways of the Force.",
+        "franchise": "Star Wars",
+        "section": "Jedi Order",
+        "sourceUrl": "https://www.starwars.com/databank/yoda",
+        "imageSourceUrl": "https://lumiere-a.akamaihd.net/v1/images/Yoda-Retina_2a7ecc26.jpeg?width=900"
+      }
+    ]
+  },
+  {
+    "id": "lord-of-the-rings",
+    "name": "Lord of the Rings",
+    "category": "TV & Film",
+    "tagline": "One journey. A fellowship forever.",
+    "description": "Journey across Middle-earth with its unlikely heroes and enduring legends.",
+    "accent": "#d6ba77",
+    "logo": "/assets/screen/lotr-logo.svg",
+    "cover": "/assets/screen/lotr-cover.jpg",
+    "sourceUrl": "https://www.lordoftherings.net/",
+    "characters": [
+      {
+        "id": "lotr-frodo-baggins",
+        "name": "Frodo Baggins",
+        "image": "/assets/screen/lotr-frodo-baggins-portrait.jpg",
+        "description": "A hobbit of the Shire entrusted with carrying the One Ring on a seemingly impossible journey to Mordor.",
+        "franchise": "Lord of the Rings",
+        "section": "The Fellowship",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Frodo_Baggins"
+      },
+      {
+        "id": "lotr-gandalf",
+        "name": "Gandalf",
+        "image": "/assets/screen/lotr-gandalf-portrait.jpg",
+        "description": "A wandering wizard who guides the Fellowship and rallies Middle-earth against the growing shadow.",
+        "franchise": "Lord of the Rings",
+        "section": "The Fellowship",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gandalf"
+      },
+      {
+        "id": "lotr-aragorn",
+        "name": "Aragorn",
+        "image": "/assets/screen/lotr-aragorn-portrait.jpg",
+        "description": "A ranger called Strider, carrying both a warrior's resolve and the legacy of the kings of Gondor.",
+        "franchise": "Lord of the Rings",
+        "section": "The Fellowship",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Aragorn"
+      },
+      {
+        "id": "lotr-legolas",
+        "name": "Legolas",
+        "image": "/assets/screen/lotr-legolas-portrait.jpg",
+        "description": "An elven archer from the Woodland Realm whose keen senses and skill serve the Fellowship.",
+        "franchise": "Lord of the Rings",
+        "section": "The Fellowship",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Legolas"
+      },
+      {
+        "id": "lotr-samwise-gamgee",
+        "name": "Samwise Gamgee",
+        "image": "/assets/screen/lotr-samwise-gamgee-portrait.jpg",
+        "description": "Frodo's steadfast friend and gardener, whose courage and kindness make him the heart of the journey.",
+        "franchise": "Lord of the Rings",
+        "section": "The Fellowship",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Samwise_Gamgee"
+      },
+      {
+        "id": "lotr-gollum",
+        "name": "Gollum",
+        "image": "/assets/screen/lotr-gollum-portrait.jpg",
+        "description": "Once known as Sméagol, this tormented creature remains bound to the Ring he calls his precious.",
+        "franchise": "Lord of the Rings",
+        "section": "Middle-earth",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gollum"
+      }
+    ]
+  },
+  {
+    "id": "bungo-stray-dogs",
+    "name": "Bungo Stray Dogs",
+    "category": "Anime",
+    "tagline": "Every ability tells a story.",
+    "description": "Literary legends become extraordinary detectives and dangerous rivals.",
+    "accent": "#dcb57c",
+    "logo": "/assets/anime/bungo-logo.svg",
+    "cover": "/assets/anime/bungo-cover.jpg",
+    "sourceUrl": "https://bungo-stray-dogs.jp/",
+    "characters": [
+      {
+        "id": "bungo-atsushi-nakajima",
+        "name": "Atsushi Nakajima",
+        "image": "/assets/anime/bungo-atsushi-nakajima.png",
+        "description": "A compassionate newcomer to the Armed Detective Agency whose Beast Beneath the Moonlight ability transforms him into a white tiger.",
+        "franchise": "Bungo Stray Dogs",
+        "section": "Armed Detective Agency",
+        "sourceUrl": "https://bungo-stray-dogs.jp/character/?character=nakajima-atsushi",
+        "imageSource": "https://bungo-stray-dogs.jp/images/character/nakajima-atsushi/body-4z8bqcvr2rrn.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bungo-osamu-dazai",
+        "name": "Osamu Dazai",
+        "image": "/assets/anime/bungo-osamu-dazai.png",
+        "description": "An elusive Agency detective and former Port Mafia executive whose No Longer Human ability nullifies other supernatural powers.",
+        "franchise": "Bungo Stray Dogs",
+        "section": "Armed Detective Agency",
+        "sourceUrl": "https://bungo-stray-dogs.jp/character/?character=dazai-osamu",
+        "imageSource": "https://bungo-stray-dogs.jp/images/character/dazai-osamu/body-yp8iru9uiuzx.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bungo-chuya-nakahara",
+        "name": "Chuya Nakahara",
+        "image": "/assets/anime/bungo-chuya-nakahara.png",
+        "description": "A formidable Port Mafia executive who manipulates gravity through Upon the Tainted Sorrow and shares a turbulent history with Dazai.",
+        "franchise": "Bungo Stray Dogs",
+        "section": "Port Mafia",
+        "sourceUrl": "https://bungo-stray-dogs.jp/character/?character=nakahara-chuya",
+        "imageSource": "https://bungo-stray-dogs.jp/images/character/nakahara-chuya/body-dpcsigw763qd.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bungo-ryunosuke-akutagawa",
+        "name": "Ryunosuke Akutagawa",
+        "image": "/assets/anime/bungo-ryunosuke-akutagawa.png",
+        "description": "A ruthless Port Mafia fighter who shapes his coat into the destructive, shadow-like beast Rashomon.",
+        "franchise": "Bungo Stray Dogs",
+        "section": "Port Mafia",
+        "sourceUrl": "https://bungo-stray-dogs.jp/character/?character=akutagawa-ryunosuke",
+        "imageSource": "https://bungo-stray-dogs.jp/images/character/akutagawa-ryunosuke/body-h32bu5zhwzxw.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bungo-ranpo-edogawa",
+        "name": "Ranpo Edogawa",
+        "image": "/assets/anime/bungo-ranpo-edogawa.png",
+        "description": "The Agency’s brilliant detective, whose extraordinary powers of observation solve mysteries that leave everyone else baffled.",
+        "franchise": "Bungo Stray Dogs",
+        "section": "Armed Detective Agency",
+        "sourceUrl": "https://bungo-stray-dogs.jp/character/?character=edogawa-rampo",
+        "imageSource": "https://bungo-stray-dogs.jp/images/character/edogawa-rampo/body-dfejkdxzrv2j.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bungo-doppo-kunikida",
+        "name": "Doppo Kunikida",
+        "image": "/assets/anime/bungo-doppo-kunikida.png",
+        "description": "An exacting Agency detective guided by his notebook of ideals; his ability brings written objects into existence.",
+        "franchise": "Bungo Stray Dogs",
+        "section": "Armed Detective Agency",
+        "sourceUrl": "https://bungo-stray-dogs.jp/character/?character=kunikida-doppo",
+        "imageSource": "https://bungo-stray-dogs.jp/images/character/kunikida-doppo/body-26kyw3t44y8z.png",
+        "imageFit": "contain"
+      }
+    ],
+    "logoSource": "https://bungo-stray-dogs.jp/images/logo_w.svg",
+    "coverSource": "https://bungo-stray-dogs.jp/images/top/3rdseason/main4.jpg",
+    "coverPosition": "center 32%"
+  }
+]

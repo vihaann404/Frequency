@@ -1,0 +1,204 @@
+[
+  {
+    "id": "breaking-bad",
+    "name": "Breaking Bad / Better Call Saul",
+    "category": "TV & Film",
+    "tagline": "Chemistry. Consequences.",
+    "description": "Enter Albuquerque, where brilliant minds make dangerous choices.",
+    "accent": "#a4d35a",
+    "logo": "/assets/screen/bb-logo.svg",
+    "cover": "/assets/screen/bb-cover.jpg",
+    "sourceUrl": "https://www.sonypicturesmuseum.com/collection/795/breaking-bad",
+    "characters": [
+      {
+        "id": "bb-walter-white",
+        "name": "Walter White",
+        "image": "/assets/screen/bb-walter-white.jpg",
+        "description": "A chemistry teacher whose brilliance and pride propel his transformation into the criminal Heisenberg.",
+        "franchise": "Breaking Bad / Better Call Saul",
+        "section": "Breaking Bad",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/0/2404.jpg"
+      },
+      {
+        "id": "bb-jesse-pinkman",
+        "name": "Jesse Pinkman",
+        "image": "/assets/screen/bb-jesse-pinkman.jpg",
+        "description": "Walter's former student and reluctant partner, struggling to hold on to his conscience in a brutal world.",
+        "franchise": "Breaking Bad / Better Call Saul",
+        "section": "Breaking Bad",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/0/2408.jpg"
+      },
+      {
+        "id": "bb-saul-goodman",
+        "name": "Saul Goodman",
+        "image": "/assets/screen/bb-saul-goodman.jpg",
+        "description": "Jimmy McGill reinvents himself as Albuquerque's flamboyant criminal lawyer, Saul Goodman.",
+        "franchise": "Breaking Bad / Better Call Saul",
+        "section": "Better Call Saul",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/45/113922.jpg"
+      },
+      {
+        "id": "bb-kim-wexler",
+        "name": "Kim Wexler",
+        "image": "/assets/screen/bb-kim-wexler.jpg",
+        "description": "A fiercely capable attorney whose loyalty to Jimmy pulls her between professional ambition and risky schemes.",
+        "franchise": "Breaking Bad / Better Call Saul",
+        "section": "Better Call Saul",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/45/113923.jpg"
+      },
+      {
+        "id": "bb-gus-fring",
+        "name": "Gus Fring",
+        "image": "/assets/screen/bb-gus-fring.jpg",
+        "description": "The composed owner of Los Pollos Hermanos conceals a meticulous and ruthless criminal operation.",
+        "franchise": "Breaking Bad / Better Call Saul",
+        "section": "Breaking Bad / Better Call Saul",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/107/269599.jpg"
+      },
+      {
+        "id": "bb-mike-ehrmantraut",
+        "name": "Mike Ehrmantraut",
+        "image": "/assets/screen/bb-mike-ehrmantraut.jpg",
+        "description": "A former police officer turned fixer, known for his quiet precision and unwavering devotion to his granddaughter.",
+        "franchise": "Breaking Bad / Better Call Saul",
+        "section": "Breaking Bad / Better Call Saul",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/45/113921.jpg"
+      }
+    ],
+    "secondaryLogo": "/assets/screen/bcs-logo.svg"
+  },
+  {
+    "id": "game-of-thrones",
+    "name": "Game of Thrones",
+    "category": "TV & Film",
+    "tagline": "Every throne has a price.",
+    "description": "Noble houses, ancient magic, and the struggle for the Seven Kingdoms.",
+    "accent": "#8bb8d7",
+    "logo": "/assets/screen/got-logo-clean.png",
+    "cover": "/assets/screen/got-cover-alt.jpg",
+    "sourceUrl": "https://www.hbo.com/game-of-thrones",
+    "characters": [
+      {
+        "id": "got-jon-snow",
+        "name": "Jon Snow",
+        "image": "/assets/screen/got-jon-snow.jpg",
+        "description": "Raised at Winterfell, Jon finds his purpose on the Wall, where duty and identity collide.",
+        "franchise": "Game of Thrones",
+        "section": "House Stark",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/63/158800.jpg"
+      },
+      {
+        "id": "got-daenerys-targaryen",
+        "name": "Daenerys Targaryen",
+        "image": "/assets/screen/got-daenerys-targaryen.jpg",
+        "description": "An exiled Targaryen princess who grows into the Mother of Dragons and a contender for the Iron Throne.",
+        "franchise": "Game of Thrones",
+        "section": "House Targaryen",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/567/1418483.jpg"
+      },
+      {
+        "id": "got-tyrion-lannister",
+        "name": "Tyrion Lannister",
+        "image": "/assets/screen/got-tyrion-lannister.jpg",
+        "description": "A sharp-witted strategist who survives the politics of Westeros with intelligence, humour, and unlikely alliances.",
+        "franchise": "Game of Thrones",
+        "section": "House Lannister",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519071.jpg"
+      },
+      {
+        "id": "got-arya-stark",
+        "name": "Arya Stark",
+        "image": "/assets/screen/got-arya-stark.jpg",
+        "description": "An independent Stark daughter whose journey transforms her into a resourceful and formidable survivor.",
+        "franchise": "Game of Thrones",
+        "section": "House Stark",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519122.jpg"
+      },
+      {
+        "id": "got-sansa-stark",
+        "name": "Sansa Stark",
+        "image": "/assets/screen/got-sansa-stark.jpg",
+        "description": "A daughter of Winterfell who learns to navigate ruthless courts and protect the people of the North.",
+        "franchise": "Game of Thrones",
+        "section": "House Stark",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519103.jpg"
+      },
+      {
+        "id": "got-cersei-lannister",
+        "name": "Cersei Lannister",
+        "image": "/assets/screen/got-cersei-lannister.jpg",
+        "description": "A calculating queen determined to protect her children and preserve her family's power at any cost.",
+        "franchise": "Game of Thrones",
+        "section": "House Lannister",
+        "sourceUrl": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519051.jpg"
+      }
+    ]
+  },
+  {
+    "id": "lord-of-the-rings",
+    "name": "Lord of the Rings",
+    "category": "TV & Film",
+    "tagline": "One journey. A fellowship forever.",
+    "description": "Journey across Middle-earth with its unlikely heroes and enduring legends.",
+    "accent": "#d6ba77",
+    "logo": "/assets/screen/lotr-logo.svg",
+    "cover": "/assets/screen/lotr-cover.jpg",
+    "sourceUrl": "https://www.lordoftherings.net/",
+    "characters": [
+      {
+        "id": "lotr-frodo-baggins",
+        "name": "Frodo Baggins",
+        "image": "/assets/screen/lotr-frodo-baggins-portrait.jpg",
+        "description": "A hobbit of the Shire entrusted with carrying the One Ring on a seemingly impossible journey to Mordor.",
+        "franchise": "Lord of the Rings",
+        "section": "The Fellowship",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Frodo_Baggins"
+      },
+      {
+        "id": "lotr-gandalf",
+        "name": "Gandalf",
+        "image": "/assets/screen/lotr-gandalf-portrait.jpg",
+        "description": "A wandering wizard who guides the Fellowship and rallies Middle-earth against the growing shadow.",
+        "franchise": "Lord of the Rings",
+        "section": "The Fellowship",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gandalf"
+      },
+      {
+        "id": "lotr-aragorn",
+        "name": "Aragorn",
+        "image": "/assets/screen/lotr-aragorn-portrait.jpg",
+        "description": "A ranger called Strider, carrying both a warrior's resolve and the legacy of the kings of Gondor.",
+        "franchise": "Lord of the Rings",
+        "section": "The Fellowship",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Aragorn"
+      },
+      {
+        "id": "lotr-legolas",
+        "name": "Legolas",
+        "image": "/assets/screen/lotr-legolas-portrait.jpg",
+        "description": "An elven archer from the Woodland Realm whose keen senses and skill serve the Fellowship.",
+        "franchise": "Lord of the Rings",
+        "section": "The Fellowship",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Legolas"
+      },
+      {
+        "id": "lotr-samwise-gamgee",
+        "name": "Samwise Gamgee",
+        "image": "/assets/screen/lotr-samwise-gamgee-portrait.jpg",
+        "description": "Frodo's steadfast friend and gardener, whose courage and kindness make him the heart of the journey.",
+        "franchise": "Lord of the Rings",
+        "section": "The Fellowship",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Samwise_Gamgee"
+      },
+      {
+        "id": "lotr-gollum",
+        "name": "Gollum",
+        "image": "/assets/screen/lotr-gollum-portrait.jpg",
+        "description": "Once known as Sméagol, this tormented creature remains bound to the Ring he calls his precious.",
+        "franchise": "Lord of the Rings",
+        "section": "Middle-earth",
+        "sourceUrl": "https://en.wikipedia.org/wiki/Gollum"
+      }
+    ]
+  }
+]

@@ -1,0 +1,227 @@
+[
+  {
+    "id": "marvel",
+    "name": "Marvel",
+    "category": "Comics & Cinema",
+    "tagline": "A universe of extraordinary.",
+    "description": "Earth’s mightiest heroes, cosmic adventures, and the people behind the masks.",
+    "accent": "#ff405e",
+    "sourceUrl": "https://www.marvel.com/",
+    "logo": "/assets/heroes/marvel-logo.svg",
+    "cover": "/assets/heroes/marvel-cover.jpg",
+    "logoSourceUrl": "https://commons.wikimedia.org/wiki/File:Marvel_Logo.svg",
+    "coverSourceUrl": "https://movies.disney.com/avengers-endgame",
+    "characters": [
+      {
+        "id": "marvel-spider-man",
+        "name": "Spider-Man",
+        "image": "/assets/heroes/marvel-spider-man.jpg",
+        "description": "Peter Parker balances everyday life with protecting New York, armed with spider-like abilities and a quick wit.",
+        "franchise": "Marvel",
+        "section": "Spider-Verse",
+        "sourceUrl": "https://akabab.github.io/superhero-api/api/id/620.json",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/620-spider-man.jpg"
+      },
+      {
+        "id": "marvel-iron-man",
+        "name": "Iron Man",
+        "image": "/assets/heroes/marvel-iron-man.jpg",
+        "description": "Inventor Tony Stark turns his engineering genius into an advanced suit of armour and a mission to protect the world.",
+        "franchise": "Marvel",
+        "section": "Avengers",
+        "sourceUrl": "https://akabab.github.io/superhero-api/api/id/346.json",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/346-iron-man.jpg"
+      },
+      {
+        "id": "marvel-captain-america",
+        "name": "Captain America",
+        "image": "/assets/heroes/marvel-captain-america.jpg",
+        "description": "Steve Rogers is a principled super-soldier whose courage and iconic shield make him a leader of the Avengers.",
+        "franchise": "Marvel",
+        "section": "Avengers",
+        "sourceUrl": "https://akabab.github.io/superhero-api/api/id/149.json",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/149-captain-america.jpg"
+      },
+      {
+        "id": "marvel-thor",
+        "name": "Thor",
+        "image": "/assets/heroes/marvel-thor.jpg",
+        "description": "The Asgardian god of thunder wields enchanted weapons and immense strength in defence of the Nine Realms.",
+        "franchise": "Marvel",
+        "section": "Asgard",
+        "sourceUrl": "https://akabab.github.io/superhero-api/api/id/659.json",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/659-thor.jpg"
+      },
+      {
+        "id": "marvel-black-widow",
+        "name": "Black Widow",
+        "image": "/assets/heroes/marvel-black-widow.jpg",
+        "description": "Natasha Romanoff is an elite spy and Avenger who relies on exceptional skill, resolve, and tactical intelligence.",
+        "franchise": "Marvel",
+        "section": "Avengers",
+        "sourceUrl": "https://akabab.github.io/superhero-api/api/id/107.json",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/107-black-widow.jpg"
+      },
+      {
+        "id": "marvel-loki",
+        "name": "Loki",
+        "image": "/assets/heroes/marvel-loki.jpg",
+        "description": "Asgard’s god of mischief is a gifted sorcerer whose schemes blur the line between adversary and ally.",
+        "franchise": "Marvel",
+        "section": "Asgard",
+        "sourceUrl": "https://akabab.github.io/superhero-api/api/id/414.json",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/414-loki.jpg"
+      }
+    ]
+  },
+  {
+    "id": "dc",
+    "name": "DC",
+    "category": "Comics & Cinema",
+    "tagline": "Icons. Legends. Heroes.",
+    "description": "From the rooftops of Gotham to the skies above Metropolis, legends rise.",
+    "accent": "#3bafff",
+    "sourceUrl": "https://www.dc.com/",
+    "logo": "/assets/heroes/dc-logo.svg",
+    "cover": "/assets/heroes/dc-cover.jpg",
+    "logoSourceUrl": "https://www.dc.com/characters/batman",
+    "coverSourceUrl": "https://www.dc.com/characters/batman",
+    "characters": [
+      {
+        "id": "dc-batman",
+        "name": "Batman",
+        "image": "/assets/heroes/dc-batman.jpg",
+        "description": "Bruce Wayne protects Gotham City through detective work, relentless training, and a formidable arsenal of technology.",
+        "franchise": "DC",
+        "section": "Gotham City",
+        "sourceUrl": "https://www.dc.com/characters/batman",
+        "imageSourceUrl": "https://static.dc.com/dc/files/default_images/Char_Thumb_Batman_20190116_5c3fc4b40fae42.85141247.jpg"
+      },
+      {
+        "id": "dc-superman",
+        "name": "Superman",
+        "image": "/assets/heroes/dc-superman.jpg",
+        "description": "Raised as Clark Kent, the last son of Krypton uses his extraordinary powers to stand for hope and protect Earth.",
+        "franchise": "DC",
+        "section": "Metropolis",
+        "sourceUrl": "https://www.dc.com/characters/superman",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/644-superman.jpg"
+      },
+      {
+        "id": "dc-wonder-woman",
+        "name": "Wonder Woman",
+        "image": "/assets/heroes/dc-wonder-woman.jpg",
+        "description": "Diana of Themyscira is an Amazon warrior and champion of peace, truth, and compassion.",
+        "franchise": "DC",
+        "section": "Themyscira",
+        "sourceUrl": "https://www.dc.com/characters/wonder-woman",
+        "imageSourceUrl": "https://static.dc.com/dc/files/default_images/Char_Thumb_WonderWoman_20190116_5c3fc6aa51d064.76155401.jpg"
+      },
+      {
+        "id": "dc-the-flash",
+        "name": "The Flash",
+        "image": "/assets/heroes/dc-the-flash.jpg",
+        "description": "Barry Allen draws on the Speed Force to become the fastest man alive and defend Central City.",
+        "franchise": "DC",
+        "section": "Central City",
+        "sourceUrl": "https://www.dc.com/characters/the-flash",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/263-flash.jpg"
+      },
+      {
+        "id": "dc-the-joker",
+        "name": "The Joker",
+        "image": "/assets/heroes/dc-the-joker.jpg",
+        "description": "Gotham’s unpredictable criminal mastermind challenges Batman with theatrical schemes and a taste for chaos.",
+        "franchise": "DC",
+        "section": "Gotham City",
+        "sourceUrl": "https://www.dc.com/characters/the-joker",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/370-joker.jpg"
+      },
+      {
+        "id": "dc-harley-quinn",
+        "name": "Harley Quinn",
+        "image": "/assets/heroes/dc-harley-quinn.jpg",
+        "description": "Harleen Quinzel is a former psychiatrist turned unpredictable antihero, known for her acrobatics and rebellious streak.",
+        "franchise": "DC",
+        "section": "Gotham City",
+        "sourceUrl": "https://www.dc.com/characters/harley-quinn",
+        "imageSourceUrl": "https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/lg/309-harley-quinn.jpg"
+      }
+    ]
+  },
+  {
+    "id": "star-wars",
+    "name": "Star Wars",
+    "category": "TV & Film",
+    "tagline": "A galaxy far, far away.",
+    "description": "Jedi, rebels, and the dark side. Find your place in a galaxy of legends.",
+    "accent": "#f9c55b",
+    "sourceUrl": "https://www.starwars.com/",
+    "logo": "/assets/heroes/star-wars-logo.png",
+    "cover": "/assets/heroes/star-wars-cover.jpg",
+    "logoSourceUrl": "https://www.starwars.com/",
+    "coverSourceUrl": "https://www.starwars.com/films/star-wars-episode-iv-a-new-hope",
+    "characters": [
+      {
+        "id": "star-wars-luke-skywalker",
+        "name": "Luke Skywalker",
+        "image": "/assets/heroes/star-wars-luke-skywalker.jpg",
+        "description": "A farmboy from Tatooine becomes a Jedi Knight and a central figure in the struggle against the Galactic Empire.",
+        "franchise": "Star Wars",
+        "section": "Rebel Alliance",
+        "sourceUrl": "https://www.starwars.com/databank/luke-skywalker",
+        "imageSourceUrl": "https://lumiere-a.akamaihd.net/v1/images/luke-skywalker-main_7ffe21c7.jpeg?width=900"
+      },
+      {
+        "id": "star-wars-darth-vader",
+        "name": "Darth Vader",
+        "image": "/assets/heroes/star-wars-darth-vader.jpg",
+        "description": "Once the Jedi Anakin Skywalker, this formidable Sith Lord serves as the Empire’s feared enforcer.",
+        "franchise": "Star Wars",
+        "section": "Galactic Empire",
+        "sourceUrl": "https://www.starwars.com/databank/darth-vader",
+        "imageSourceUrl": "https://lumiere-a.akamaihd.net/v1/images/darth-vader-take-her-away_f83d039f.jpeg?width=900"
+      },
+      {
+        "id": "star-wars-leia-organa",
+        "name": "Leia Organa",
+        "image": "/assets/heroes/star-wars-leia-organa.jpg",
+        "description": "A courageous leader and skilled diplomat, Leia dedicates her life to resisting tyranny across the galaxy.",
+        "franchise": "Star Wars",
+        "section": "Rebel Alliance",
+        "sourceUrl": "https://www.starwars.com/databank/leia-organa",
+        "imageSourceUrl": "https://lumiere-a.akamaihd.net/v1/images/leia-organa-main_9af6ff81.jpeg?width=900"
+      },
+      {
+        "id": "star-wars-han-solo",
+        "name": "Han Solo",
+        "image": "/assets/heroes/star-wars-han-solo.jpg",
+        "description": "The Millennium Falcon’s daring captain is a resourceful smuggler whose loyalty helps turn the tide for the Rebellion.",
+        "franchise": "Star Wars",
+        "section": "Rebel Alliance",
+        "sourceUrl": "https://www.starwars.com/databank/han-solo",
+        "imageSourceUrl": "https://lumiere-a.akamaihd.net/v1/images/han-solo-main_a4c8ff79.jpeg?width=900"
+      },
+      {
+        "id": "star-wars-obi-wan-kenobi",
+        "name": "Obi-Wan Kenobi",
+        "image": "/assets/heroes/star-wars-obi-wan-kenobi.jpg",
+        "description": "A disciplined Jedi Master, Obi-Wan mentors Anakin and Luke Skywalker while upholding the ideals of the Jedi.",
+        "franchise": "Star Wars",
+        "section": "Jedi Order",
+        "sourceUrl": "https://www.starwars.com/databank/obi-wan-kenobi",
+        "imageSourceUrl": "https://lumiere-a.akamaihd.net/v1/images/obi-wan-kenobi-main_3286c63c.jpeg?width=900"
+      },
+      {
+        "id": "star-wars-yoda",
+        "name": "Yoda",
+        "image": "/assets/heroes/star-wars-yoda.jpg",
+        "description": "A wise and powerful Jedi Master who trains generations of Jedi in the ways of the Force.",
+        "franchise": "Star Wars",
+        "section": "Jedi Order",
+        "sourceUrl": "https://www.starwars.com/databank/yoda",
+        "imageSourceUrl": "https://lumiere-a.akamaihd.net/v1/images/Yoda-Retina_2a7ecc26.jpeg?width=900"
+      }
+    ]
+  }
+]

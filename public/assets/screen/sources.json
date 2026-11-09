@@ -1,0 +1,32 @@
+{
+  "logosAndCovers": {
+    "bb-logo.svg": "https://upload.wikimedia.org/wikipedia/commons/7/77/Breaking_Bad_logo.svg",
+    "bcs-logo.svg": "https://upload.wikimedia.org/wikipedia/en/8/8a/Better_Call_Saul_logo.svg",
+    "got-logo-clean.png": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Game_of_thrones_HBO_logo.png?utm_source=commons.wikimedia.org",
+    "lotr-logo.svg": "https://upload.wikimedia.org/wikipedia/en/8/8a/The_Lord_of_the_Rings_film_trilogy_logo.svg",
+    "bb-cover.jpg": "https://static.tvmaze.com/uploads/images/original_untouched/219/547904.jpg",
+    "got-cover-alt.jpg": "https://static.tvmaze.com/uploads/images/original_untouched/213/533549.jpg",
+    "lotr-cover.jpg": "https://www.denofgeek.com/wp-content/uploads/2022/10/lord-of-the-rings-peter-jackson-movies.jpg"
+  },
+  "characterImages": {
+    "bb-walter-white": "https://static.tvmaze.com/uploads/images/original_untouched/0/2404.jpg",
+    "bb-jesse-pinkman": "https://static.tvmaze.com/uploads/images/original_untouched/0/2408.jpg",
+    "bb-saul-goodman": "https://static.tvmaze.com/uploads/images/original_untouched/45/113922.jpg",
+    "bb-kim-wexler": "https://static.tvmaze.com/uploads/images/original_untouched/45/113923.jpg",
+    "bb-gus-fring": "https://static.tvmaze.com/uploads/images/original_untouched/107/269599.jpg",
+    "bb-mike-ehrmantraut": "https://static.tvmaze.com/uploads/images/original_untouched/45/113921.jpg",
+    "got-jon-snow": "https://static.tvmaze.com/uploads/images/original_untouched/63/158800.jpg",
+    "got-daenerys-targaryen": "https://static.tvmaze.com/uploads/images/original_untouched/567/1418483.jpg",
+    "got-tyrion-lannister": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519071.jpg",
+    "got-arya-stark": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519122.jpg",
+    "got-sansa-stark": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519103.jpg",
+    "got-cersei-lannister": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519051.jpg",
+    "lotr-frodo-baggins": "https://m.media-amazon.com/images/M/MV5BYmNkNmEyNWItYjM4ZS00MWEyLThiNjQtMjA1OGRjNWIwY2QwXkEyXkFqcGc%40._V1_.jpg",
+    "lotr-gandalf": "https://bossip.com/wp-content/uploads/sites/28/2013/01/the-hobbit-gandalf-ian-mckellen.jpeg",
+    "lotr-aragorn": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2020/11/10/15/lord-of-the-rings-aragorn-viggo-mortensen-1.v1.jpg?width=1200",
+    "lotr-legolas": "https://m.media-amazon.com/images/M/MV5BZmU1MTA3YWQtZGQ5Ny00OTE2LTg1OTMtNDRhZjM3YWE4MjYzXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+    "lotr-samwise-gamgee": "https://m.media-amazon.com/images/M/MV5BMTgyMTQ4MTI3OV5BMl5BanBnXkFtZTcwMzgwMjk2Mw%40%40._V1_.jpg",
+    "lotr-gollum": "https://img.br.de/b98e1d00-411e-4b0b-9763-236e6f5ad0a6.jpeg?h=900&q=80&rect=137%2C1%2C1911%2C1076&w=1600"
+  },
+  "note": "Published franchise artwork and character imagery remain owned by their respective rights holders. Files downloaded without redrawing. TVmaze supplies original promotional character images. Character source links are also recorded in data/screen.json."
+}

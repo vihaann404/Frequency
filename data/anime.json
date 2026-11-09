@@ -1,0 +1,248 @@
+[
+  {
+    "id": "bleach",
+    "name": "Bleach",
+    "category": "Anime",
+    "tagline": "Cross into the Soul Society.",
+    "description": "Soul Reapers, stolen powers, and the bonds that bridge two worlds.",
+    "accent": "#ff883d",
+    "logo": "/assets/anime/bleach-logo.png",
+    "cover": "/assets/anime/bleach-cover.jpg",
+    "sourceUrl": "https://bleach-anime.com/en/",
+    "characters": [
+      {
+        "id": "bleach-ichigo-kurosaki",
+        "name": "Ichigo Kurosaki",
+        "image": "/assets/anime/bleach-ichigo-kurosaki.png",
+        "description": "A teenager with Soul Reaper powers who wields Zangetsu to protect his friends and the living world.",
+        "franchise": "Bleach",
+        "section": "Substitute Soul Reaper",
+        "sourceUrl": "https://bleach-anime.com/en/character/",
+        "imageSource": "https://bleach-anime.com/assets/img/character/chara_01.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bleach-rukia-kuchiki",
+        "name": "Rukia Kuchiki",
+        "image": "/assets/anime/bleach-rukia-kuchiki.png",
+        "description": "The Soul Reaper who brings Ichigo into her world. Her icy Zanpakuto is Sode no Shirayuki.",
+        "franchise": "Bleach",
+        "section": "Soul Society",
+        "sourceUrl": "https://bleach-anime.com/en/character/",
+        "imageSource": "https://bleach-anime.com/assets/img/character/chara_20.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bleach-byakuya-kuchiki",
+        "name": "Byakuya Kuchiki",
+        "image": "/assets/anime/bleach-byakuya-kuchiki.png",
+        "description": "The disciplined captain of Squad 6 and head of the Kuchiki clan, wielder of the petal-like blades of Senbonzakura.",
+        "franchise": "Bleach",
+        "section": "Soul Society",
+        "sourceUrl": "https://bleach-anime.com/en/character/",
+        "imageSource": "https://bleach-anime.com/assets/img/character/chara_11.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bleach-renji-abarai",
+        "name": "Renji Abarai",
+        "image": "/assets/anime/bleach-renji-abarai.png",
+        "description": "Squad 6 lieutenant and Rukia’s childhood friend, known for his fierce resolve and the transforming blade Zabimaru.",
+        "franchise": "Bleach",
+        "section": "Soul Society",
+        "sourceUrl": "https://bleach-anime.com/en/character/",
+        "imageSource": "https://bleach-anime.com/assets/img/character/chara_12.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bleach-orihime-inoue",
+        "name": "Orihime Inoue",
+        "image": "/assets/anime/bleach-orihime-inoue.png",
+        "description": "Ichigo’s compassionate friend whose extraordinary spiritual abilities shield allies and reject injuries.",
+        "franchise": "Bleach",
+        "section": "Karakura Town",
+        "sourceUrl": "https://bleach-anime.com/en/character/",
+        "imageSource": "https://bleach-anime.com/assets/img/character/chara_03.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bleach-toshiro-hitsugaya",
+        "name": "Toshiro Hitsugaya",
+        "image": "/assets/anime/bleach-toshiro-hitsugaya.png",
+        "description": "A prodigious Squad 10 captain who commands ice and water through his dragon-like Zanpakuto, Hyorinmaru.",
+        "franchise": "Bleach",
+        "section": "Soul Society",
+        "sourceUrl": "https://bleach-anime.com/en/character/",
+        "imageSource": "https://bleach-anime.com/assets/img/character/chara_16.png",
+        "imageFit": "contain"
+      }
+    ],
+    "logoSource": "https://bleach-anime.com/en/assets/img/common/logo.png",
+    "coverSource": "https://bleach-anime.com/assets/img/top/main_10.jpg",
+    "coverPosition": "center 32%"
+  },
+  {
+    "id": "naruto",
+    "name": "Naruto",
+    "category": "Anime",
+    "tagline": "Find your ninja way.",
+    "description": "Rivals, legends, and the unbreakable will of the Hidden Leaf.",
+    "accent": "#ffa84a",
+    "logo": "/assets/anime/naruto-logo.webp",
+    "cover": "/assets/anime/naruto-cover.webp",
+    "sourceUrl": "https://naruto-official.com/en/anime/naruto1",
+    "characters": [
+      {
+        "id": "naruto-naruto-uzumaki",
+        "name": "Naruto Uzumaki",
+        "image": "/assets/anime/naruto-naruto-uzumaki.png",
+        "description": "An energetic Hidden Leaf ninja with the Nine-Tails sealed inside him, determined to earn recognition and become Hokage.",
+        "franchise": "Naruto",
+        "section": "Hidden Leaf Village",
+        "sourceUrl": "https://naruto-game-sc.bn-ent.net/character/detail.php?c=chara002",
+        "imageSource": "https://naruto-game-sc.bn-ent.net/images/character/detail/chara002/ill.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "naruto-sasuke-uchiha",
+        "name": "Sasuke Uchiha",
+        "image": "/assets/anime/naruto-sasuke-uchiha.png",
+        "description": "A gifted Uchiha survivor and Naruto’s rival, driven by the secrets of his family and the power of the Sharingan.",
+        "franchise": "Naruto",
+        "section": "Uchiha Clan",
+        "sourceUrl": "https://naruto-game-sc.bn-ent.net/character/detail.php?c=chara009",
+        "imageSource": "https://naruto-game-sc.bn-ent.net/images/character/detail/chara009/ill.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "naruto-sakura-haruno",
+        "name": "Sakura Haruno",
+        "image": "/assets/anime/naruto-sakura-haruno.png",
+        "description": "Team 7’s determined medical ninja, combining precise chakra control with formidable strength learned from Tsunade.",
+        "franchise": "Naruto",
+        "section": "Team 7",
+        "sourceUrl": "https://naruto-game-sc.bn-ent.net/character/detail.php?c=chara017",
+        "imageSource": "https://naruto-game-sc.bn-ent.net/images/character/detail/chara017/ill.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "naruto-kakashi-hatake",
+        "name": "Kakashi Hatake",
+        "image": "/assets/anime/naruto-kakashi-hatake.png",
+        "description": "The masked leader of Team 7, a brilliant strategist famous as the Copy Ninja for his Sharingan and vast arsenal of jutsu.",
+        "franchise": "Naruto",
+        "section": "Team 7",
+        "sourceUrl": "https://naruto-game-sc.bn-ent.net/character/detail.php?c=chara024",
+        "imageSource": "https://naruto-game-sc.bn-ent.net/images/character/detail/chara024/ill.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "naruto-itachi-uchiha",
+        "name": "Itachi Uchiha",
+        "image": "/assets/anime/naruto-itachi-uchiha.png",
+        "description": "Sasuke’s enigmatic older brother and an Akatsuki member whose quiet composure conceals a complicated past.",
+        "franchise": "Naruto",
+        "section": "Akatsuki",
+        "sourceUrl": "https://naruto-game-sc.bn-ent.net/character/detail.php?c=chara079",
+        "imageSource": "https://naruto-game-sc.bn-ent.net/images/character/detail/chara079/ill.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "naruto-hinata-hyuga",
+        "name": "Hinata Hyuga",
+        "image": "/assets/anime/naruto-hinata-hyuga.png",
+        "description": "A kind, tenacious Hyuga kunoichi who uses the Byakugan and Gentle Fist while finding the courage to follow her own path.",
+        "franchise": "Naruto",
+        "section": "Hyuga Clan",
+        "sourceUrl": "https://naruto-game-sc.bn-ent.net/character/detail.php?c=chara038",
+        "imageSource": "https://naruto-game-sc.bn-ent.net/images/character/detail/chara038/ill.png",
+        "imageFit": "contain"
+      }
+    ],
+    "logoSource": "https://naruto-official.com/anime/series/naruto1_logo.webp",
+    "coverSource": "https://naruto-official.com/anime/series/naruto1_visual.webp",
+    "coverPosition": "center 32%"
+  },
+  {
+    "id": "bungo-stray-dogs",
+    "name": "Bungo Stray Dogs",
+    "category": "Anime",
+    "tagline": "Every ability tells a story.",
+    "description": "Literary legends become extraordinary detectives and dangerous rivals.",
+    "accent": "#dcb57c",
+    "logo": "/assets/anime/bungo-logo.svg",
+    "cover": "/assets/anime/bungo-cover.jpg",
+    "sourceUrl": "https://bungo-stray-dogs.jp/",
+    "characters": [
+      {
+        "id": "bungo-atsushi-nakajima",
+        "name": "Atsushi Nakajima",
+        "image": "/assets/anime/bungo-atsushi-nakajima.png",
+        "description": "A compassionate newcomer to the Armed Detective Agency whose Beast Beneath the Moonlight ability transforms him into a white tiger.",
+        "franchise": "Bungo Stray Dogs",
+        "section": "Armed Detective Agency",
+        "sourceUrl": "https://bungo-stray-dogs.jp/character/?character=nakajima-atsushi",
+        "imageSource": "https://bungo-stray-dogs.jp/images/character/nakajima-atsushi/body-4z8bqcvr2rrn.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bungo-osamu-dazai",
+        "name": "Osamu Dazai",
+        "image": "/assets/anime/bungo-osamu-dazai.png",
+        "description": "An elusive Agency detective and former Port Mafia executive whose No Longer Human ability nullifies other supernatural powers.",
+        "franchise": "Bungo Stray Dogs",
+        "section": "Armed Detective Agency",
+        "sourceUrl": "https://bungo-stray-dogs.jp/character/?character=dazai-osamu",
+        "imageSource": "https://bungo-stray-dogs.jp/images/character/dazai-osamu/body-yp8iru9uiuzx.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bungo-chuya-nakahara",
+        "name": "Chuya Nakahara",
+        "image": "/assets/anime/bungo-chuya-nakahara.png",
+        "description": "A formidable Port Mafia executive who manipulates gravity through Upon the Tainted Sorrow and shares a turbulent history with Dazai.",
+        "franchise": "Bungo Stray Dogs",
+        "section": "Port Mafia",
+        "sourceUrl": "https://bungo-stray-dogs.jp/character/?character=nakahara-chuya",
+        "imageSource": "https://bungo-stray-dogs.jp/images/character/nakahara-chuya/body-dpcsigw763qd.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bungo-ryunosuke-akutagawa",
+        "name": "Ryunosuke Akutagawa",
+        "image": "/assets/anime/bungo-ryunosuke-akutagawa.png",
+        "description": "A ruthless Port Mafia fighter who shapes his coat into the destructive, shadow-like beast Rashomon.",
+        "franchise": "Bungo Stray Dogs",
+        "section": "Port Mafia",
+        "sourceUrl": "https://bungo-stray-dogs.jp/character/?character=akutagawa-ryunosuke",
+        "imageSource": "https://bungo-stray-dogs.jp/images/character/akutagawa-ryunosuke/body-h32bu5zhwzxw.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bungo-ranpo-edogawa",
+        "name": "Ranpo Edogawa",
+        "image": "/assets/anime/bungo-ranpo-edogawa.png",
+        "description": "The Agency’s brilliant detective, whose extraordinary powers of observation solve mysteries that leave everyone else baffled.",
+        "franchise": "Bungo Stray Dogs",
+        "section": "Armed Detective Agency",
+        "sourceUrl": "https://bungo-stray-dogs.jp/character/?character=edogawa-rampo",
+        "imageSource": "https://bungo-stray-dogs.jp/images/character/edogawa-rampo/body-dfejkdxzrv2j.png",
+        "imageFit": "contain"
+      },
+      {
+        "id": "bungo-doppo-kunikida",
+        "name": "Doppo Kunikida",
+        "image": "/assets/anime/bungo-doppo-kunikida.png",
+        "description": "An exacting Agency detective guided by his notebook of ideals; his ability brings written objects into existence.",
+        "franchise": "Bungo Stray Dogs",
+        "section": "Armed Detective Agency",
+        "sourceUrl": "https://bungo-stray-dogs.jp/character/?character=kunikida-doppo",
+        "imageSource": "https://bungo-stray-dogs.jp/images/character/kunikida-doppo/body-26kyw3t44y8z.png",
+        "imageFit": "contain"
+      }
+    ],
+    "logoSource": "https://bungo-stray-dogs.jp/images/logo_w.svg",
+    "coverSource": "https://bungo-stray-dogs.jp/images/top/3rdseason/main4.jpg",
+    "coverPosition": "center 32%"
+  }
+]
