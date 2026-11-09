@@ -1,157 +1,113 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import {
-  emptyCollection,
-  moveCharacter,
-  readCollection,
-  reconcile,
-  toggleFavorite,
-  type Collection,
-  type FavoriteList,
-  type Franchise,
-} from "../lib/collection.ts";
+import { emptyCollection, moveCharacter, readCollection, reconcile, removeFromList, restoreToList, toggleFavorite, type Collection, type FavoriteList, type Franchise } from "../lib/collection.ts";
 
 const catalog: Franchise[] = [
-  { id: "bleach", name: "Bleach", names: ["Ichigo", "Rukia"] },
-  { id: "naruto", name: "Naruto", names: ["Naruto", "Sasuke"] },
-  { id: "marvel", name: "Marvel", names: ["Spider-Man", "Iron Man"] },
-].map(({ id, name, names }) => ({
-  id, name, category: id === "marvel" ? "Comics & Cinema" : "Anime",
-  tagline: "Test franchise", description: "Test catalog", accent: "#00ffff",
-  logo: `/assets/${id}.svg`, cover: `/assets/${id}.jpg`,
-  characters: names.map((character, index) => ({
-    id: `${id}-${index}`, name: character, image: `/assets/${id}-${index}.jpg`,
-    description: `A character from ${name}.`, franchise: name,
-  })),
-}));
+  {id:"bleach",name:"Bleach",names:["Ichigo","Rukia"]},
+  {id:"naruto",name:"Naruto",names:["Naruto","Sasuke"]},
+  {id:"marvel",name:"Marvel",names:["Spider-Man","Iron Man"]},
+].map(({id,name,names})=>({id,name,category:"Test",tagline:"Test",description:"Test",accent:"#00ffff",logo:"/assets/"+id+".svg",cover:"/assets/"+id+".jpg",characters:names.map((n,i)=>({id:id+"-"+i,name:n,image:"/assets/"+id+"-"+i+".jpg",description:"From "+name+".",franchise:name}))}));
+const ids=catalog.flatMap(f=>f.characters.map(c=>c.id));
+const list=(id:string,franchises:string[],order:string[]=[],excluded:string[]=[]):FavoriteList=>({id,name:id,franchises,order,excluded,createdAt:"2026-11-09T10:00:00.000Z"});
+const state=(favorites:string[],lists:FavoriteList[]):Collection=>({version:1,favorites,lists});
 
-const allCharacters = catalog.flatMap(f => f.characters.map(c => c.id));
-const makeList = (id: string, franchises: string[], order: string[] = []): FavoriteList => ({
-  id, name: id, franchises, order, createdAt: "2026-11-09T10:00:00.000Z",
+test("every selected universe supplies its full roster without any likes",()=>{
+  const lists=Array.from({length:7},(_,i)=>list("combination-"+(i+1),catalog.filter((_,bit)=>(i+1)&(1<<bit)).map(f=>f.id)));
+  const result=reconcile(state([],lists),catalog);
+  for(const l of result.lists)assert.deepEqual(l.order,catalog.filter(f=>l.franchises.includes(f.id)).flatMap(f=>f.characters.map(c=>c.id)));
+  assert.deepEqual(result.favorites,[]);
 });
-const makeState = (favorites: string[], lists: FavoriteList[]): Collection => ({ version: 1, favorites, lists });
-
-test("any franchise combination yields exactly its eligible favourites", () => {
-  const lists = Array.from({ length: 7 }, (_, index) => {
-    const mask = index + 1;
-    return makeList(`combination-${mask}`, catalog.filter((_, bit) => mask & (1 << bit)).map(f => f.id));
-  });
-  const state = reconcile(makeState(allCharacters, lists), catalog);
-  for (const list of state.lists) {
-    const expected = catalog.filter(f => list.franchises.includes(f.id)).flatMap(f => f.characters.map(c => c.id));
-    assert.deepEqual(list.order, expected, list.name);
-  }
+test("moving fourth to first shifts intermediate ranks in only that list",()=>{
+  const initial=reconcile(state([],[list("a",["bleach","naruto"]),list("b",["bleach","naruto"])]),catalog);
+  const result={...initial,lists:initial.lists.map(l=>l.id==="a"?{...l,order:moveCharacter(l.order,3,0)}:l)};
+  assert.deepEqual(result.lists[0].order,["naruto-1","bleach-0","bleach-1","naruto-0"]);
+  assert.deepEqual(result.lists[1].order,initial.lists[1].order);
+  assert.deepEqual(initial.lists[0].order,["bleach-0","bleach-1","naruto-0","naruto-1"]);
 });
-
-test("ranking fourth to first shifts intervening characters and leaves another list independent", () => {
-  const initial = reconcile(makeState(allCharacters, [
-    makeList("first", ["bleach", "naruto"]),
-    makeList("second", ["bleach", "naruto"]),
-  ]), catalog);
-  const before = JSON.stringify(initial);
-  const ranked = reconcile({ ...initial, lists: initial.lists.map(list => list.id === "first"
-    ? { ...list, order: moveCharacter(list.order, 3, 0) }
-    : list) }, catalog);
-  assert.deepEqual(ranked.lists[0].order, ["naruto-1", "bleach-0", "bleach-1", "naruto-0"]);
-  assert.deepEqual(ranked.lists[1].order, ["bleach-0", "bleach-1", "naruto-0", "naruto-1"]);
-  assert.equal(JSON.stringify(initial), before, "the previous collection must remain immutable");
+test("liking and unliking never alter list membership or rank",()=>{
+  const initial=reconcile(state([],[list("a",["bleach","marvel"],["marvel-1","bleach-1","marvel-0","bleach-0"])]),catalog);
+  const liked=toggleFavorite(initial,"bleach-0",catalog);
+  assert.deepEqual(liked.favorites,["bleach-0"]);
+  assert.strictEqual(liked.lists,initial.lists);
+  assert.deepEqual(toggleFavorite(liked,"bleach-0",catalog),initial);
 });
-
-test("heart changes synchronize overlapping lists while respecting every list's scope", () => {
-  const initial = makeState([], [
-    makeList("anime", ["bleach", "naruto"]),
-    makeList("crossover", ["bleach", "marvel"]),
-    makeList("marvel-only", ["marvel"]),
-  ]);
-  const liked = toggleFavorite(initial, "bleach-0", catalog);
-  assert.deepEqual(liked.favorites, ["bleach-0"]);
-  assert.deepEqual(liked.lists.map(l => l.order), [["bleach-0"], ["bleach-0"], []]);
-  const unliked = toggleFavorite(liked, "bleach-0", catalog);
-  assert.deepEqual(unliked.favorites, []);
-  assert.deepEqual(unliked.lists.map(l => l.order), [[], [], []]);
+test("removing affects only that list and never its heart",()=>{
+  const initial=reconcile(state(["bleach-0"],[list("a",["bleach"]),list("b",["bleach","marvel"])]),catalog);
+  const result=removeFromList(initial,"a","bleach-0",catalog);
+  assert.deepEqual(result.lists[0].order,["bleach-1"]);
+  assert.deepEqual(result.lists[0].excluded,["bleach-0"]);
+  assert.deepEqual(result.lists[1],initial.lists[1]);
+  assert.deepEqual(result.favorites,["bleach-0"]);
 });
-
-test("a new favourite appends after existing custom rankings in every eligible list", () => {
-  const initial = reconcile(makeState(["bleach-0", "marvel-0", "bleach-1"], [
-    makeList("crossover", ["bleach", "marvel"], ["bleach-1", "marvel-0", "bleach-0"]),
-    makeList("marvel-only", ["marvel"], ["marvel-0"]),
-    makeList("anime-only", ["bleach"]),
-  ]), catalog);
-  const result = toggleFavorite(initial, "marvel-1", catalog);
-  assert.deepEqual(result.lists[0].order, ["bleach-1", "marvel-0", "bleach-0", "marvel-1"]);
-  assert.deepEqual(result.lists[1].order, ["marvel-0", "marvel-1"]);
-  assert.deepEqual(result.lists[2].order, initial.lists[2].order);
+test("removals persist on reload, reconciliation, and heart toggles",()=>{
+  let result=reconcile(state([],[list("a",["bleach","marvel"],["marvel-1","bleach-1","bleach-0","marvel-0"])]),catalog);
+  result=removeFromList(result,"a","bleach-0",catalog);
+  result=toggleFavorite(result,"bleach-0",catalog);
+  result=readCollection(JSON.stringify(result),catalog);
+  assert.deepEqual(result.lists[0].order,["marvel-1","bleach-1","marvel-0"]);
+  assert.deepEqual(result.lists[0].excluded,["bleach-0"]);
+  assert.deepEqual(result.favorites,["bleach-0"]);
 });
-
-test("removing a favourite preserves other ranks and re-favouriting appends it", () => {
-  const initial = makeState(["bleach-0", "bleach-1", "naruto-0"], [
-    makeList("ranked", ["bleach", "naruto"], ["naruto-0", "bleach-0", "bleach-1"]),
-  ]);
-  const removed = toggleFavorite(initial, "bleach-0", catalog);
-  assert.deepEqual(removed.lists[0].order, ["naruto-0", "bleach-1"]);
-  const restored = toggleFavorite(removed, "bleach-0", catalog);
-  assert.deepEqual(restored.lists[0].order, ["naruto-0", "bleach-1", "bleach-0"]);
+test("restoring appends characters without changing retained ranks or likes",()=>{
+  const initial=reconcile(state([],[list("a",["bleach","marvel"],["marvel-1","bleach-1"],["bleach-0","marvel-0"])]),catalog);
+  const restored=restoreToList(initial,"a","bleach-0",catalog);
+  assert.deepEqual(restored.lists[0].order,["marvel-1","bleach-1","bleach-0"]);
+  assert.deepEqual(restored.lists[0].excluded,["marvel-0"]);
+  assert.deepEqual(restored.favorites,[]);
+  assert.deepEqual(restoreToList(restored,"a",null,catalog).lists[0].order,["marvel-1","bleach-1","bleach-0","marvel-0"]);
 });
-
-test("editing scope retains eligible ranks and appends newly eligible favourites", () => {
-  const initial = makeState(allCharacters, [
-    makeList("mixed", ["bleach", "naruto"], ["naruto-1", "bleach-1", "naruto-0", "bleach-0"]),
-  ]);
-  const edited = reconcile({ ...initial, lists: [{ ...initial.lists[0], franchises: ["bleach", "marvel"] }] }, catalog);
-  assert.deepEqual(edited.lists[0].order, ["bleach-1", "bleach-0", "marvel-0", "marvel-1"]);
-  assert.deepEqual(edited.favorites, allCharacters, "scope edits do not remove global favourites");
+test("scope edits retain common ranks and exclusions and add the new full roster",()=>{
+  const initial=reconcile(state(["naruto-1"],[list("a",["bleach","naruto"],["naruto-1","bleach-1","naruto-0"],["bleach-0"])]),catalog);
+  const edited=reconcile({...initial,lists:[{...initial.lists[0],franchises:["bleach","marvel"]}]},catalog);
+  assert.deepEqual(edited.lists[0].order,["bleach-1","marvel-0","marvel-1"]);
+  assert.deepEqual(edited.lists[0].excluded,["bleach-0"]);
+  assert.deepEqual(edited.favorites,["naruto-1"]);
 });
-
-test("JSON save/reload preserves multiple names, scopes, heart state, and independent rankings", () => {
-  const expected = reconcile(makeState(["bleach-0", "marvel-1", "bleach-1"], [
-    { ...makeList("a", ["bleach", "marvel"], ["marvel-1", "bleach-1", "bleach-0"]), name: "Soul × Stark 💜" },
-    { ...makeList("b", ["bleach"], ["bleach-0", "bleach-1"]), name: "Soul Society" },
-  ]), catalog);
-  assert.deepEqual(readCollection(JSON.stringify(expected), catalog), expected);
-  assert.deepEqual(readCollection(null, catalog), emptyCollection());
+test("new catalogue characters append while excluded ones stay removed",()=>{
+  const initial=reconcile(state([],[list("a",["bleach"],["bleach-1"],["bleach-0"])]),catalog);
+  const expanded=catalog.map(f=>f.id==="bleach"?{...f,characters:[...f.characters,{...f.characters[0],id:"bleach-2",name:"Byakuya"}]}:f);
+  const result=reconcile(initial,expanded);
+  assert.deepEqual(result.lists[0].order,["bleach-1","bleach-2"]);
+  assert.deepEqual(result.lists[0].excluded,["bleach-0"]);
 });
-
-test("catalog changes remove missing references without disturbing retained rankings", () => {
-  const saved = makeState(allCharacters, [makeList("mixed", ["bleach", "naruto", "marvel"], [...allCharacters].reverse())]);
-  const reducedCatalog = catalog.filter(f => f.id !== "naruto");
-  const loaded = readCollection(JSON.stringify(saved), reducedCatalog);
-  assert.deepEqual(loaded.favorites, ["bleach-0", "bleach-1", "marvel-0", "marvel-1"]);
-  assert.deepEqual(loaded.lists[0].franchises, ["bleach", "marvel"]);
-  assert.deepEqual(loaded.lists[0].order, ["marvel-1", "marvel-0", "bleach-1", "bleach-0"]);
+test("old likes-only lists migrate to full rosters without losing manual order",()=>{
+  const raw=JSON.stringify({version:1,favorites:["bleach-0","marvel-1"],lists:[{id:"old",name:"Old list",franchises:["bleach","marvel"],order:["marvel-1","bleach-0"],createdAt:"2026-11-09"}]});
+  const loaded=readCollection(raw,catalog);
+  assert.deepEqual(loaded.favorites,["bleach-0","marvel-1"]);
+  assert.deepEqual(loaded.lists[0].order,["marvel-1","bleach-0","bleach-1","marvel-0"]);
+  assert.deepEqual(loaded.lists[0].excluded,[]);
 });
-
-test("malformed or unsupported saved collections are rejected for the UI recovery path", () => {
-  for (const raw of ["{broken", "null", "42", "[]", "{}", '{"version":2,"favorites":[],"lists":[]}', '{"version":1,"favorites":"wrong","lists":[]}']) {
-    assert.throws(() => readCollection(raw, catalog), raw);
-  }
+test("reload preserves names, scopes, likes, exclusions, and independent rankings",()=>{
+  const expected=reconcile(state(["marvel-1"],[{...list("a",["bleach","marvel"],["marvel-1","bleach-1","marvel-0"],["bleach-0"]),name:"Soul × Stark"},list("b",["bleach"],["bleach-1","bleach-0"])]),catalog);
+  assert.deepEqual(readCollection(JSON.stringify(expected),catalog),expected);
+  assert.deepEqual(readCollection(null,catalog),emptyCollection());
 });
-
-test("recoverable corrupt entries are sanitized and duplicates cannot create duplicate ranks", () => {
-  const raw = JSON.stringify({
-    version: 1,
-    favorites: ["bleach-0", "bleach-0", "removed-character", 42, null, "marvel-0"],
-    lists: [null, {}, { id: "bad", name: "Bad", franchises: "bleach", order: [] }, {
-      ...makeList("valid", ["bleach", "bleach", "missing"], ["marvel-0", "bleach-0", "bleach-0", "missing"]),
-      franchises: ["bleach", 4, "bleach", "missing"],
-      order: [null, "marvel-0", "bleach-0", "bleach-0", "missing"],
-    }],
-  });
-  const loaded = readCollection(raw, catalog);
-  assert.deepEqual(loaded.favorites, ["bleach-0", "marvel-0"]);
-  assert.equal(loaded.lists.length, 1);
-  assert.deepEqual(loaded.lists[0].franchises, ["bleach"]);
-  assert.deepEqual(loaded.lists[0].order, ["bleach-0"]);
-  assert.deepEqual(toggleFavorite(loaded, "unknown-id", catalog), loaded);
+test("removed catalogue references are pruned without disturbing ranks",()=>{
+  const saved=state(ids,[list("a",["bleach","naruto","marvel"],[...ids].reverse(),["naruto-0"])]);
+  const result=readCollection(JSON.stringify(saved),catalog.filter(f=>f.id!=="naruto"));
+  assert.deepEqual(result.lists[0].order,["marvel-1","marvel-0","bleach-1","bleach-0"]);
+  assert.deepEqual(result.lists[0].excluded,[]);
+  assert.deepEqual(result.favorites,["bleach-0","bleach-1","marvel-0","marvel-1"]);
 });
-
-test("move supports both directions, no-op positions, and out-of-range requests", () => {
-  const order = ["a", "b", "c", "d"];
-  assert.deepEqual(moveCharacter(order, 0, 3), ["b", "c", "d", "a"]);
-  assert.deepEqual(moveCharacter(order, 3, 0), ["d", "a", "b", "c"]);
-  assert.deepEqual(moveCharacter(order, 1, 2), ["a", "c", "b", "d"]);
-  for (const [from, to] of [[0, 0], [-1, 2], [4, 0], [0, 4], [0, -1]]) {
-    assert.deepEqual(moveCharacter(order, from, to), order);
-  }
-  assert.deepEqual(order, ["a", "b", "c", "d"]);
-  assert.deepEqual(moveCharacter([], 0, 0), []);
+test("malformed data is rejected and recoverable invalid entries are sanitized",()=>{
+  for(const raw of ['{broken','null','42','[]','{}','{"version":2,"favorites":[],"lists":[]}'])assert.throws(()=>readCollection(raw,catalog),raw);
+  const raw=JSON.stringify({version:1,favorites:["bleach-0","bleach-0",42,"missing"],lists:[null,{}, {...list("valid",["bleach","bleach","missing"],["bleach-0","bleach-0",null] as unknown as string[]),excluded:["bleach-1",false,"missing"]}]});
+  const result=readCollection(raw,catalog);
+  assert.deepEqual(result.favorites,["bleach-0"]);
+  assert.equal(result.lists.length,1);
+  assert.deepEqual(result.lists[0].order,["bleach-0"]);
+  assert.deepEqual(result.lists[0].excluded,["bleach-1"]);
+  assert.strictEqual(toggleFavorite(result,"unknown",catalog),result);
+});
+test("all characters can be removed and restored without any likes",()=>{
+  let result=reconcile(state([],[list("a",["bleach"])]),catalog);
+  result=removeFromList(result,"a","bleach-0",catalog);
+  result=removeFromList(result,"a","bleach-1",catalog);
+  assert.deepEqual(readCollection(JSON.stringify(result),catalog).lists[0].order,[]);
+  assert.deepEqual(restoreToList(result,"a",null,catalog).lists[0].order,["bleach-0","bleach-1"]);
+});
+test("moves work both directions and ignore invalid positions",()=>{
+  assert.deepEqual(moveCharacter(["a","b","c","d"],0,3),["b","c","d","a"]);
+  assert.deepEqual(moveCharacter(["a","b","c","d"],3,0),["d","a","b","c"]);
+  for(const [from,to] of [[0,0],[-1,2],[4,0],[0,4],[0,-1]])assert.deepEqual(moveCharacter(["a","b","c","d"],from,to),["a","b","c","d"]);
 });

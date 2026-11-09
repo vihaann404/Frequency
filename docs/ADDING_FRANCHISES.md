@@ -39,13 +39,16 @@ Only developers edit the catalog and project asset files. There are no public ca
 
 ## Favourites and saved lists
 
-Hearts are global within a user's collection. Each named list draws only globally favourited characters from its selected franchises, with its own independent order. Newly eligible favourites append to a list; removing a heart removes that character from every list. Editing a list's scope preserves the relative order of retained characters.
+Hearts are independent global likes. Each named list starts with the complete character rosters of its selected franchises, with its own independent order. A list stores `order` and `excluded` character IDs. Removing a character adds its ID to that list’s exclusions; it never unlikes the character or affects another list. Restoring removes the exclusion and appends the character. Newly added catalogue characters append to relevant lists. Editing scope preserves retained ranks and exclusions.
+
+Existing saved v1 lists migrate automatically: their previous order stays at the front and remaining selected-franchise characters are appended. Likes remain unchanged.
 
 The collection is saved in browser `localStorage` under `frequency.collection.v1`. It persists after refresh and reopening the same site in the same browser profile. It does **not** sync across devices, browser profiles, or different site origins. Clearing browser site data removes it; private browsing or blocked storage can limit persistence. Franchise data itself remains in the deployed project, separate from users' collections.
 
 ## Validation
 
 ```sh
+node scripts/validate-catalog.mjs
 node --experimental-strip-types --test tests/collection.test.ts
 npm run build
 ```

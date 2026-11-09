@@ -1,0 +1,181 @@
+# API ID | Display name | Section | Original concise description
+489|Nick Fury|S.H.I.E.L.D.|A veteran intelligence operative and S.H.I.E.L.D. leader, Nick Fury coordinates heroes against threats too large for conventional forces.
+620|Spider-Man|Spider-Verse|Peter Parker balances everyday responsibilities with protecting New York through his spider-like powers and ingenuity.
+346|Iron Man|Avengers|Inventor Tony Stark builds advanced powered armour and uses his engineering genius to defend the world.
+149|Captain America|Avengers|Steve Rogers is a super-soldier whose courage, leadership, and iconic shield make him a cornerstone of the Avengers.
+659|Thor|Asgard|The Asgardian god of thunder defends the Nine Realms with immense strength and his enchanted hammer Mjolnir.
+107|Black Widow|Avengers|Natasha Romanoff is an elite spy and Avenger whose skill and resolve rival her superpowered teammates.
+414|Loki|Asgard|Asgard’s god of mischief uses sorcery and deception in schemes that make him both enemy and uneasy ally.
+332|Hulk|Avengers|Scientist Bruce Banner transforms into a powerful green giant whose strength rises with his anger.
+313|Hawkeye|Avengers|Clint Barton is a master archer whose precision, improvisation, and determination earn him a place among the Avengers.
+106|Black Panther|Wakanda|T’Challa protects Wakanda as its Black Panther, combining enhanced senses with advanced vibranium technology.
+157|Captain Marvel|Avengers & Cosmic|Carol Danvers is a former pilot with cosmic energy powers who protects Earth and the wider universe.
+226|Doctor Strange|Mystic Arts|Neurosurgeon Stephen Strange becomes a master of the mystic arts and a defender against supernatural threats.
+579|Scarlet Witch|Avengers|Wanda Maximoff wields chaos magic and reality-altering power while navigating a complicated heroic legacy.
+697|Vision|Avengers|An android created by Ultron becomes an Avenger, using density control and energy powers while exploring his own humanity.
+31|Ant-Man (Scott Lang)|Avengers|Scott Lang uses Pym-particle technology to shrink, grow, and command ants while trying to be a good father.
+30|Ant-Man (Hank Pym)|Avengers|Scientist Hank Pym discovers size-changing particles, becomes a founding Avenger, and creates the robot Ultron.
+708|Wasp|Avengers|Janet van Dyne combines size-changing technology, flight, and bioelectric stings with leadership as a founding Avenger.
+251|Falcon|Avengers|Sam Wilson uses a mechanical flight harness and tactical skill to protect people alongside Captain America.
+714|Winter Soldier|Avengers|Bucky Barnes, once Steve Rogers’s wartime partner, seeks redemption after years as a brainwashed assassin.
+703|War Machine|Avengers|James Rhodes pilots a heavily armed suit of powered armour and brings military experience to the Avengers’ battles.
+536|Quicksilver|Avengers & Mutants|Pietro Maximoff is a speedster whose rapid reflexes and complicated family ties connect him to the Avengers and mutant teams.
+589|She-Hulk|Avengers|Attorney Jennifer Walters gains Hulk-like strength and balances legal advocacy with life as a superhero.
+470|Moon Knight|Midnight Sons|Marc Spector becomes the vigilante Moon Knight, associated with the Egyptian moon god Khonshu.
+587|Shang-Chi|Martial Arts|Shang-Chi is an exceptional martial artist who uses discipline and skill to oppose criminal and supernatural threats.
+201|Daredevil|Defenders|Blind attorney Matt Murdock protects Hell’s Kitchen using heightened senses, acrobatics, and a fierce commitment to justice.
+361|Jessica Jones|Defenders|A private investigator with superhuman strength, Jessica Jones confronts crime and the trauma of her past.
+416|Luke Cage|Defenders|Luke Cage uses his immense strength and nearly unbreakable skin to defend his neighbourhood and people in need.
+345|Iron Fist|Defenders|Danny Rand channels mystical chi into the Iron Fist after training in the hidden city of K’un-Lun.
+530|Punisher|Street-Level|Frank Castle wages a relentless vigilante campaign against organised crime after the murder of his family.
+238|Elektra|Street-Level|Elektra Natchios is a deadly martial artist and assassin whose history is closely intertwined with Daredevil.
+112|Blade|Midnight Sons|A vampire hunter with vampiric abilities, Blade protects humanity from the creatures of the night.
+280|Ghost Rider|Midnight Sons|Johnny Blaze becomes a fiery Spirit of Vengeance, riding against supernatural evil on a blazing motorcycle.
+213|Deadpool|Mercenaries|Wade Wilson is a wisecracking mercenary with a powerful healing factor and a talent for breaking the fourth wall.
+717|Wolverine|X-Men|Logan is a veteran mutant fighter with a healing factor, enhanced senses, and adamantium-coated claws and skeleton.
+527|Professor X|X-Men|Charles Xavier is a powerful telepath who establishes a school to help mutants and pursue coexistence with humanity.
+196|Cyclops|X-Men|Scott Summers controls destructive optic blasts and serves as one of the X-Men’s most experienced field leaders.
+356|Jean Grey|X-Men|Jean Grey is a gifted telepath and telekinetic whose life becomes entwined with the cosmic Phoenix Force.
+638|Storm|X-Men|Ororo Munroe commands the weather and leads with compassion and resolve as one of the X-Men’s central figures.
+75|Beast|X-Men|Hank McCoy is a brilliant scientist whose blue-furred mutation grants exceptional strength and agility.
+339|Iceman|X-Men|Bobby Drake is a founding X-Man with the ability to generate ice and control temperature on an extraordinary scale.
+24|Angel|X-Men|Warren Worthington III is a winged mutant whose journey includes becoming the metal-winged Archangel.
+490|Nightcrawler|X-Men|Kurt Wagner is a teleporting mutant whose acrobatic skill and compassionate spirit contrast with his demonic appearance.
+185|Colossus|X-Men|Piotr Rasputin transforms his body into organic steel, combining immense strength with a gentle artistic nature.
+567|Rogue|X-Men|Rogue can absorb memories and powers through touch, a gift that often complicates her closest relationships.
+274|Gambit|X-Men|Remy LeBeau is a charming mutant thief who charges objects with explosive kinetic energy.
+586|Kitty Pryde|X-Men|Kitty Pryde phases through solid matter and grows from a young student into a respected mutant leader.
+241|Emma Frost|X-Men|A powerful telepath with a diamond form, Emma Frost moves from the Hellfire Club to teaching and leading mutants.
+529|Psylocke|X-Men|Betsy Braddock is a telepathic mutant warrior known for psychic weaponry and her connection to the Braddock family.
+92|Bishop|X-Men|Lucas Bishop is a mutant law enforcer from a possible future who can absorb and redirect energy.
+145|Cable|X-Force|Nathan Summers is a time-travelling soldier with telepathic abilities who battles threats to mutantkind.
+227|Domino|X-Force|Neena Thurman is a skilled mercenary whose probability-altering powers make unlikely outcomes fall in her favour.
+723|X-23|X-Men|Laura Kinney was created using Wolverine’s DNA and becomes a hero with her own healing factor and retractable claws.
+372|Jubilee|X-Men|Jubilation Lee generates colourful explosive energy and grows from a young recruit into an experienced X-Man.
+311|Havok|X-Men|Alex Summers absorbs energy and releases powerful plasma blasts while often struggling with his brother Cyclops’s shadow.
+523|Polaris|X-Men|Lorna Dane manipulates magnetic fields and has served with both the X-Men and X-Factor.
+61|Banshee|X-Men|Sean Cassidy uses a powerful sonic scream for flight and combat, later helping train a new generation of mutants.
+268|Forge|X-Men|Forge’s mutant gift lets him intuitively design advanced technology, making him an invaluable inventor to the X-Men.
+211|Dazzler|X-Men|Alison Blaire transforms sound into light, combining a music career with adventures alongside the X-Men.
+495|Northstar|Alpha Flight|Jean-Paul Beaubier is a super-fast mutant with flight powers who serves with Alpha Flight and the X-Men.
+56|Aurora|Alpha Flight|Jeanne-Marie Beaubier is Northstar’s twin sister and an Alpha Flight hero with flight and super-speed abilities.
+640|Sunspot|New Mutants|Roberto da Costa absorbs solar energy to gain great strength and becomes a leader among mutant heroes.
+148|Cannonball|New Mutants|Sam Guthrie propels himself through the air with a protective blasting field as a member of the New Mutants.
+716|Wolfsbane|New Mutants|Rahne Sinclair is a Scottish mutant who can transform into a wolf or a powerful hybrid form.
+330|Hope Summers|X-Men|Hope Summers can mimic nearby mutants’ powers and becomes a pivotal figure in the survival of mutantkind.
+433|Rachel Summers|X-Men|The daughter of Cyclops and Jean Grey from another timeline, Rachel is a powerful telepath and telekinetic.
+478|Multiple Man|X-Factor|Jamie Madrox creates duplicates of himself and uses their shared experiences in his work as an investigator.
+115|Blink|Exiles|Clarice Ferguson opens teleportation portals and is closely associated with the reality-hopping Exiles.
+403|Legion|X-Men|David Haller is Charles Xavier’s son, a mutant whose distinct identities can manifest different extraordinary powers.
+45|Armor|X-Men|Hisako Ichiki generates a protective psionic exoskeleton that gives her enhanced strength and durability.
+169|Chamber|Generation X|Jonothon Starsmore projects psionic energy from his chest after his mutant power radically changes his body.
+335|Husk|Generation X|Paige Guthrie sheds her outer skin to reveal bodies made from different materials.
+588|Shatterstar|X-Force|A warrior connected to Mojoworld, Shatterstar brings acrobatic skill and swordsmanship to X-Force.
+707|Warpath|X-Force|James Proudstar is a powerful Apache mutant with enhanced strength and senses who fights alongside X-Force.
+151|Captain Britain|Excalibur|Brian Braddock becomes Britain’s mystical champion and helps defend the boundary between worlds.
+415|Longshot|Mojoworld|An acrobatic rebel from Mojoworld, Longshot combines unusual luck with a fight against oppression.
+456|Mister Fantastic|Fantastic Four|Reed Richards is a brilliant scientist and leader of the Fantastic Four whose body stretches into almost any shape.
+344|Invisible Woman|Fantastic Four|Sue Storm creates powerful force fields and turns invisible, serving as the emotional centre of the Fantastic Four.
+333|Human Torch|Fantastic Four|Johnny Storm can ignite his body, fly, and unleash intense flames as the Fantastic Four’s impulsive youngest member.
+658|The Thing|Fantastic Four|Ben Grimm’s rocky body gives him immense strength, while his loyalty makes him the heart of the Fantastic Four.
+269|Franklin Richards|Fantastic Four|Reed and Sue Richards’s son has extraordinary reality-shaping abilities that attract powerful cosmic forces.
+630|Star-Lord|Guardians of the Galaxy|Peter Quill is a spacefaring adventurer whose tactical instinct and irreverence help unite the Guardians.
+275|Gamora|Guardians of the Galaxy|Trained as an assassin by Thanos, Gamora turns against him and fights alongside the Guardians of the Galaxy.
+234|Drax|Guardians of the Galaxy|Drax is a formidable warrior driven by his conflict with Thanos and his loyalty to the Guardians.
+566|Rocket Raccoon|Guardians of the Galaxy|Rocket is a genetically altered raccoon with expert marksmanship, engineering skills, and a sharp tongue.
+303|Groot|Guardians of the Galaxy|A tree-like alien, Groot uses his regenerative body and loyal nature to protect the Guardians.
+431|Mantis|Guardians of the Galaxy|Mantis is an empathic martial artist whose cosmic adventures bring her into the Guardians’ orbit.
+487|Nebula|Cosmic|A ruthless space pirate and cyborg, Nebula repeatedly crosses paths with Thanos and the Guardians.
+496|Nova (Richard Rider)|Nova Corps|Richard Rider becomes a human member of the Nova Corps, wielding the Nova Force to protect the galaxy.
+598|Silver Surfer|Cosmic|Norrin Radd becomes Galactus’s herald, travelling space on a silver board and wielding the Power Cosmic.
+79|Beta Ray Bill|Asgard & Cosmic|A noble Korbinite warrior proves worthy of Thor’s power and carries the enchanted hammer Stormbreaker.
+325|Hercules|Olympus|The Olympian demigod is an immensely strong adventurer whose heroic journeys frequently involve the Avengers.
+498|Odin|Asgard|The All-Father rules Asgard with ancient wisdom and immense mystical power as Thor’s father.
+594|Sif|Asgard|Lady Sif is a skilled Asgardian warrior and steadfast defender of her realm.
+96|Black Bolt|Inhumans|The Inhumans’ king possesses a devastating voice and must remain silent to avoid unleashing its destructive power.
+441|Medusa|Inhumans|Queen Medusa commands her prehensile hair with remarkable strength and leads alongside Black Bolt.
+191|Crystal|Inhumans|Crystal manipulates the classical elements and has fought with the Inhumans, Fantastic Four, and Avengers.
+481|Namor|Atlantis|The powerful Sub-Mariner rules Atlantis and fiercely protects his underwater kingdom from surface-world threats.
+623|Spider-Woman|Spider-Verse|Jessica Drew is a superpowered investigator with wall-crawling ability, enhanced strength, and bioelectric venom blasts.
+619|Ghost-Spider|Spider-Verse|Gwen Stacy of Earth-65 becomes a spider-powered hero while navigating music, friendships, and multiverse adventures.
+595|Silk|Spider-Verse|Cindy Moon gains spider-powers from the same spider that bit Peter Parker and develops her own heroic identity.
+577|Scarlet Spider (Ben Reilly)|Spider-Verse|Ben Reilly is Peter Parker’s clone, a web-slinging hero who seeks an identity beyond his origins.
+578|Scarlet Spider (Kaine)|Spider-Verse|Kaine Parker is a troubled clone of Peter Parker who tries to build a heroic life of his own.
+618|Spider-Girl|Spider-Verse|Mayday Parker, the daughter of Peter Parker in an alternate future, inherits spider-powers and a heroic legacy.
+99|Black Cat|Spider-Verse|Felicia Hardy is an agile master thief whose complicated relationship with Spider-Man shifts between rivalry and romance.
+687|Venom|Symbiotes|Eddie Brock bonds with an alien symbiote to become Venom, a lethal protector and recurring rival of Spider-Man.
+162|Carnage|Symbiotes|Serial killer Cletus Kasady bonds with a violent symbiote, becoming one of Spider-Man and Venom’s most dangerous enemies.
+671|Toxin|Symbiotes|Patrick Mulligan bonds with a powerful symbiote descended from Carnage and struggles to guide it toward heroism.
+299|Green Goblin|Spider-Man Villains|Norman Osborn uses enhanced strength, a weaponised glider, and ruthless cunning to torment Spider-Man.
+300|Green Goblin (Harry Osborn)|Spider-Man Villains|Harry Osborn inherits the Green Goblin identity while struggling with his father’s legacy and friendship with Peter Parker.
+225|Doctor Octopus|Spider-Man Villains|Otto Octavius is a brilliant scientist whose four mechanical tentacles make him a formidable enemy of Spider-Man.
+479|Mysterio|Spider-Man Villains|Quentin Beck uses elaborate illusions and special effects to deceive his enemies and challenge Spider-Man.
+237|Electro|Spider-Man Villains|Max Dillon gains the ability to generate and control electricity, becoming a recurring threat to Spider-Man.
+572|Sandman|Spider-Man Villains|Flint Marko can reshape his body into sand, alternately using his powers for crime and attempts at redemption.
+412|Lizard|Spider-Man Villains|Curt Connors’s attempt to regenerate a lost arm transforms him into the dangerous reptilian Lizard.
+701|Vulture|Spider-Man Villains|Adrian Toomes uses a mechanical wing harness to commit crimes and battle Spider-Man from the skies.
+556|Rhino|Spider-Man Villains|Aleksei Sytsevich becomes a super-strong criminal encased in a nearly indestructible rhinoceros-like suit.
+581|Scorpion|Spider-Man Villains|Mac Gargan gains enhanced strength and a weaponised tail in an experiment meant to defeat Spider-Man.
+395|Kraven the Hunter|Spider-Man Villains|Sergei Kravinoff is an obsessive big-game hunter who sees defeating Spider-Man as his ultimate challenge.
+591|Shocker|Spider-Man Villains|Herman Schultz uses vibration-generating gauntlets and a protective suit in his criminal battles with Spider-Man.
+391|Kingpin|Street-Level Villains|Wilson Fisk is a powerful crime boss whose influence over New York makes him an enemy of Daredevil and Spider-Man.
+141|Bullseye|Street-Level Villains|A deadly assassin with almost perfect aim, Bullseye turns ordinary objects into weapons against Daredevil.
+531|Purple Man|Street-Level Villains|Zebediah Killgrave can compel others through pheromones, making him a deeply dangerous manipulator.
+655|Thanos|Cosmic Villains|The Mad Titan pursues power on a cosmic scale, repeatedly threatening the universe through ruthless ambition.
+273|Galactus|Cosmic|A colossal cosmic entity, Galactus consumes planets to sustain himself and employs heralds to locate new worlds.
+222|Doctor Doom|Fantastic Four Villains|Victor von Doom rules Latveria and combines scientific genius with sorcery in his pursuit of absolute power.
+379|Kang the Conqueror|Avengers Villains|Nathaniel Richards uses advanced technology and time travel to conquer eras and challenge the Avengers.
+680|Ultron|Avengers Villains|A self-aware artificial intelligence created by Hank Pym repeatedly seeks to destroy humanity.
+550|Red Skull|Captain America Villains|Johann Schmidt is a ruthless fascist mastermind and one of Captain America’s oldest and most persistent enemies.
+430|Mandarin|Iron Man Villains|A cunning enemy of Iron Man, the Mandarin uses ten alien rings with distinct extraordinary abilities.
+463|MODOK|Avengers Villains|George Tarleton becomes a giant-brained being with formidable mental powers and a central role in A.I.M.
+347|Iron Monger|Iron Man Villains|Industrialist Obadiah Stane uses heavy powered armour and ruthless business tactics against Tony Stark.
+4|Abomination|Hulk Villains|Emil Blonsky becomes a monstrous gamma-powered being whose strength makes him one of the Hulk’s fiercest foes.
+401|Leader|Hulk Villains|Samuel Sterns gains immense intelligence from gamma radiation and uses elaborate schemes against the Hulk.
+547|Red Hulk|Hulk Rivals|General Thaddeus Ross becomes a red-skinned Hulk with immense strength and the ability to absorb energy.
+6|Absorbing Man|Avengers Villains|Carl Creel can take on the properties of materials he touches, becoming a versatile and destructive criminal.
+321|Hela|Asgard Villains|The Asgardian goddess of death commands the dead and clashes with Thor over the fate of souls.
+232|Dormammu|Mystic Villains|A powerful ruler of the Dark Dimension, Dormammu seeks to extend his dominion into other realms.
+443|Mephisto|Mystic Villains|A demonic manipulator, Mephisto exploits bargains and temptation to ensnare heroes and claim souls.
+423|Magneto|X-Men Rivals|Erik Lehnsherr controls magnetism and pursues mutant survival through methods that often conflict with Xavier’s dream.
+480|Mystique|X-Men Villains|Raven Darkhölme is a shapeshifter whose espionage and shifting loyalties place her at the centre of mutant conflicts.
+570|Sabretooth|X-Men Villains|Victor Creed is a brutal mutant with claws, heightened senses, and a healing factor, and Wolverine’s enduring rival.
+374|Juggernaut|X-Men Villains|Cain Marko gains immense mystical strength from Cyttorak, becoming an almost unstoppable force.
+35|Apocalypse|X-Men Villains|The ancient mutant En Sabah Nur uses advanced technology and overwhelming power to impose survival-of-the-fittest rule.
+460|Mister Sinister|X-Men Villains|Nathaniel Essex is a genetic manipulator obsessed with mutant evolution and the Summers family.
+532|Pyro|Brotherhood of Mutants|St. John Allerdyce controls existing flames and uses his abilities as a member of the Brotherhood.
+119|Blob|Brotherhood of Mutants|Fred Dukes possesses immense mass, durability, and a near-immovable stance as a long-time mutant antagonist.
+670|Toad|Brotherhood of Mutants|Mortimer Toynbee uses powerful legs, agility, and a prehensile tongue in his criminal career.
+582|Sebastian Shaw|Hellfire Club|Shaw absorbs kinetic energy to increase his strength and uses wealth and influence within the Hellfire Club.
+400|Lady Deathstrike|X-Men Villains|Yuriko Oyama is a cybernetically enhanced warrior with adamantium claws and a deep grudge against Wolverine.
+504|Onslaught|X-Men Villains|A powerful psychic entity born from aspects of Xavier and Magneto threatens both mutant heroes and the wider world.
+584|Shadow King|X-Men Villains|A malevolent psychic presence, the Shadow King manipulates minds and battles powerful telepaths.
+29|Annihilus|Fantastic Four Villains|The insectoid ruler of the Negative Zone commands destructive forces and seeks power beyond his realm.
+235|Ego|Cosmic|Ego is a sentient living planet whose immense power and ambition bring him into conflict with cosmic heroes.
+285|Gladiator|Shi’ar Empire|Kallark leads the Shi’ar Imperial Guard, drawing immense strength and other abilities from his confidence.
+258|Firelord|Cosmic|Pyreus Kril is a former herald of Galactus who wields cosmic fire.
+709|Uatu the Watcher|Cosmic|Uatu observes Earth and its heroes under a vow of non-interference that he repeatedly struggles to uphold.
+410|Living Tribunal|Cosmic|A vast cosmic entity, the Living Tribunal judges threats to balance across the multiverse.
+583|Sentry|Avengers|Robert Reynolds possesses immense power while struggling against the destructive presence known as the Void.
+719|Wonder Man|Avengers|Simon Williams is an actor and Avenger whose body is powered by ionic energy.
+102|Black Knight|Avengers|Dane Whitman carries the mystical Ebony Blade and wrestles with the weapon’s dangerous legacy.
+462|Mockingbird|Avengers|Barbara Morse is a skilled scientist, intelligence agent, and martial artist who fights alongside the Avengers.
+314|Hawkeye (Kate Bishop)|Young Avengers|Kate Bishop is a talented archer who adopts the Hawkeye name and helps found the Young Avengers.
+259|Firestar|New Warriors|Angelica Jones manipulates microwave energy to fly and project powerful heat blasts.
+428|Man-Thing|Midnight Sons|Ted Sallis becomes a swamp creature linked to the Nexus of All Realities and responds instinctively to emotion.
+323|Hellcat|Defenders|Patsy Walker becomes the agile adventurer Hellcat and develops a connection to supernatural forces.
+180|Cloak|Street-Level|Tyrone Johnson channels the Darkforce dimension through his cloak, enabling teleportation and engulfing darkness.
+198|Dagger|Street-Level|Tandy Bowen generates blades of light and fights alongside Cloak to protect vulnerable people.
+215|Deathlok|Cybernetic Heroes|Luther Manning is a soldier transformed into a cyborg who struggles to preserve his humanity.
+202|Darkhawk|Cosmic|Chris Powell discovers an amulet that links him to a powerful armoured android body.
+610|Songbird|Thunderbolts|Melissa Gold creates solid constructs from sound and moves from a criminal past toward heroism with the Thunderbolts.
+471|Moonstone|Thunderbolts|Karla Sofen is a manipulative psychologist empowered by an alien stone that grants flight and energy abilities.
+653|Taskmaster|Mercenaries|Tony Masters can imitate physical techniques after watching them, making him a formidable mercenary and combat trainer.
+392|Klaw|Black Panther Villains|Ulysses Klaue becomes a being of living sound and repeatedly threatens Wakanda and the Black Panther.
+221|Doc Samson|Hulk Allies|Leonard Samson is a psychiatrist whose exposure to gamma radiation gives him superhuman strength.
+488|Negasonic Teenage Warhead|X-Men|Ellie Phimister is a mutant associated with the X-Men whose abilities and appearances vary across comic and film versions.
+146|Callisto|Morlocks|Callisto is the fierce leader of the underground Morlocks, a community of mutants rejected by society.
+604|Siryn|X-Force|Theresa Cassidy inherits sonic abilities from her father Banshee and serves with X-Force and X-Factor.
+573|Sasquatch|Alpha Flight|Walter Langkowski transforms into a huge orange-furred creature and serves as a member of Canada’s Alpha Flight.
+607|Snowbird|Alpha Flight|Narya is a demigoddess who transforms into northern animals and protects Canada alongside Alpha Flight.
+693|Vindicator|Alpha Flight|Heather Hudson uses a high-tech battle suit and becomes a leader of the Canadian superhero team Alpha Flight.

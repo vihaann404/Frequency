@@ -1,0 +1,1318 @@
+{
+  "breaking-bad": {
+    "Walter White": {
+      "name": "Walter White",
+      "page": "https://www.tvmaze.com/characters/45529/breaking-bad-walter-white",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/2404.jpg"
+    },
+    "Jesse Pinkman": {
+      "name": "Jesse Pinkman",
+      "page": "https://www.tvmaze.com/characters/45531/breaking-bad-jesse-pinkman",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/2408.jpg"
+    },
+    "Skyler White": {
+      "name": "Skyler White",
+      "page": "https://www.tvmaze.com/characters/45530/breaking-bad-skyler-white",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/2409.jpg"
+    },
+    "Walter White Jr.": {
+      "name": "Walter White Jr.",
+      "page": "https://www.tvmaze.com/characters/45534/breaking-bad-walter-white-jr",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/2405.jpg"
+    },
+    "Hank Schrader": {
+      "name": "Hank Schrader",
+      "page": "https://www.tvmaze.com/characters/45532/breaking-bad-hank-schrader",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/2407.jpg"
+    },
+    "Marie Schrader": {
+      "name": "Marie Schrader",
+      "page": "https://www.tvmaze.com/characters/45533/breaking-bad-marie-schrader",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/2406.jpg"
+    },
+    "Saul Goodman": {
+      "name": "Saul Goodman",
+      "page": "https://www.tvmaze.com/characters/45535/breaking-bad-saul-goodman",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/2403.jpg"
+    },
+    "Michael 'Mike' Ehrmantraut": {
+      "name": "Michael 'Mike' Ehrmantraut",
+      "page": "https://www.tvmaze.com/characters/45537/breaking-bad-michael-mike-ehrmantraut",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/2401.jpg"
+    },
+    "Gustavo 'Gus' Fring": {
+      "name": "Gustavo 'Gus' Fring",
+      "page": "https://www.tvmaze.com/characters/45536/breaking-bad-gustavo-gus-fring",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/2402.jpg"
+    },
+    "Todd Alquist": {
+      "name": "Todd Alquist",
+      "page": "https://www.tvmaze.com/characters/45539/breaking-bad-todd-alquist",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/2411.jpg"
+    },
+    "Lydia Rodarte-Quayle": {
+      "name": "Lydia Rodarte-Quayle",
+      "page": "https://www.tvmaze.com/characters/45538/breaking-bad-lydia-rodarte-quayle",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/2410.jpg"
+    },
+    "Steven Gomez": {
+      "name": "Steven Gomez",
+      "page": "https://www.tvmaze.com/characters/45542/breaking-bad-steven-gomez",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/2413.jpg"
+    },
+    "Skinny Pete": {
+      "name": "Skinny Pete",
+      "page": "https://www.tvmaze.com/characters/45564/breaking-bad-skinny-pete",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/4180.jpg"
+    },
+    "Brandon \"Badger\" Mayhew": {
+      "name": "Brandon \"Badger\" Mayhew",
+      "page": "https://www.tvmaze.com/characters/45571/breaking-bad-brandon-badger-mayhew",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/4181.jpg"
+    },
+    "Ted Beneke": {
+      "name": "Ted Beneke",
+      "page": "https://www.tvmaze.com/characters/45632/breaking-bad-ted-beneke",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/2412.jpg"
+    },
+    "Huell Babineaux": {
+      "name": "Huell Babineaux",
+      "page": "https://www.tvmaze.com/characters/45893/breaking-bad-huell-babineaux",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/520/1302005.jpg"
+    },
+    "ASAC George Merkert": {
+      "name": "ASAC George Merkert",
+      "page": "https://www.tvmaze.com/characters/45606/breaking-bad-asac-george-merkert",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1288989.jpg"
+    },
+    "Jane Margolis": {
+      "name": "Jane Margolis",
+      "page": "https://www.tvmaze.com/characters/45622/breaking-bad-jane-margolis",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1288987.jpg"
+    },
+    "Tyrus": {
+      "name": "Tyrus",
+      "page": "https://www.tvmaze.com/characters/45898/breaking-bad-tyrus",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/521/1303320.jpg"
+    },
+    "Carmen Molina": {
+      "name": "Carmen Molina",
+      "page": "https://www.tvmaze.com/characters/45543/breaking-bad-carmen-molina",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1288995.jpg"
+    },
+    "Francesca": {
+      "name": "Francesca",
+      "page": "https://www.tvmaze.com/characters/45642/breaking-bad-francesca",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1288996.jpg"
+    },
+    "Andrea Cantillo": {
+      "name": "Andrea Cantillo",
+      "page": "https://www.tvmaze.com/characters/45837/breaking-bad-andrea-cantillo",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/519/1299042.jpg"
+    },
+    "Tio Salamanca": {
+      "name": "Tio Salamanca",
+      "page": "https://www.tvmaze.com/characters/45603/breaking-bad-tio-salamanca",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1288988.jpg"
+    },
+    "Brock": {
+      "name": "Brock",
+      "page": "https://www.tvmaze.com/characters/45839/breaking-bad-brock",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/519/1299044.jpg"
+    },
+    "Kenny": {
+      "name": "Kenny",
+      "page": "https://www.tvmaze.com/characters/46109/breaking-bad-kenny",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/525/1313748.jpg"
+    },
+    "Dr. Delcavoli": {
+      "name": "Dr. Delcavoli",
+      "page": "https://www.tvmaze.com/characters/45569/breaking-bad-dr-delcavoli",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1288997.jpg"
+    },
+    "Victor": {
+      "name": "Victor",
+      "page": "https://www.tvmaze.com/characters/45748/breaking-bad-victor",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1288998.jpg"
+    },
+    "Gale Boetticher": {
+      "name": "Gale Boetticher",
+      "page": "https://www.tvmaze.com/characters/45764/breaking-bad-gale-boetticher",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/516/1291572.jpg"
+    },
+    "Jack Welker": {
+      "name": "Jack Welker",
+      "page": "https://www.tvmaze.com/characters/46108/breaking-bad-jack-welker",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/525/1313749.jpg"
+    },
+    "S.A.C. Ramey": {
+      "name": "S.A.C. Ramey",
+      "page": "https://www.tvmaze.com/characters/45610/breaking-bad-sac-ramey",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289000.jpg"
+    },
+    "Leonel Salamanca": {
+      "name": "Leonel Salamanca",
+      "page": "https://www.tvmaze.com/characters/45692/breaking-bad-leonel-salamanca",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289002.jpg"
+    },
+    "Bogdan": {
+      "name": "Bogdan",
+      "page": "https://www.tvmaze.com/characters/45544/breaking-bad-bogdan",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289010.jpg"
+    },
+    "Gretchen Schwartz": {
+      "name": "Gretchen Schwartz",
+      "page": "https://www.tvmaze.com/characters/45557/breaking-bad-gretchen-schwartz",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289013.jpg"
+    },
+    "Mrs. Pinkman": {
+      "name": "Mrs. Pinkman",
+      "page": "https://www.tvmaze.com/characters/45561/breaking-bad-mrs-pinkman",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289016.jpg"
+    },
+    "Marco Salamanca": {
+      "name": "Marco Salamanca",
+      "page": "https://www.tvmaze.com/characters/45691/breaking-bad-marco-salamanca",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289005.jpg"
+    },
+    "Patrick Kuby": {
+      "name": "Patrick Kuby",
+      "page": "https://www.tvmaze.com/characters/45903/breaking-bad-patrick-kuby",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/521/1303782.jpg"
+    },
+    "Frankie": {
+      "name": "Frankie",
+      "page": "https://www.tvmaze.com/characters/46121/breaking-bad-frankie",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/525/1313759.jpg"
+    },
+    "Lester": {
+      "name": "Lester",
+      "page": "https://www.tvmaze.com/characters/46122/breaking-bad-lester",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/526/1316224.jpg"
+    },
+    "Matt": {
+      "name": "Matt",
+      "page": "https://www.tvmaze.com/characters/46123/breaking-bad-matt",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/526/1316225.jpg"
+    },
+    "Mr. Pinkman": {
+      "name": "Mr. Pinkman",
+      "page": "https://www.tvmaze.com/characters/45562/breaking-bad-mr-pinkman",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289022.jpg"
+    },
+    "Tuco Salamanca": {
+      "name": "Tuco Salamanca",
+      "page": "https://www.tvmaze.com/characters/45581/breaking-bad-tuco-salamanca",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289023.jpg"
+    },
+    "Sgt. Tim Roberts": {
+      "name": "Sgt. Tim Roberts",
+      "page": "https://www.tvmaze.com/characters/45604/breaking-bad-sgt-tim-roberts",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289024.jpg"
+    },
+    "Clovis": {
+      "name": "Clovis",
+      "page": "https://www.tvmaze.com/characters/45607/breaking-bad-clovis",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289025.jpg"
+    },
+    "Combo": {
+      "name": "Combo",
+      "page": "https://www.tvmaze.com/characters/45625/breaking-bad-combo",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289027.jpg"
+    },
+    "Donald Margolis": {
+      "name": "Donald Margolis",
+      "page": "https://www.tvmaze.com/characters/45649/breaking-bad-donald-margolis",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289029.jpg"
+    },
+    "Group Leader": {
+      "name": "Group Leader",
+      "page": "https://www.tvmaze.com/characters/45689/breaking-bad-group-leader",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289033.jpg"
+    },
+    "Gaff": {
+      "name": "Gaff",
+      "page": "https://www.tvmaze.com/characters/45923/breaking-bad-gaff",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/522/1306492.jpg"
+    },
+    "Declan's Driver": {
+      "name": "Declan's Driver",
+      "page": "https://www.tvmaze.com/characters/46102/breaking-bad-declans-driver",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/525/1313750.jpg"
+    },
+    "Krazy-8": {
+      "name": "Krazy-8",
+      "page": "https://www.tvmaze.com/characters/45540/breaking-bad-krazy-8",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289037.jpg"
+    },
+    "Elliott Schwartz": {
+      "name": "Elliott Schwartz",
+      "page": "https://www.tvmaze.com/characters/45570/breaking-bad-elliott-schwartz",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289040.jpg"
+    },
+    "Rival Dealer #2": {
+      "name": "Rival Dealer #2",
+      "page": "https://www.tvmaze.com/characters/45654/breaking-bad-rival-dealer-2",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289043.jpg"
+    },
+    "Rival Dealer #1": {
+      "name": "Rival Dealer #1",
+      "page": "https://www.tvmaze.com/characters/45661/breaking-bad-rival-dealer-1",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289046.jpg"
+    },
+    "Pamela": {
+      "name": "Pamela",
+      "page": "https://www.tvmaze.com/characters/45690/breaking-bad-pamela",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/533/1334820.jpg"
+    },
+    "Juan Bolsa": {
+      "name": "Juan Bolsa",
+      "page": "https://www.tvmaze.com/characters/45749/breaking-bad-juan-bolsa",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/516/1290179.jpg"
+    },
+    "Janice": {
+      "name": "Janice",
+      "page": "https://www.tvmaze.com/characters/45758/breaking-bad-janice",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/523/1307870.jpg"
+    },
+    "Old Joe": {
+      "name": "Old Joe",
+      "page": "https://www.tvmaze.com/characters/45765/breaking-bad-old-joe",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/516/1291573.jpg"
+    },
+    "Dennis Markowski": {
+      "name": "Dennis Markowski",
+      "page": "https://www.tvmaze.com/characters/46065/breaking-bad-dennis-markowski",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/524/1310877.jpg"
+    },
+    "Detective Kalanchoe": {
+      "name": "Detective Kalanchoe",
+      "page": "https://www.tvmaze.com/characters/46069/breaking-bad-detective-kalanchoe",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/524/1310878.jpg"
+    },
+    "Detective Munn": {
+      "name": "Detective Munn",
+      "page": "https://www.tvmaze.com/characters/46070/breaking-bad-detective-munn",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/524/1310879.jpg"
+    },
+    "Kaylee": {
+      "name": "Kaylee",
+      "page": "https://www.tvmaze.com/characters/46083/breaking-bad-kaylee",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/516/1290181.jpg"
+    },
+    "Declan": {
+      "name": "Declan",
+      "page": "https://www.tvmaze.com/characters/46100/breaking-bad-declan",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/525/1313754.jpg"
+    },
+    "Emilio": {
+      "name": "Emilio",
+      "page": "https://www.tvmaze.com/characters/45541/breaking-bad-emilio",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/515/1289059.jpg"
+    },
+    "Wendy": {
+      "name": "Wendy",
+      "page": "https://www.tvmaze.com/characters/45609/breaking-bad-wendy",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/519/1299387.jpg"
+    },
+    "Louis": {
+      "name": "Louis",
+      "page": "https://www.tvmaze.com/characters/45617/breaking-bad-louis",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/516/1291918.jpg"
+    },
+    "Dr. Victor Bravenec": {
+      "name": "Dr. Victor Bravenec",
+      "page": "https://www.tvmaze.com/characters/45653/breaking-bad-dr-victor-bravenec",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/523/1307871.jpg"
+    },
+    "Pollos Manager": {
+      "name": "Pollos Manager",
+      "page": "https://www.tvmaze.com/characters/45766/breaking-bad-pollos-manager",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/516/1291919.jpg"
+    },
+    "Tomas": {
+      "name": "Tomas",
+      "page": "https://www.tvmaze.com/characters/45840/breaking-bad-tomas",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/516/1291920.jpg"
+    },
+    "Grandma": {
+      "name": "Grandma",
+      "page": "https://www.tvmaze.com/characters/45841/breaking-bad-grandma",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/519/1299046.jpg"
+    },
+    "Chow": {
+      "name": "Chow",
+      "page": "https://www.tvmaze.com/characters/45886/breaking-bad-chow",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/519/1299388.jpg"
+    },
+    "Lawson": {
+      "name": "Lawson",
+      "page": "https://www.tvmaze.com/characters/45897/breaking-bad-lawson",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/523/1307872.jpg"
+    },
+    "Sketchy": {
+      "name": "Sketchy",
+      "page": "https://www.tvmaze.com/characters/45904/breaking-bad-sketchy",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/523/1307873.jpg"
+    },
+    "Don Eladio": {
+      "name": "Don Eladio",
+      "page": "https://www.tvmaze.com/characters/45936/breaking-bad-don-eladio",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/523/1307874.jpg"
+    },
+    "Doctor": {
+      "name": "Doctor",
+      "page": "https://www.tvmaze.com/characters/45946/breaking-bad-doctor",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/523/1308980.jpg"
+    },
+    "Ron": {
+      "name": "Ron",
+      "page": "https://www.tvmaze.com/characters/46091/breaking-bad-ron",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/525/1313756.jpg"
+    },
+    "Fernando": {
+      "name": "Fernando",
+      "page": "https://www.tvmaze.com/characters/46097/breaking-bad-fernando",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/524/1311140.jpg"
+    },
+    "TV Reporter": {
+      "name": "TV Reporter",
+      "page": "https://www.tvmaze.com/characters/46104/breaking-bad-tv-reporter",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/533/1334384.jpg"
+    },
+    "Dan Wachsberger": {
+      "name": "Dan Wachsberger",
+      "page": "https://www.tvmaze.com/characters/46105/breaking-bad-dan-wachsberger",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/525/1313757.jpg"
+    },
+    "DEA Agent Scott": {
+      "name": "DEA Agent Scott",
+      "page": "https://www.tvmaze.com/characters/46113/breaking-bad-dea-agent-scott",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/526/1316264.jpg"
+    },
+    "Mariano": {
+      "name": "Mariano",
+      "page": "https://www.tvmaze.com/characters/46120/breaking-bad-mariano",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/526/1316260.jpg"
+    },
+    "Ed": {
+      "name": "Ed",
+      "page": "https://www.tvmaze.com/characters/46147/breaking-bad-ed",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/527/1318079.jpg"
+    },
+    "Ben": {
+      "name": "Ben",
+      "page": "https://www.tvmaze.com/characters/45554/breaking-bad-ben",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/517/1293444.jpg"
+    },
+    "Jake Pinkman": {
+      "name": "Jake Pinkman",
+      "page": "https://www.tvmaze.com/characters/45566/breaking-bad-jake-pinkman",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/517/1293431.jpg"
+    },
+    "Hugo": {
+      "name": "Hugo",
+      "page": "https://www.tvmaze.com/characters/45584/breaking-bad-hugo",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/519/1299432.jpg"
+    }
+  },
+  "better-call-saul": {
+    "Jimmy McGill": {
+      "name": "Jimmy McGill",
+      "page": "https://www.tvmaze.com/characters/86444/better-call-saul-jimmy-mcgill",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/45/113922.jpg"
+    },
+    "Michael \"Mike\" Ehrmantraut": {
+      "name": "Michael \"Mike\" Ehrmantraut",
+      "page": "https://www.tvmaze.com/characters/86445/better-call-saul-michael-mike-ehrmantraut",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/45/113921.jpg"
+    },
+    "Kim Wexler": {
+      "name": "Kim Wexler",
+      "page": "https://www.tvmaze.com/characters/99366/better-call-saul-kim-wexler",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/45/113923.jpg"
+    },
+    "Howard Hamlin": {
+      "name": "Howard Hamlin",
+      "page": "https://www.tvmaze.com/characters/99365/better-call-saul-howard-hamlin",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/45/113925.jpg"
+    },
+    "Ignacio \"Nacho\" Varga": {
+      "name": "Ignacio \"Nacho\" Varga",
+      "page": "https://www.tvmaze.com/characters/99363/better-call-saul-ignacio-nacho-varga",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/107/269600.jpg"
+    },
+    "Gustavo \"Gus\" Fring": {
+      "name": "Gustavo \"Gus\" Fring",
+      "page": "https://www.tvmaze.com/characters/409779/better-call-saul-gustavo-gus-fring",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/107/269599.jpg"
+    },
+    "Chuck McGill": {
+      "name": "Chuck McGill",
+      "page": "https://www.tvmaze.com/characters/99364/better-call-saul-chuck-mcgill",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/45/113924.jpg"
+    },
+    "Eduard \"Lalo\" Salamanca": {
+      "name": "Eduard \"Lalo\" Salamanca",
+      "page": "https://www.tvmaze.com/characters/560288/better-call-saul-eduard-lalo-salamanca",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/418/1046602.jpg"
+    },
+    "Hector Salamanca": {
+      "name": "Hector Salamanca",
+      "page": "https://www.tvmaze.com/characters/259713/better-call-saul-hector-salamanca",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/169/423522.jpg"
+    },
+    "Stacey Ehrmantraut": {
+      "name": "Stacey Ehrmantraut",
+      "page": "https://www.tvmaze.com/characters/252799/better-call-saul-stacey-ehrmantraut",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/249/622616.jpg"
+    },
+    "Tyrus Kitt": {
+      "name": "Tyrus Kitt",
+      "page": "https://www.tvmaze.com/characters/412343/better-call-saul-tyrus-kitt",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/167/418301.jpg"
+    },
+    "Paige Novick": {
+      "name": "Paige Novick",
+      "page": "https://www.tvmaze.com/characters/259690/better-call-saul-paige-novick",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/167/417516.jpg"
+    },
+    "Rick Schweikart": {
+      "name": "Rick Schweikart",
+      "page": "https://www.tvmaze.com/characters/262184/better-call-saul-rick-schweikart",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/167/418299.jpg"
+    },
+    "Joey Dixon": {
+      "name": "Joey Dixon",
+      "page": "https://www.tvmaze.com/characters/100829/better-call-saul-joey-dixon",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/251/628113.jpg"
+    },
+    "Clifford Main": {
+      "name": "Clifford Main",
+      "page": "https://www.tvmaze.com/characters/246488/better-call-saul-clifford-main",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/247/619735.jpg"
+    },
+    "Kevin Wachtell": {
+      "name": "Kevin Wachtell",
+      "page": "https://www.tvmaze.com/characters/259689/better-call-saul-kevin-wachtell",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/164/412338.jpg"
+    },
+    "Juan Bolsa": {
+      "name": "Juan Bolsa",
+      "page": "https://www.tvmaze.com/characters/100116/better-call-saul-juan-bolsa",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/255/637758.jpg"
+    },
+    "DDA Bill Oakley": {
+      "name": "DDA Bill Oakley",
+      "page": "https://www.tvmaze.com/characters/100122/better-call-saul-dda-bill-oakley",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/253/634631.jpg"
+    },
+    "Sound Guy": {
+      "name": "Sound Guy",
+      "page": "https://www.tvmaze.com/characters/100830/better-call-saul-sound-guy",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/251/628110.jpg"
+    },
+    "Manuel Varga": {
+      "name": "Manuel Varga",
+      "page": "https://www.tvmaze.com/characters/249615/better-call-saul-manuel-varga",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/244/610863.jpg"
+    },
+    "Sherry": {
+      "name": "Sherry",
+      "page": "https://www.tvmaze.com/characters/270667/better-call-saul-sherry",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/251/628112.jpg"
+    },
+    "Marco Salamanca": {
+      "name": "Marco Salamanca",
+      "page": "https://www.tvmaze.com/characters/262201/better-call-saul-marco-salamanca",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/168/420407.jpg"
+    },
+    "Leonel Salamanca": {
+      "name": "Leonel Salamanca",
+      "page": "https://www.tvmaze.com/characters/262202/better-call-saul-leonel-salamanca",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/164/412470.jpg"
+    },
+    "Krazy-8": {
+      "name": "Krazy-8",
+      "page": "https://www.tvmaze.com/characters/100117/better-call-saul-krazy-8",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/168/422224.jpg"
+    },
+    "Huell Babineaux": {
+      "name": "Huell Babineaux",
+      "page": "https://www.tvmaze.com/characters/417734/better-call-saul-huell-babineaux",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/167/418298.jpg"
+    },
+    "Viola Goto": {
+      "name": "Viola Goto",
+      "page": "https://www.tvmaze.com/characters/550772/better-call-saul-viola-goto",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/251/628117.jpg"
+    },
+    "Werner Ziegler": {
+      "name": "Werner Ziegler",
+      "page": "https://www.tvmaze.com/characters/554932/better-call-saul-werner-ziegler",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/169/423519.jpg"
+    },
+    "Craig Kettleman": {
+      "name": "Craig Kettleman",
+      "page": "https://www.tvmaze.com/characters/99598/better-call-saul-craig-kettleman",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/8/22325.jpg"
+    },
+    "Betsy Kettleman": {
+      "name": "Betsy Kettleman",
+      "page": "https://www.tvmaze.com/characters/99599/better-call-saul-betsy-kettleman",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/8/22324.jpg"
+    },
+    "Lyle": {
+      "name": "Lyle",
+      "page": "https://www.tvmaze.com/characters/414779/better-call-saul-lyle",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/169/424119.jpg"
+    },
+    "Kai": {
+      "name": "Kai",
+      "page": "https://www.tvmaze.com/characters/556512/better-call-saul-kai",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/167/418300.jpg"
+    },
+    "Amber": {
+      "name": "Amber",
+      "page": "https://www.tvmaze.com/characters/560291/better-call-saul-amber",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/249/622632.jpg"
+    },
+    "Don Eladio": {
+      "name": "Don Eladio",
+      "page": "https://www.tvmaze.com/characters/414777/better-call-saul-don-eladio",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/255/637759.jpg"
+    },
+    "Jo": {
+      "name": "Jo",
+      "page": "https://www.tvmaze.com/characters/702860/better-call-saul-jo",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/249/622633.jpg"
+    },
+    "Tuco Salamanca": {
+      "name": "Tuco Salamanca",
+      "page": "https://www.tvmaze.com/characters/99605/better-call-saul-tuco-salamanca",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/13/33468.jpg"
+    },
+    "Dr. Barry Goodman": {
+      "name": "Dr. Barry Goodman",
+      "page": "https://www.tvmaze.com/characters/412340/better-call-saul-dr-barry-goodman",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/255/637799.jpg"
+    },
+    "Anita": {
+      "name": "Anita",
+      "page": "https://www.tvmaze.com/characters/421088/better-call-saul-anita",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/165/414040.jpg"
+    },
+    "Lydia Rodarte-Quayle": {
+      "name": "Lydia Rodarte-Quayle",
+      "page": "https://www.tvmaze.com/characters/434878/better-call-saul-lydia-rodarte-quayle",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/255/637833.jpg"
+    },
+    "Blingy": {
+      "name": "Blingy",
+      "page": "https://www.tvmaze.com/characters/560290/better-call-saul-blingy",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/168/422223.jpg"
+    },
+    "Sticky": {
+      "name": "Sticky",
+      "page": "https://www.tvmaze.com/characters/702486/better-call-saul-sticky",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/249/622617.jpg"
+    },
+    "Ron": {
+      "name": "Ron",
+      "page": "https://www.tvmaze.com/characters/702487/better-call-saul-ron",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/249/622618.jpg"
+    },
+    "Everett Acker": {
+      "name": "Everett Acker",
+      "page": "https://www.tvmaze.com/characters/704978/better-call-saul-everett-acker",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/255/637796.jpg"
+    },
+    "Detective Tim Roberts": {
+      "name": "Detective Tim Roberts",
+      "page": "https://www.tvmaze.com/characters/711156/better-call-saul-detective-tim-roberts",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/247/619734.jpg"
+    },
+    "ADA Gina Khalil": {
+      "name": "ADA Gina Khalil",
+      "page": "https://www.tvmaze.com/characters/713403/better-call-saul-ada-gina-khalil",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/253/634628.jpg"
+    }
+  },
+  "game-of-thrones": {
+    "Tyrion Lannister": {
+      "name": "Tyrion Lannister",
+      "page": "https://www.tvmaze.com/characters/15604/game-of-thrones-tyrion-lannister",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519071.jpg"
+    },
+    "Jon Snow": {
+      "name": "Jon Snow",
+      "page": "https://www.tvmaze.com/characters/15607/game-of-thrones-jon-snow",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/63/158800.jpg"
+    },
+    "Queen Cersei Lannister": {
+      "name": "Queen Cersei Lannister",
+      "page": "https://www.tvmaze.com/characters/15608/game-of-thrones-queen-cersei-lannister",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519051.jpg"
+    },
+    "Daenerys Targaryen": {
+      "name": "Daenerys Targaryen",
+      "page": "https://www.tvmaze.com/characters/15611/game-of-thrones-daenerys-targaryen",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/567/1418483.jpg"
+    },
+    "Sansa Stark": {
+      "name": "Sansa Stark",
+      "page": "https://www.tvmaze.com/characters/15612/game-of-thrones-sansa-stark",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519103.jpg"
+    },
+    "Arya Stark": {
+      "name": "Arya Stark",
+      "page": "https://www.tvmaze.com/characters/15613/game-of-thrones-arya-stark",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519122.jpg"
+    },
+    "Ser Jaime Lannister": {
+      "name": "Ser Jaime Lannister",
+      "page": "https://www.tvmaze.com/characters/15602/game-of-thrones-ser-jaime-lannister",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/162190.jpg"
+    },
+    "Ser Jorah Mormont": {
+      "name": "Ser Jorah Mormont",
+      "page": "https://www.tvmaze.com/characters/15606/game-of-thrones-ser-jorah-mormont",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/1457.jpg"
+    },
+    "Theon Greyjoy": {
+      "name": "Theon Greyjoy",
+      "page": "https://www.tvmaze.com/characters/15600/game-of-thrones-theon-greyjoy",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519209.jpg"
+    },
+    "Samwell Tarly": {
+      "name": "Samwell Tarly",
+      "page": "https://www.tvmaze.com/characters/15623/game-of-thrones-samwell-tarly",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/591.jpg"
+    },
+    "Lord Varys": {
+      "name": "Lord Varys",
+      "page": "https://www.tvmaze.com/characters/15617/game-of-thrones-lord-varys",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/596.jpg"
+    },
+    "Petyr \"Littlefinger\" Baelish": {
+      "name": "Petyr \"Littlefinger\" Baelish",
+      "page": "https://www.tvmaze.com/characters/15615/game-of-thrones-petyr-littlefinger-baelish",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519223.jpg"
+    },
+    "Brienne of Tarth": {
+      "name": "Brienne of Tarth",
+      "page": "https://www.tvmaze.com/characters/15618/game-of-thrones-brienne-of-tarth",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/593.jpg"
+    },
+    "Davos Seaworth": {
+      "name": "Davos Seaworth",
+      "page": "https://www.tvmaze.com/characters/15625/game-of-thrones-davos-seaworth",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/594.jpg"
+    },
+    "Bran Stark": {
+      "name": "Bran Stark",
+      "page": "https://www.tvmaze.com/characters/15614/game-of-thrones-bran-stark",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/63/158816.jpg"
+    },
+    "Missandei": {
+      "name": "Missandei",
+      "page": "https://www.tvmaze.com/characters/15974/game-of-thrones-missandei",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/611.jpg"
+    },
+    "Sandor Clegane": {
+      "name": "Sandor Clegane",
+      "page": "https://www.tvmaze.com/characters/15603/game-of-thrones-sandor-clegane",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/63/158819.jpg"
+    },
+    "Bronn": {
+      "name": "Bronn",
+      "page": "https://www.tvmaze.com/characters/15621/game-of-thrones-bronn",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/592.jpg"
+    },
+    "Grey Worm": {
+      "name": "Grey Worm",
+      "page": "https://www.tvmaze.com/characters/15997/game-of-thrones-grey-worm",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/172/431759.jpg"
+    },
+    "Tormund Giantsbane": {
+      "name": "Tormund Giantsbane",
+      "page": "https://www.tvmaze.com/characters/15624/game-of-thrones-tormund-giantsbane",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3169.jpg"
+    },
+    "Melisandre": {
+      "name": "Melisandre",
+      "page": "https://www.tvmaze.com/characters/15616/game-of-thrones-melisandre",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519030.jpg"
+    },
+    "Lord Tywin Lannister": {
+      "name": "Lord Tywin Lannister",
+      "page": "https://www.tvmaze.com/characters/15596/game-of-thrones-lord-tywin-lannister",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/602.jpg"
+    },
+    "Margaery Tyrell": {
+      "name": "Margaery Tyrell",
+      "page": "https://www.tvmaze.com/characters/15597/game-of-thrones-margaery-tyrell",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/211/529552.jpg"
+    },
+    "Prince Joffrey Baratheon": {
+      "name": "Prince Joffrey Baratheon",
+      "page": "https://www.tvmaze.com/characters/15605/game-of-thrones-prince-joffrey-baratheon",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519063.jpg"
+    },
+    "Gilly": {
+      "name": "Gilly",
+      "page": "https://www.tvmaze.com/characters/15720/game-of-thrones-gilly",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/192/482446.jpg"
+    },
+    "Lady Catelyn Stark": {
+      "name": "Lady Catelyn Stark",
+      "page": "https://www.tvmaze.com/characters/15610/game-of-thrones-lady-catelyn-stark",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519084.jpg"
+    },
+    "Tommen Baratheon": {
+      "name": "Tommen Baratheon",
+      "page": "https://www.tvmaze.com/characters/15632/game-of-thrones-tommen-baratheon",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/603.jpg"
+    },
+    "Gendry": {
+      "name": "Gendry",
+      "page": "https://www.tvmaze.com/characters/15622/game-of-thrones-gendry",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/589.jpg"
+    },
+    "Stannis Baratheon": {
+      "name": "Stannis Baratheon",
+      "page": "https://www.tvmaze.com/characters/15629/game-of-thrones-stannis-baratheon",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519132.jpg"
+    },
+    "Robb Stark": {
+      "name": "Robb Stark",
+      "page": "https://www.tvmaze.com/characters/15609/game-of-thrones-robb-stark",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/63/158825.jpg"
+    },
+    "Lord Roose Bolton": {
+      "name": "Lord Roose Bolton",
+      "page": "https://www.tvmaze.com/characters/15739/game-of-thrones-lord-roose-bolton",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/609.jpg"
+    },
+    "Daario Naharis": {
+      "name": "Daario Naharis",
+      "page": "https://www.tvmaze.com/characters/16007/game-of-thrones-daario-naharis",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/9/23151.jpg"
+    },
+    "Shae": {
+      "name": "Shae",
+      "page": "https://www.tvmaze.com/characters/15628/game-of-thrones-shae",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/211/529553.jpg"
+    },
+    "Ramsay Snow": {
+      "name": "Ramsay Snow",
+      "page": "https://www.tvmaze.com/characters/15619/game-of-thrones-ramsay-snow",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3331.jpg"
+    },
+    "Jaqen H'ghar": {
+      "name": "Jaqen H'ghar",
+      "page": "https://www.tvmaze.com/characters/15730/game-of-thrones-jaqen-hghar",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/211/529595.jpg"
+    },
+    "Ygritte": {
+      "name": "Ygritte",
+      "page": "https://www.tvmaze.com/characters/15627/game-of-thrones-ygritte",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/211/529550.jpg"
+    },
+    "Ellaria Sand": {
+      "name": "Ellaria Sand",
+      "page": "https://www.tvmaze.com/characters/16022/game-of-thrones-ellaria-sand",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/9/23152.jpg"
+    },
+    "High Sparrow": {
+      "name": "High Sparrow",
+      "page": "https://www.tvmaze.com/characters/105050/game-of-thrones-high-sparrow",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/11/28572.jpg"
+    },
+    "Lord Eddard Stark": {
+      "name": "Lord Eddard Stark",
+      "page": "https://www.tvmaze.com/characters/15601/game-of-thrones-lord-eddard-stark",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519217.jpg"
+    },
+    "Lord Commander Jeor Mormont": {
+      "name": "Lord Commander Jeor Mormont",
+      "page": "https://www.tvmaze.com/characters/15620/game-of-thrones-lord-commander-jeor-mormont",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/211/529534.jpg"
+    },
+    "King Robert Baratheon": {
+      "name": "King Robert Baratheon",
+      "page": "https://www.tvmaze.com/characters/15599/game-of-thrones-king-robert-baratheon",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/598.jpg"
+    },
+    "Viserys Targaryen": {
+      "name": "Viserys Targaryen",
+      "page": "https://www.tvmaze.com/characters/15598/game-of-thrones-viserys-targaryen",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/607/1519213.jpg"
+    },
+    "Podrick Payne": {
+      "name": "Podrick Payne",
+      "page": "https://www.tvmaze.com/characters/15726/game-of-thrones-podrick-payne",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3206.jpg"
+    },
+    "Eddison Tollett": {
+      "name": "Eddison Tollett",
+      "page": "https://www.tvmaze.com/characters/15719/game-of-thrones-eddison-tollett",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/172/431733.jpg"
+    },
+    "Grand Maester Pycelle": {
+      "name": "Grand Maester Pycelle",
+      "page": "https://www.tvmaze.com/characters/15658/game-of-thrones-grand-maester-pycelle",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/211/529537.jpg"
+    },
+    "Hodor": {
+      "name": "Hodor",
+      "page": "https://www.tvmaze.com/characters/15637/game-of-thrones-hodor",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/624.jpg"
+    },
+    "Ser Barristan Selmy": {
+      "name": "Ser Barristan Selmy",
+      "page": "https://www.tvmaze.com/characters/105013/game-of-thrones-ser-barristan-selmy",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/172/431760.jpg"
+    },
+    "Ser Gregor Clegane": {
+      "name": "Ser Gregor Clegane",
+      "page": "https://www.tvmaze.com/characters/15665/game-of-thrones-ser-gregor-clegane",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/129/323463.jpg"
+    },
+    "Grenn": {
+      "name": "Grenn",
+      "page": "https://www.tvmaze.com/characters/15701/game-of-thrones-grenn",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3198.jpg"
+    },
+    "Ser Loras Tyrell": {
+      "name": "Ser Loras Tyrell",
+      "page": "https://www.tvmaze.com/characters/16035/game-of-thrones-ser-loras-tyrell",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3204.jpg"
+    },
+    "Qyburn": {
+      "name": "Qyburn",
+      "page": "https://www.tvmaze.com/characters/15970/game-of-thrones-qyburn",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/45/114683.jpg"
+    },
+    "Alliser Thorne": {
+      "name": "Alliser Thorne",
+      "page": "https://www.tvmaze.com/characters/16023/game-of-thrones-alliser-thorne",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/211/529532.jpg"
+    },
+    "Lady Olenna Tyrell": {
+      "name": "Lady Olenna Tyrell",
+      "page": "https://www.tvmaze.com/characters/16021/game-of-thrones-lady-olenna-tyrell",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3222.jpg"
+    },
+    "Ser Meryn Trant": {
+      "name": "Ser Meryn Trant",
+      "page": "https://www.tvmaze.com/characters/15698/game-of-thrones-ser-meryn-trant",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3216.jpg"
+    },
+    "Olly": {
+      "name": "Olly",
+      "page": "https://www.tvmaze.com/characters/16595/game-of-thrones-olly",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/45/114684.jpg"
+    },
+    "Yara Greyjoy": {
+      "name": "Yara Greyjoy",
+      "page": "https://www.tvmaze.com/characters/15728/game-of-thrones-yara-greyjoy",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/121/304882.jpg"
+    },
+    "Meera Reed": {
+      "name": "Meera Reed",
+      "page": "https://www.tvmaze.com/characters/15976/game-of-thrones-meera-reed",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/605.jpg"
+    },
+    "Rickon Stark": {
+      "name": "Rickon Stark",
+      "page": "https://www.tvmaze.com/characters/15631/game-of-thrones-rickon-stark",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/172/431753.jpg"
+    },
+    "Maester Luwin": {
+      "name": "Maester Luwin",
+      "page": "https://www.tvmaze.com/characters/15634/game-of-thrones-maester-luwin",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/625.jpg"
+    },
+    "Ser Rodrik Cassel": {
+      "name": "Ser Rodrik Cassel",
+      "page": "https://www.tvmaze.com/characters/15638/game-of-thrones-ser-rodrik-cassel",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3210.jpg"
+    },
+    "Lancel Lannister": {
+      "name": "Lancel Lannister",
+      "page": "https://www.tvmaze.com/characters/15655/game-of-thrones-lancel-lannister",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/616.jpg"
+    },
+    "Osha": {
+      "name": "Osha",
+      "page": "https://www.tvmaze.com/characters/49542/game-of-thrones-osha",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/211/529539.jpg"
+    },
+    "Princess Myrcella Baratheon": {
+      "name": "Princess Myrcella Baratheon",
+      "page": "https://www.tvmaze.com/characters/15630/game-of-thrones-princess-myrcella-baratheon",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/189/473782.jpg"
+    },
+    "Ros": {
+      "name": "Ros",
+      "page": "https://www.tvmaze.com/characters/15645/game-of-thrones-ros",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/626.jpg"
+    },
+    "Irri": {
+      "name": "Irri",
+      "page": "https://www.tvmaze.com/characters/15647/game-of-thrones-irri",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/211/529547.jpg"
+    },
+    "Pypar": {
+      "name": "Pypar",
+      "page": "https://www.tvmaze.com/characters/16018/game-of-thrones-pypar",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3212.jpg"
+    },
+    "Lord Mace Tyrell": {
+      "name": "Lord Mace Tyrell",
+      "page": "https://www.tvmaze.com/characters/16036/game-of-thrones-lord-mace-tyrell",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/161468.jpg"
+    },
+    "Lord Janos Slynt": {
+      "name": "Lord Janos Slynt",
+      "page": "https://www.tvmaze.com/characters/16596/game-of-thrones-lord-janos-slynt",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/147/367994.jpg"
+    },
+    "Lord Beric Dondarrion": {
+      "name": "Lord Beric Dondarrion",
+      "page": "https://www.tvmaze.com/characters/49570/game-of-thrones-lord-beric-dondarrion",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/120/302319.jpg"
+    },
+    "Lord Yohn Royce": {
+      "name": "Lord Yohn Royce",
+      "page": "https://www.tvmaze.com/characters/105014/game-of-thrones-lord-yohn-royce",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/124/310830.jpg"
+    },
+    "First Builder Othell Yarwyck": {
+      "name": "First Builder Othell Yarwyck",
+      "page": "https://www.tvmaze.com/characters/276716/game-of-thrones-first-builder-othell-yarwyck",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/189/473790.jpg"
+    },
+    "Hot Pie": {
+      "name": "Hot Pie",
+      "page": "https://www.tvmaze.com/characters/15714/game-of-thrones-hot-pie",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/161469.jpg"
+    },
+    "Rast": {
+      "name": "Rast",
+      "page": "https://www.tvmaze.com/characters/53344/game-of-thrones-rast",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3214.jpg"
+    },
+    "Maester Wolkan": {
+      "name": "Maester Wolkan",
+      "page": "https://www.tvmaze.com/characters/276715/game-of-thrones-maester-wolkan",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/120/302314.jpg"
+    },
+    "Little Sam": {
+      "name": "Little Sam",
+      "page": "https://www.tvmaze.com/characters/292641/game-of-thrones-little-sam",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/120/302261.jpg"
+    },
+    "Doreah": {
+      "name": "Doreah",
+      "page": "https://www.tvmaze.com/characters/15649/game-of-thrones-doreah",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/211/529546.jpg"
+    },
+    "Maester Aemon": {
+      "name": "Maester Aemon",
+      "page": "https://www.tvmaze.com/characters/15660/game-of-thrones-maester-aemon",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/211/529533.jpg"
+    },
+    "Ser Kevan Lannister": {
+      "name": "Ser Kevan Lannister",
+      "page": "https://www.tvmaze.com/characters/15759/game-of-thrones-ser-kevan-lannister",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3172.jpg"
+    },
+    "The Waif": {
+      "name": "The Waif",
+      "page": "https://www.tvmaze.com/characters/105055/game-of-thrones-the-waif",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/172/431749.jpg"
+    },
+    "Qhono": {
+      "name": "Qhono",
+      "page": "https://www.tvmaze.com/characters/276714/game-of-thrones-qhono",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/122/306740.jpg"
+    },
+    "Thoros of Myr": {
+      "name": "Thoros of Myr",
+      "page": "https://www.tvmaze.com/characters/15979/game-of-thrones-thoros-of-myr",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/124/310831.jpg"
+    },
+    "Jojen Reed": {
+      "name": "Jojen Reed",
+      "page": "https://www.tvmaze.com/characters/15981/game-of-thrones-jojen-reed",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3220.jpg"
+    },
+    "Shireen Baratheon": {
+      "name": "Shireen Baratheon",
+      "page": "https://www.tvmaze.com/characters/15998/game-of-thrones-shireen-baratheon",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/607.jpg"
+    },
+    "Selyse Baratheon": {
+      "name": "Selyse Baratheon",
+      "page": "https://www.tvmaze.com/characters/15999/game-of-thrones-selyse-baratheon",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/161470.jpg"
+    },
+    "Wun Weg Wun Dar Wun": {
+      "name": "Wun Weg Wun Dar Wun",
+      "page": "https://www.tvmaze.com/characters/121762/game-of-thrones-wun-weg-wun-dar-wun",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/120/302322.jpg"
+    },
+    "Euron Greyjoy": {
+      "name": "Euron Greyjoy",
+      "page": "https://www.tvmaze.com/characters/279764/game-of-thrones-euron-greyjoy",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/172/431746.jpg"
+    },
+    "Khal Drogo": {
+      "name": "Khal Drogo",
+      "page": "https://www.tvmaze.com/characters/578424/game-of-thrones-khal-drogo",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/177/443552.jpg"
+    },
+    "Robin Arryn": {
+      "name": "Robin Arryn",
+      "page": "https://www.tvmaze.com/characters/15677/game-of-thrones-robin-arryn",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/172/431740.jpg"
+    },
+    "Lord Edmure Tully": {
+      "name": "Lord Edmure Tully",
+      "page": "https://www.tvmaze.com/characters/49569/game-of-thrones-lord-edmure-tully",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/198/495842.jpg"
+    },
+    "Bowen Marsh": {
+      "name": "Bowen Marsh",
+      "page": "https://www.tvmaze.com/characters/105016/game-of-thrones-bowen-marsh",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/211/529587.jpg"
+    },
+    "Tyene Sand": {
+      "name": "Tyene Sand",
+      "page": "https://www.tvmaze.com/characters/105057/game-of-thrones-tyene-sand",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/161478.jpg"
+    },
+    "Lyanna Mormont": {
+      "name": "Lyanna Mormont",
+      "page": "https://www.tvmaze.com/characters/294973/game-of-thrones-lyanna-mormont",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/193/482662.jpg"
+    },
+    "Kovarro": {
+      "name": "Kovarro",
+      "page": "https://www.tvmaze.com/characters/15723/game-of-thrones-kovarro",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/161476.jpg"
+    },
+    "Locke": {
+      "name": "Locke",
+      "page": "https://www.tvmaze.com/characters/15978/game-of-thrones-locke",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/161475.jpg"
+    },
+    "Myranda": {
+      "name": "Myranda",
+      "page": "https://www.tvmaze.com/characters/16003/game-of-thrones-myranda",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/62/156903.jpg"
+    },
+    "Hizdahr zo Loraq": {
+      "name": "Hizdahr zo Loraq",
+      "page": "https://www.tvmaze.com/characters/16060/game-of-thrones-hizdahr-zo-loraq",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/172/431776.jpg"
+    },
+    "Lord Renly Baratheon": {
+      "name": "Lord Renly Baratheon",
+      "page": "https://www.tvmaze.com/characters/49540/game-of-thrones-lord-renly-baratheon",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3170.jpg"
+    },
+    "Obara Sand": {
+      "name": "Obara Sand",
+      "page": "https://www.tvmaze.com/characters/105056/game-of-thrones-obara-sand",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/161481.jpg"
+    },
+    "Nymeria Sand": {
+      "name": "Nymeria Sand",
+      "page": "https://www.tvmaze.com/characters/105058/game-of-thrones-nymeria-sand",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/161477.jpg"
+    },
+    "Septa Unella": {
+      "name": "Septa Unella",
+      "page": "https://www.tvmaze.com/characters/121756/game-of-thrones-septa-unella",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/172/431748.jpg"
+    },
+    "Rakharo": {
+      "name": "Rakharo",
+      "page": "https://www.tvmaze.com/characters/15654/game-of-thrones-rakharo",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/618.jpg"
+    },
+    "Yoren": {
+      "name": "Yoren",
+      "page": "https://www.tvmaze.com/characters/15656/game-of-thrones-yoren",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3348.jpg"
+    },
+    "Marei": {
+      "name": "Marei",
+      "page": "https://www.tvmaze.com/characters/15990/game-of-thrones-marei",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/162185.jpg"
+    },
+    "Olyvar": {
+      "name": "Olyvar",
+      "page": "https://www.tvmaze.com/characters/16000/game-of-thrones-olyvar",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/161485.jpg"
+    },
+    "Prince Oberyn Martell": {
+      "name": "Prince Oberyn Martell",
+      "page": "https://www.tvmaze.com/characters/16024/game-of-thrones-prince-oberyn-martell",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/161483.jpg"
+    },
+    "Ser Brynden \"Blackfish\" Tully": {
+      "name": "Ser Brynden \"Blackfish\" Tully",
+      "page": "https://www.tvmaze.com/characters/49568/game-of-thrones-ser-brynden-blackfish-tully",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/61/154305.jpg"
+    },
+    "The Night King": {
+      "name": "The Night King",
+      "page": "https://www.tvmaze.com/characters/121761/game-of-thrones-the-night-king",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/58/145910.jpg"
+    },
+    "Qotho": {
+      "name": "Qotho",
+      "page": "https://www.tvmaze.com/characters/15633/game-of-thrones-qotho",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3332.jpg"
+    },
+    "Septa Mordane": {
+      "name": "Septa Mordane",
+      "page": "https://www.tvmaze.com/characters/15639/game-of-thrones-septa-mordane",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/186/466756.jpg"
+    },
+    "Lord Walder Frey": {
+      "name": "Lord Walder Frey",
+      "page": "https://www.tvmaze.com/characters/15708/game-of-thrones-lord-walder-frey",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/161467.jpg"
+    },
+    "Dontos Hollard": {
+      "name": "Dontos Hollard",
+      "page": "https://www.tvmaze.com/characters/15724/game-of-thrones-dontos-hollard",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/189/473793.jpg"
+    },
+    "Hand Maid": {
+      "name": "Hand Maid",
+      "page": "https://www.tvmaze.com/characters/15751/game-of-thrones-hand-maid",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/122/306928.jpg"
+    },
+    "Anguy": {
+      "name": "Anguy",
+      "page": "https://www.tvmaze.com/characters/15980/game-of-thrones-anguy",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/189/473794.jpg"
+    },
+    "Orell": {
+      "name": "Orell",
+      "page": "https://www.tvmaze.com/characters/15982/game-of-thrones-orell",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/612.jpg"
+    },
+    "The High Septon": {
+      "name": "The High Septon",
+      "page": "https://www.tvmaze.com/characters/16008/game-of-thrones-the-high-septon",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/161489.jpg"
+    },
+    "Benjen Stark": {
+      "name": "Benjen Stark",
+      "page": "https://www.tvmaze.com/characters/49535/game-of-thrones-benjen-stark",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/2644.jpg"
+    },
+    "Lord Rickard Karstark": {
+      "name": "Lord Rickard Karstark",
+      "page": "https://www.tvmaze.com/characters/49563/game-of-thrones-lord-rickard-karstark",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3173.jpg"
+    },
+    "Lothar Frey": {
+      "name": "Lothar Frey",
+      "page": "https://www.tvmaze.com/characters/49588/game-of-thrones-lothar-frey",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/161480.jpg"
+    },
+    "Talisa Maegyr": {
+      "name": "Talisa Maegyr",
+      "page": "https://www.tvmaze.com/characters/105022/game-of-thrones-talisa-maegyr",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/11/28573.jpg"
+    },
+    "Areo Hotah": {
+      "name": "Areo Hotah",
+      "page": "https://www.tvmaze.com/characters/105037/game-of-thrones-areo-hotah",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/161486.jpg"
+    },
+    "\"Black\" Walder Rivers": {
+      "name": "\"Black\" Walder Rivers",
+      "page": "https://www.tvmaze.com/characters/302458/game-of-thrones-black-walder-rivers",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/162187.jpg"
+    },
+    "Jory Cassel": {
+      "name": "Jory Cassel",
+      "page": "https://www.tvmaze.com/characters/15636/game-of-thrones-jory-cassel",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/211/529530.jpg"
+    },
+    "Xaro Xhoan Daxos": {
+      "name": "Xaro Xhoan Daxos",
+      "page": "https://www.tvmaze.com/characters/15740/game-of-thrones-xaro-xhoan-daxos",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/619.jpg"
+    },
+    "Mance Rayder": {
+      "name": "Mance Rayder",
+      "page": "https://www.tvmaze.com/characters/15971/game-of-thrones-mance-rayder",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/608.jpg"
+    },
+    "Lady Walda Bolton": {
+      "name": "Lady Walda Bolton",
+      "page": "https://www.tvmaze.com/characters/16038/game-of-thrones-lady-walda-bolton",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/172/431773.jpg"
+    },
+    "Lysa Arryn Tully": {
+      "name": "Lysa Arryn Tully",
+      "page": "https://www.tvmaze.com/characters/16124/game-of-thrones-lysa-arryn-tully",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/144/360179.jpg"
+    },
+    "Craster": {
+      "name": "Craster",
+      "page": "https://www.tvmaze.com/characters/49545/game-of-thrones-craster",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/212/530038.jpg"
+    },
+    "Prince Doran Martell": {
+      "name": "Prince Doran Martell",
+      "page": "https://www.tvmaze.com/characters/105036/game-of-thrones-prince-doran-martell",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/172/431731.jpg"
+    },
+    "Trystane Martell": {
+      "name": "Trystane Martell",
+      "page": "https://www.tvmaze.com/characters/105044/game-of-thrones-trystane-martell",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/189/473784.jpg"
+    },
+    "Randyll Tarly": {
+      "name": "Randyll Tarly",
+      "page": "https://www.tvmaze.com/characters/292290/game-of-thrones-randyll-tarly",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/121/304883.jpg"
+    },
+    "Dickon Tarly": {
+      "name": "Dickon Tarly",
+      "page": "https://www.tvmaze.com/characters/292291/game-of-thrones-dickon-tarly",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/123/308855.jpg"
+    },
+    "Lord Robett Glover": {
+      "name": "Lord Robett Glover",
+      "page": "https://www.tvmaze.com/characters/294971/game-of-thrones-lord-robett-glover",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/64/162184.jpg"
+    },
+    "Alys Karstark": {
+      "name": "Alys Karstark",
+      "page": "https://www.tvmaze.com/characters/445499/game-of-thrones-alys-karstark",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/193/482663.jpg"
+    },
+    "Ser Ilyn Payne": {
+      "name": "Ser Ilyn Payne",
+      "page": "https://www.tvmaze.com/characters/15650/game-of-thrones-ser-ilyn-payne",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3343.jpg"
+    },
+    "Royal Steward": {
+      "name": "Royal Steward",
+      "page": "https://www.tvmaze.com/characters/15661/game-of-thrones-royal-steward",
+      "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/3350.jpg"
+    }
+  }
+}

@@ -1,0 +1,209 @@
+[
+  {
+    "id": "marvel-ms-marvel",
+    "name": "Ms. Marvel",
+    "franchise": "Marvel",
+    "section": "Champions",
+    "description": "Kamala Khan is a Jersey City teenager inspired by superheroes who becomes a hero in her own right.",
+    "sourceUrl": "https://www.tvmaze.com/shows/43519/ms-marvel",
+    "directImage": "https://static.tvmaze.com/uploads/images/original_untouched/410/1026292.jpg"
+  },
+  {
+    "id": "marvel-yelena-belova",
+    "name": "Yelena Belova",
+    "franchise": "Marvel",
+    "section": "Black Widows",
+    "description": "A highly trained former Red Room assassin, Yelena builds a life beyond the programme that shaped her.",
+    "sourceUrl": "https://www.tvmaze.com/shows/43102/hawkeye",
+    "directImage": "https://static.tvmaze.com/uploads/images/original_untouched/385/962778.jpg"
+  },
+  {
+    "id": "marvel-ironheart",
+    "name": "Ironheart",
+    "franchise": "Marvel",
+    "section": "Armoured Heroes",
+    "description": "Riri Williams is a gifted young inventor who builds her own advanced powered armour and takes the name Ironheart.",
+    "sourceUrl": "https://www.tvmaze.com/shows/47859/ironheart",
+    "directImage": "https://static.tvmaze.com/uploads/images/original_untouched/575/1437569.jpg"
+  },
+  {
+    "id": "marvel-agatha-harkness",
+    "name": "Agatha Harkness",
+    "franchise": "Marvel",
+    "section": "Mystic Arts",
+    "description": "A powerful and experienced witch, Agatha’s knowledge of magic makes her both mentor and dangerous rival to other spellcasters.",
+    "sourceUrl": "https://www.tvmaze.com/shows/41748/wandavision",
+    "directImage": "https://static.tvmaze.com/uploads/images/original_untouched/292/732148.jpg"
+  },
+  {
+    "id": "marvel-monica-rambeau",
+    "name": "Monica Rambeau",
+    "franchise": "Marvel",
+    "section": "Avengers & Cosmic",
+    "description": "Monica Rambeau becomes an energy-powered hero, using determination and leadership to protect people on Earth and beyond.",
+    "sourceUrl": "https://www.tvmaze.com/shows/41748/wandavision",
+    "directImage": "https://static.tvmaze.com/uploads/images/original_untouched/292/732147.jpg"
+  },
+  {
+    "id": "marvel-echo",
+    "name": "Echo",
+    "franchise": "Marvel",
+    "section": "Street-Level",
+    "description": "Maya Lopez is a deaf martial artist whose exceptional observation and combat skills help her confront a violent criminal past.",
+    "sourceUrl": "https://www.tvmaze.com/shows/43102/hawkeye",
+    "directImage": "https://static.tvmaze.com/uploads/images/original_untouched/383/959477.jpg"
+  },
+  {
+    "id": "marvel-sylvie",
+    "name": "Sylvie",
+    "franchise": "Marvel",
+    "section": "Loki & The TVA",
+    "description": "A fugitive Loki variant, Sylvie uses enchantment and determination to challenge the Time Variance Authority.",
+    "sourceUrl": "https://www.tvmaze.com/shows/41007/loki",
+    "directImage": "https://static.tvmaze.com/uploads/images/original_untouched/332/831013.jpg"
+  },
+  {
+    "id": "marvel-mobius",
+    "name": "Mobius M. Mobius",
+    "franchise": "Marvel",
+    "section": "Loki & The TVA",
+    "description": "A thoughtful Time Variance Authority analyst, Mobius investigates timeline threats and develops an unlikely partnership with Loki.",
+    "sourceUrl": "https://www.tvmaze.com/shows/41007/loki",
+    "directImage": "https://static.tvmaze.com/uploads/images/original_untouched/321/804325.jpg"
+  },
+  {
+    "id": "marvel-us-agent",
+    "name": "U.S. Agent",
+    "franchise": "Marvel",
+    "section": "Avengers Rivals",
+    "description": "John Walker is a decorated soldier who becomes a super-soldier and struggles with the burden of a national heroic symbol.",
+    "sourceUrl": "https://www.tvmaze.com/shows/41749/the-falcon-and-the-winter-soldier",
+    "directImage": "https://static.tvmaze.com/uploads/images/original_untouched/301/753199.jpg"
+  },
+  {
+    "id": "marvel-baron-zemo",
+    "name": "Baron Zemo",
+    "franchise": "Marvel",
+    "section": "Avengers Villains",
+    "description": "Helmut Zemo is a patient strategist whose elaborate schemes aim to undermine superheroes and the power they represent.",
+    "sourceUrl": "https://www.tvmaze.com/shows/41749/the-falcon-and-the-winter-soldier",
+    "directImage": "https://static.tvmaze.com/uploads/images/original_untouched/301/753202.jpg"
+  },
+  {
+    "id": "marvel-sharon-carter",
+    "name": "Sharon Carter",
+    "franchise": "Marvel",
+    "section": "S.H.I.E.L.D.",
+    "description": "A skilled intelligence operative, Sharon Carter has close ties to Captain America and the world of international espionage.",
+    "sourceUrl": "https://www.tvmaze.com/shows/41749/the-falcon-and-the-winter-soldier",
+    "directImage": "https://static.tvmaze.com/uploads/images/original_untouched/301/753203.jpg"
+  },
+  {
+    "id": "marvel-spider-man-miles-morales",
+    "name": "Spider-Man (Miles Morales)",
+    "franchise": "Marvel",
+    "section": "Spider-Verse & Champions",
+    "description": "Miles Morales follows his own path as Spider-Man, combining web-slinging with camouflage and bioelectric venom strikes.",
+    "sourceUrl": "https://mua.fandom.com/wiki/Spider-Man_(Miles_Morales)",
+    "directImage": "https://vignette.wikia.nocookie.net/mua/images/b/b7/Hero_miles-morales.png/revision/latest?cb=20190615001621"
+  },
+  {
+    "id": "marvel-america-chavez",
+    "name": "America Chavez",
+    "franchise": "Marvel",
+    "section": "Young Avengers",
+    "description": "A super-strong young hero, America Chavez opens star-shaped portals that let her travel between dimensions.",
+    "sourceUrl": "https://www.marvel.com/articles/comics/america-chavez-new-comic-series-this-march",
+    "directImage": "https://cdn.marvel.com/content/2x/amerchavezusa2020001_cov.webp"
+  },
+  {
+    "id": "marvel-shuri",
+    "name": "Shuri",
+    "franchise": "Marvel",
+    "section": "Wakanda",
+    "description": "T’Challa’s brilliant sister combines scientific ingenuity with Wakandan tradition and takes up the mantle of Black Panther.",
+    "sourceUrl": "https://www.disney.com.br/novidades/tbtmarvel-conheca-mais-sobre-shuri-a-irma-do-pantera-negra",
+    "directImage": "https://lumiere-a.akamaihd.net/v1/images/au_portrait_tile_bpwf-shuri_m_eed5b348.jpeg?width=800"
+  },
+  {
+    "id": "marvel-mighty-thor-jane-foster",
+    "name": "Mighty Thor (Jane Foster)",
+    "franchise": "Marvel",
+    "section": "Asgard",
+    "description": "Jane Foster proves worthy of Mjolnir and becomes the Mighty Thor, defending others despite the cost to her own health.",
+    "sourceUrl": "https://www.marvel.com/articles/comics/how-did-jane-foster-become-thor-in-the-comics",
+    "directImage": "https://cdn.marvel.com/content/2x/thor_2014_1_2.jpg"
+  },
+  {
+    "id": "marvel-valkyrie",
+    "name": "Valkyrie",
+    "franchise": "Marvel",
+    "section": "Asgard",
+    "description": "A formidable Asgardian warrior, Valkyrie survives tragedy and becomes a protector and leader of her people.",
+    "sourceUrl": "https://www.marvel.com/characters/valkyrie/on-screen/profile",
+    "directImage": "https://cdn.marvel.com/content/2x/090vsp_ons_cut_dsk_01.jpg"
+  },
+  {
+    "id": "dc-green-lantern-john-stewart",
+    "name": "Green Lantern (John Stewart)",
+    "franchise": "DC",
+    "section": "Green Lantern Corps",
+    "description": "John Stewart combines architectural precision and military discipline with a Green Lantern ring’s extraordinary power.",
+    "sourceUrl": "https://www.dc.com/characters/john-stewart",
+    "directImage": "https://static.dc.com/dc/files/default_images/Char_Thumb_JohnStewart_5f33095cd97be0.02227321.jpg"
+  },
+  {
+    "id": "dc-lois-lane",
+    "name": "Lois Lane",
+    "franchise": "DC",
+    "section": "Metropolis",
+    "description": "A fearless Daily Planet reporter, Lois Lane pursues the truth and stands beside Superman through extraordinary challenges.",
+    "sourceUrl": "https://www.dc.com/characters/lois-lane",
+    "directImage": "https://static.dc.com/2025-07/LoisLaneCharPage_profile.jpg"
+  },
+  {
+    "id": "dc-jimmy-olsen",
+    "name": "Jimmy Olsen",
+    "franchise": "DC",
+    "section": "Metropolis",
+    "description": "The Daily Planet’s adventurous young photographer becomes Superman’s trusted friend and an unlikely magnet for strange events.",
+    "sourceUrl": "https://www.dc.com/characters/jimmy-olsen",
+    "directImage": "https://static.dc.com/dc/files/default_images/Char_Thumb_JimmyOlsen_5c4fa2975d66b2.61779975.jpg"
+  },
+  {
+    "id": "dc-james-gordon",
+    "name": "James Gordon",
+    "franchise": "DC",
+    "section": "Gotham City",
+    "description": "Gotham’s principled police commissioner forms a crucial alliance with Batman while fighting corruption within his city.",
+    "sourceUrl": "https://www.dc.com/characters/james-gordon",
+    "directImage": "https://static.dc.com/dc/files/default_images/Char_Thumb_JamesGordon_5c489d36ad5348.63590617.jpg"
+  },
+  {
+    "id": "dc-amanda-waller",
+    "name": "Amanda Waller",
+    "franchise": "DC",
+    "section": "Suicide Squad",
+    "description": "A ruthless government strategist, Amanda Waller directs Task Force X and uses dangerous operatives to achieve national-security goals.",
+    "sourceUrl": "https://www.dc.com/characters/amanda-waller",
+    "directImage": "https://static.dc.com/dc/files/default_images/Char_Thumb_AmandaWaller_5c40df31e06e32.83836467.jpg"
+  },
+  {
+    "id": "dc-peacemaker",
+    "name": "Peacemaker",
+    "franchise": "DC",
+    "section": "Suicide Squad",
+    "description": "Christopher Smith is a heavily armed vigilante whose obsessive pursuit of peace often leads to violent contradictions.",
+    "sourceUrl": "https://www.dc.com/characters/peacemaker",
+    "directImage": "https://static.dc.com/2025-07/Char_Thumb_Peacemaker.jpg"
+  },
+  {
+    "id": "dc-talia-al-ghul",
+    "name": "Talia al Ghul",
+    "franchise": "DC",
+    "section": "League of Assassins",
+    "description": "Ra’s al Ghul’s formidable daughter balances ambition, family loyalty, and a complicated connection to Batman.",
+    "sourceUrl": "https://www.dc.com/characters/talia-al-ghul",
+    "directImage": "https://static.dc.com/dc/files/default_images/Char_Thumb_TaliaAlGhul_609c370c758536.07522458.jpg"
+  }
+]

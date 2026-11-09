@@ -1,0 +1,105 @@
+# API ID or official Databank slug | Name | Section | Original concise description
+1|Luke Skywalker|Rebel Alliance & Jedi|A farmboy from Tatooine becomes a Jedi Knight and a central figure in the struggle against the Galactic Empire.
+4|Darth Vader|Sith & Galactic Empire|Once the Jedi Anakin Skywalker, this formidable Sith Lord serves as the Empire’s feared enforcer.
+5|Leia Organa|Rebel Alliance & Resistance|A courageous leader and skilled diplomat, Leia dedicates her life to resisting tyranny across the galaxy.
+14|Han Solo|Rebel Alliance|The Millennium Falcon’s daring captain is a resourceful smuggler whose loyalty helps turn the tide for the Rebellion.
+10|Obi-Wan Kenobi|Jedi Order|A disciplined Jedi Master, Obi-Wan mentors Anakin and Luke Skywalker while upholding the ideals of the Jedi.
+20|Yoda|Jedi Order|A wise and powerful Jedi Master who trains generations of Jedi in the ways of the Force.
+11|Anakin Skywalker|Jedi Order & Clone Wars|A gifted pilot and Jedi Knight, Anakin is torn between duty, attachment, and a growing fear of loss.
+2|C-3PO|Droids|A protocol droid fluent in millions of forms of communication, C-3PO repeatedly finds himself at the centre of galactic events.
+3|R2-D2|Droids|A brave and resourceful astromech, R2-D2 assists generations of heroes with repairs, navigation, and unlikely rescues.
+13|Chewbacca|Rebel Alliance|Han Solo’s loyal Wookiee copilot is a skilled mechanic and formidable warrior aboard the Millennium Falcon.
+21|Emperor Palpatine|Sith & Galactic Empire|The Sith Lord Darth Sidious manipulates the Republic’s fall and rules the galaxy as Emperor.
+22|Boba Fett|Bounty Hunters|An armoured bounty hunter raised by Jango Fett, Boba becomes one of the galaxy’s most feared trackers.
+25|Lando Calrissian|Rebel Alliance|A charming gambler and pilot, Lando moves from leading Cloud City to fighting for the Rebellion.
+27|Admiral Ackbar|Rebel Alliance|The Mon Calamari commander leads Rebel fleets with strategic discipline and experience.
+28|Mon Mothma|Rebel Alliance & Andor|A senator who opposes Imperial tyranny, Mon Mothma helps unite rebel groups into a larger Alliance.
+12|Grand Moff Tarkin|Galactic Empire|A ruthless Imperial governor, Tarkin commands the Death Star and uses fear to enforce the Emperor’s rule.
+16|Jabba the Hutt|Underworld|A powerful crime lord based on Tatooine, Jabba controls a vast network of smugglers and bounty hunters.
+15|Greedo|Bounty Hunters|A Rodian bounty hunter working for Jabba pursues Han Solo over an unpaid debt.
+18|Wedge Antilles|Rebel Alliance|An exceptional Rebel pilot, Wedge survives both Death Star battles and becomes a respected squadron leader.
+30|Wicket W. Warrick|Ewoks|A curious Ewok scout helps Leia and the Rebels gain allies on the forest moon of Endor.
+31|Nien Nunb|Rebel Alliance|A skilled Sullustan pilot, Nien Nunb flies alongside Lando during the attack on the second Death Star.
+32|Qui-Gon Jinn|Jedi Order|An independent-minded Jedi Master follows the living Force and recognises Anakin Skywalker’s extraordinary potential.
+35|Padmé Amidala|Galactic Republic|Naboo’s courageous queen and later senator works for peace while secretly sharing a life with Anakin Skywalker.
+36|Jar Jar Binks|Galactic Republic|An awkward but well-meaning Gungan becomes an ally of Naboo’s heroes and later a representative in the Senate.
+44|Darth Maul|Sith & Underworld|A relentless former Sith apprentice survives devastating defeat and builds a criminal empire in pursuit of revenge.
+51|Mace Windu|Jedi Order|A senior Jedi Master and formidable duellist, Mace Windu helps lead the Order during the Clone Wars.
+67|Count Dooku|Sith & Separatists|A former Jedi who becomes Darth Tyranus, Dooku leads the Separatists while serving a hidden Sith agenda.
+79|General Grievous|Separatists|A cybernetic military commander leads the Separatist droid armies and collects lightsabers from defeated Jedi.
+69|Jango Fett|Bounty Hunters|A renowned bounty hunter serves as the genetic template for the Republic’s clone army and raises Boba Fett.
+68|Bail Organa|Galactic Republic & Rebellion|Alderaan’s senator quietly supports resistance to the Empire and raises Leia as his daughter.
+shmi-skywalker-lars|Shmi Skywalker|Skywalker Family|Anakin’s loving mother endures slavery on Tatooine and hopes for a better future for her son.
+6|Owen Lars|Skywalker Family|A moisture farmer on Tatooine, Owen raises Luke Skywalker while trying to shield him from galactic conflict.
+7|Beru Lars|Skywalker Family|Beru raises Luke alongside Owen, offering warmth and support during his life on the Lars moisture farm.
+53|Kit Fisto|Jedi Order|A Nautolan Jedi Master known for his skill and calm temperament serves the Republic during the Clone Wars.
+58|Plo Koon|Jedi Order|A Kel Dor Jedi Master and skilled pilot, Plo Koon discovers Ahsoka Tano and mentors clone forces with compassion.
+46|Aayla Secura|Jedi Order|A Twi’lek Jedi general leads Republic troops with agility and courage during the Clone Wars.
+52|Ki-Adi-Mundi|Jedi Order|A Cerean Jedi Master sits on the Council and commands Republic forces during the Clone Wars.
+78|Shaak Ti|Jedi Order|A Togruta Jedi Master helps oversee clone training on Kamino and serves on the Jedi Council.
+64|Luminara Unduli|Jedi Order|A disciplined Mirialan Jedi Master leads Republic forces and trains Barriss Offee.
+65|Barriss Offee|Jedi Order|Luminara Unduli’s Padawan grows disillusioned with the Jedi’s role in the Clone Wars.
+33|Nute Gunray|Separatists|The Trade Federation’s viceroy engineers the blockade of Naboo and becomes a leader of the Separatist movement.
+63|Poggle the Lesser|Separatists|The Geonosian leader oversees battle-droid production and supports the Separatist war machine.
+76|Wat Tambor|Separatists|The Techno Union’s foreman supplies technology and industrial support to the Separatist cause.
+40|Watto|Tatooine|A Toydarian junk dealer on Tatooine owns Anakin and Shmi before Anakin wins his freedom.
+41|Sebulba|Tatooine|An aggressive Dug podracer, Sebulba is Anakin’s principal rival in the Boonta Eve Classic.
+23|IG-88|Bounty Hunters|A lethal assassin droid works as an independent bounty hunter and accepts Imperial contracts.
+24|Bossk|Bounty Hunters|A Trandoshan bounty hunter specialises in tracking dangerous targets and is a long-standing rival of Wookiees.
+45|Bib Fortuna|Underworld|Jabba’s Twi’lek majordomo manages access to the crime lord and pursues influence within his criminal court.
+84|Finn|Resistance|A stormtrooper who rejects the First Order becomes a courageous fighter for the Resistance.
+85|Rey|Resistance & Jedi|A scavenger from Jakku discovers a powerful connection to the Force and searches for her place in the galaxy.
+86|Poe Dameron|Resistance|An exceptional pilot and Resistance commander fights the First Order with confidence and daring.
+87|BB-8|Droids|Poe Dameron’s loyal spherical astromech carries vital information and assists the Resistance.
+88|Captain Phasma|First Order|The imposing chrome-armoured captain commands the First Order’s stormtroopers with ruthless discipline.
+kylo-ren|Kylo Ren|First Order|Ben Solo turns to the dark side and becomes Kylo Ren, struggling with his family’s legacy and his own ambition.
+supreme-leader-snoke|Supreme Leader Snoke|First Order|A mysterious dark-side figure leads the First Order and manipulates Kylo Ren’s training.
+general-hux|General Hux|First Order|Armitage Hux is an ambitious First Order commander whose rivalry with Kylo Ren shapes its leadership.
+maz-kanata|Maz Kanata|Resistance Allies|A centuries-old traveller and tavern keeper offers guidance to those drawn into the galaxy’s conflicts.
+rose-tico|Rose Tico|Resistance|A resourceful Resistance mechanic joins the fight against the First Order after a personal loss.
+ahsoka-tano|Ahsoka Tano|Clone Wars & Ahsoka|Anakin Skywalker’s former apprentice follows her own path in the Force and becomes a vital opponent of Imperial tyranny.
+the-mandalorian|Din Djarin|The Mandalorian|A Mandalorian bounty hunter’s life changes when he chooses to protect the Force-sensitive child Grogu.
+grogu|Grogu|The Mandalorian|A young Force-sensitive survivor forms a close bond with Din Djarin and learns to navigate a dangerous galaxy.
+bo-katan-kryze|Bo-Katan Kryze|Mandalorians|A veteran Mandalorian warrior fights to reclaim her homeworld and unite its divided people.
+the-armorer|The Armorer|Mandalorians|A mysterious smith preserves Mandalorian traditions and forges beskar armour for her covert.
+moff-gideon|Moff Gideon|Imperial Remnant|A calculating former Imperial officer seeks power through advanced weapons and experiments involving Grogu.
+greef-karga|Greef Karga|The Mandalorian|A bounty-hunting guild leader becomes an ally of Din Djarin and works to rebuild Nevarro.
+fennec-shand|Fennec Shand|Bounty Hunters|An elite assassin and sharpshooter becomes Boba Fett’s trusted partner in the galactic underworld.
+ig-11|IG-11|Droids|A bounty-hunting droid is reprogrammed into a protector whose mission changes the lives of Din Djarin and Grogu.
+grand-admiral-thrawn|Grand Admiral Thrawn|Galactic Empire & Rebels|A brilliant Chiss strategist studies his enemies’ culture to outmanoeuvre them as an Imperial commander.
+ezra-bridger|Ezra Bridger|Rebels|A Force-sensitive orphan from Lothal finds a family with the Ghost crew and trains to become a Jedi.
+kanan-jarrus|Kanan Jarrus|Rebels|A Jedi survivor of Order 66 conceals his past until the Ghost crew gives him reason to become a mentor again.
+hera-syndulla|Hera Syndulla|Rebels|An exceptional Twi’lek pilot leads the Ghost crew and becomes an important commander in the Rebellion.
+sabine-wren|Sabine Wren|Rebels & Ahsoka|A Mandalorian warrior and artist uses explosives, technical skill, and creativity to fight the Empire.
+Zeb-Orrelios|Zeb Orrelios|Rebels|A Lasat survivor and former honour guard brings strength and loyalty to the Ghost crew.
+chopper|Chopper|Droids & Rebels|The irritable astromech C1-10P keeps the Ghost running and supports its crew with chaotic ingenuity.
+the-grand-inquisitor|The Grand Inquisitor|Galactic Empire|A former Jedi Temple Guard leads the Inquisitors in hunting Jedi who survived Order 66.
+clone-captain-rex|Captain Rex|Clone Wars|A respected clone commander serves alongside Anakin and Ahsoka while learning to question blind obedience.
+Clone-Commander-Cody|Commander Cody|Clone Wars|A capable clone commander serves closely with Obi-Wan Kenobi during the Republic’s war against the Separatists.
+arc-trooper-fives|Fives|Clone Wars|An independent-minded ARC trooper uncovers a dangerous secret embedded within the Republic’s clone army.
+echo|Echo|Clone Wars & Bad Batch|A clone trooper survives captivity and cybernetic modification before joining Clone Force 99.
+hunter|Hunter|Bad Batch|Clone Force 99’s leader relies on heightened senses and protective instincts to guide his unconventional squad.
+wrecker|Wrecker|Bad Batch|The Bad Batch’s exuberant heavy hitter uses immense strength and explosives to support his brothers.
+tech|Tech|Bad Batch|Clone Force 99’s technical specialist uses sharp analysis and engineering skill to solve dangerous problems.
+crosshair|Crosshair|Bad Batch|An exceptional clone sniper struggles between loyalty to his squad and service to the Empire.
+omega|Omega|Bad Batch|A young clone from Kamino becomes part of Clone Force 99’s found family and learns to survive beyond the laboratory.
+asajj-ventress|Asajj Ventress|Clone Wars|A former Sith assassin and Nightsister seeks her own path after betrayal by Count Dooku.
+cad-bane|Cad Bane|Bounty Hunters|A calculating Duros gunslinger becomes one of the galaxy’s most effective and feared bounty hunters.
+hondo-ohnaka|Hondo Ohnaka|Underworld|A charismatic Weequay pirate shifts between opportunism and unexpected loyalty in his dealings with galactic heroes.
+savage-opress|Savage Opress|Clone Wars|A magically enhanced Nightbrother becomes a dark-side warrior and reunites with his brother Maul.
+mother-talzin|Mother Talzin|Nightsisters|The powerful leader of Dathomir’s Nightsisters uses dark magic to protect her clan and challenge Sith influence.
+duchess-satine-kryze|Satine Kryze|Mandalorians|Mandalore’s pacifist duchess seeks neutrality during the Clone Wars and shares a complicated history with Obi-Wan.
+cassian-andor|Cassian Andor|Andor & Rogue One|A resourceful survivor becomes a committed rebel intelligence operative in the fight against the Empire.
+jyn-erso|Jyn Erso|Rogue One|The daughter of a Death Star scientist joins a desperate mission to steal the Empire’s superweapon plans.
+k-2so-kay-tuesso|K-2SO|Droids & Rogue One|A reprogrammed Imperial security droid supports Cassian Andor with immense strength and blunt observations.
+chirrut-imwe|Chirrut Îmwe|Rogue One|A blind Guardian of the Whills relies on discipline, faith, and martial skill in the fight against Imperial occupation.
+baze-malbus|Baze Malbus|Rogue One|A heavily armed former Guardian of the Whills protects his friend Chirrut and joins the Rogue One mission.
+bodhi-rook|Bodhi Rook|Rogue One|An Imperial cargo pilot defects with crucial information that helps set the Death Star plans mission in motion.
+saw-gerrera|Saw Gerrera|Rebel Partisans|A battle-scarred insurgent fights oppressive regimes through uncompromising and often controversial tactics.
+director-orson-krennic|Orson Krennic|Galactic Empire|An ambitious Imperial director oversees the Death Star project and competes for recognition within the Empire.
+luthen-rael|Luthen Rael|Andor|A covert organiser uses an antiques dealer’s cover to build a dangerous network of resistance against the Empire.
+bix-caleen|Bix Caleen|Andor|A skilled mechanic and salvage dealer on Ferrix becomes deeply entangled in Cassian’s resistance to the Empire.
+dedra-meero|Dedra Meero|Andor & Galactic Empire|An ambitious Imperial Security Bureau supervisor tracks rebel activity through relentless investigation.
+syril-karn|Syril Karn|Andor|A former corporate security officer becomes consumed by his pursuit of Cassian Andor and devotion to Imperial order.
+maarva-andor|Maarva Andor|Andor|Cassian’s adoptive mother is a respected Ferrix resident whose defiance helps inspire local resistance.
+kleya-marki|Kleya Marki|Andor|Luthen Rael’s trusted assistant manages covert rebel contacts behind the front of a Coruscant antiques gallery.

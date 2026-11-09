@@ -1,0 +1,129 @@
+# API ID | Display name | Section | Original concise description
+70|Batman|Gotham City|Bruce Wayne protects Gotham City through detective work, relentless training, and an advanced arsenal of technology.
+644|Superman|Justice League|Raised as Clark Kent, the last son of Krypton uses his extraordinary powers to protect Earth and inspire hope.
+720|Wonder Woman|Justice League|Diana of Themyscira is an Amazon warrior who champions peace, truth, and compassion.
+265|The Flash|Justice League|Barry Allen draws on the Speed Force to become a heroic speedster and defend Central City.
+370|The Joker|Gotham Villains|Gotham’s unpredictable criminal mastermind challenges Batman with theatrical schemes and a taste for chaos.
+309|Harley Quinn|Gotham City|Former psychiatrist Harleen Quinzel becomes an unpredictable antihero known for acrobatics and a rebellious streak.
+38|Aquaman|Justice League|Arthur Curry bridges the surface world and Atlantis, using immense strength and a connection to marine life.
+306|Green Lantern (Hal Jordan)|Green Lantern Corps|Test pilot Hal Jordan wields a power ring that transforms his willpower into solid-light constructs.
+432|Martian Manhunter|Justice League|J’onn J’onzz is a Martian telepath and shapeshifter whose wisdom makes him a core member of the Justice League.
+194|Cyborg|Justice League & Titans|Victor Stone survives a devastating accident through advanced cybernetics and becomes a hero with formidable technological abilities.
+298|Green Arrow|Star City|Oliver Queen is a skilled archer who uses trick arrows and determination to fight injustice in Star City.
+97|Black Canary|Birds of Prey|Dinah Laurel Lance combines expert martial arts with a powerful sonic cry and serves with the Birds of Prey.
+315|Hawkgirl|Justice League|Shayera Hol is a winged Thanagarian warrior who brings fierce combat skills to Earth’s superhero teams.
+156|Shazam|Shazam Family|Young Billy Batson transforms into an adult champion imbued with the powers of mythological heroes by speaking a magic word.
+643|Supergirl|Super Family|Kara Zor-El is Superman’s Kryptonian cousin and a powerful hero forging her own place on Earth.
+641|Superboy|Super Family|Conner Kent is a clone connected to Superman who develops his own heroic identity alongside the Titans and Young Justice.
+635|Steel|Super Family|Engineer John Henry Irons builds an armoured suit and hammer to protect Metropolis in Superman’s spirit.
+524|Power Girl|Justice Society|Kara Zor-L is a Kryptonian survivor from another Earth and a fiercely independent member of the Justice Society.
+396|Krypto|Super Family|Superman’s loyal Kryptonian dog possesses extraordinary powers and joins his family’s adventures.
+69|Batman Beyond|Batman Family|Terry McGinnis becomes the Batman of a future Gotham, wearing an advanced suit under Bruce Wayne’s guidance.
+491|Nightwing|Batman Family|Dick Grayson grows from Batman’s first Robin into an independent hero and leader based in Blüdhaven.
+546|Red Hood|Batman Family|Jason Todd returns from death as a heavily armed vigilante whose methods often clash with Batman’s principles.
+549|Red Robin|Batman Family|Tim Drake is a brilliant young detective who builds on his years as Robin to become Red Robin.
+564|Robin (Damian Wayne)|Batman Family|Bruce Wayne and Talia al Ghul’s son brings assassin training and fierce determination to the role of Robin.
+63|Batgirl (Barbara Gordon)|Batman Family|Barbara Gordon is a resourceful crimefighter and information specialist who also serves heroes as Oracle.
+66|Batgirl (Cassandra Cain)|Batman Family|Raised as an assassin, Cassandra Cain turns her exceptional combat skills toward protecting Gotham.
+68|Spoiler / Batgirl|Batman Family|Stephanie Brown begins as Spoiler, opposing her criminal father, and later takes up roles as Robin and Batgirl.
+73|Batwoman|Batman Family|Kate Kane uses military training and advanced equipment to protect Gotham under her own code.
+334|Huntress|Birds of Prey|Helena Bertinelli is a crossbow-wielding vigilante whose campaign against organised crime brings her into the Birds of Prey.
+17|Alfred Pennyworth|Batman Family|Bruce Wayne’s trusted guardian, butler, and confidant provides vital support to Batman and his extended family.
+58|Azrael|Batman Family|Jean-Paul Valley is a warrior conditioned by a secret religious order who struggles to define his own path.
+165|Catwoman|Gotham City|Selina Kyle is an expert thief and agile antihero whose complicated bond with Batman blurs the line between rivals and allies.
+76|Beast Boy|Titans|Garfield Logan transforms into animals of many kinds and brings humour and heart to the Titans.
+542|Raven|Titans|Rachel Roth is an empath with mystical powers who struggles against the demonic legacy of her father Trigon.
+632|Starfire|Titans|Koriand’r is a Tamaranean princess who flies, projects energy blasts, and finds a family among the Titans.
+266|The Flash (Wally West)|Flash Family|Wally West grows from Kid Flash into a leading speedster, drawing a deep connection to the Speed Force.
+267|Impulse (Bart Allen)|Flash Family|Bart Allen is a speedster from the future whose impulsive nature gradually develops into heroic responsibility.
+263|The Flash (Jay Garrick)|Justice Society|Jay Garrick is the original Flash, a veteran speedster and mentor to later generations of heroes.
+455|Miss Martian|Young Justice|M’gann M’orzz is a Martian shapeshifter and telepath who becomes a valued member of young superhero teams.
+718|Wonder Girl|Young Justice|Cassie Sandsmark is a young powerhouse who follows Wonder Woman’s example and joins Young Justice and the Titans.
+37|Aqualad|Titans|Garth is an Atlantean hero who begins as Aquaman’s young partner and later develops powerful magical abilities.
+545|Arsenal / Red Arrow|Titans|Roy Harper is an expert archer and weapons specialist who grows beyond his early role as Green Arrow’s sidekick.
+142|Bumblebee|Titans|Scientist Karen Beecher uses a suit that enables shrinking, flight, and energy blasts to fight alongside the Titans.
+126|Blue Beetle|Young Heroes|Jaime Reyes bonds with an alien scarab that creates a versatile armoured suit around his body.
+634|Static|Young Heroes|Virgil Hawkins gains electromagnetic powers and protects Dakota City while balancing life as a teenager.
+633|Stargirl|Justice Society|Courtney Whitmore wields the Cosmic Staff and brings youthful optimism to the Justice Society.
+14|Green Lantern (Alan Scott)|Justice Society|Alan Scott channels mystical green energy through a ring and serves as a founding figure of the Justice Society.
+397|Green Lantern (Kyle Rayner)|Green Lantern Corps|Artist Kyle Rayner brings remarkable imagination to his power ring and the cosmic struggles of the Lantern Corps.
+305|Green Lantern (Guy Gardner)|Green Lantern Corps|The outspoken Guy Gardner uses formidable willpower and stubborn courage as one of Earth’s Green Lanterns.
+360|Green Lantern (Jessica Cruz)|Green Lantern Corps|Jessica Cruz overcomes profound fear to become a courageous bearer of a Green Lantern ring.
+600|Green Lantern (Simon Baz)|Green Lantern Corps|Simon Baz becomes an Earth Green Lantern and learns to wield his ring alongside Jessica Cruz.
+388|Kilowog|Green Lantern Corps|A powerful Bolovaxian Green Lantern, Kilowog is known for training new recruits to the Corps.
+3|Abin Sur|Green Lantern Corps|Abin Sur is the alien Green Lantern whose dying act passes his power ring to Hal Jordan.
+224|Doctor Fate|Mystic Heroes|Kent Nelson dons the Helmet of Fate and channels the mystical power of Nabu against supernatural threats.
+730|Zatanna|Mystic Heroes|Zatanna Zatara is a stage magician and real sorceress who commonly casts spells by speaking backwards.
+367|John Constantine|Justice League Dark|A cynical occult detective, Constantine uses cunning and dangerous magic to confront supernatural threats.
+645|Swamp Thing|Justice League Dark|A plant elemental connected to the Green protects the natural world while questioning the identity of Alec Holland.
+212|Deadman|Justice League Dark|The ghost of acrobat Boston Brand possesses the living to pursue justice and investigate supernatural mysteries.
+246|Etrigan|Mystic Heroes|A powerful demon bound to the human Jason Blood, Etrigan fights supernatural battles with brute force and hellfire.
+613|The Spectre|Mystic Heroes|The Spectre is a spirit of divine vengeance bound to a human host and tasked with judging wrongdoing.
+261|Firestorm (Ronnie Raymond)|Justice League|Ronnie Raymond becomes part of the Firestorm Matrix, gaining flight, energy projection, and control over matter.
+260|Firestorm (Jason Rusch)|Justice League|Jason Rusch joins the Firestorm legacy as a brilliant young hero linked to the nuclear-powered Matrix.
+53|The Atom|Justice League|Physicist Ray Palmer uses size-changing technology to explore microscopic worlds and fight threats at any scale.
+240|Elongated Man|Justice League|Ralph Dibny is a detective whose elastic body and sharp mind help him solve unusual crimes.
+520|Plastic Man|Justice League|Former criminal Eel O’Brian gains an extraordinarily flexible body and turns to heroism with irreverent humour.
+28|Animal Man|Justice League|Buddy Baker draws on the abilities of animals and balances superhero adventures with family life.
+699|Vixen|Justice League|Mari McCabe channels animal abilities through the mystical Tantu Totem to protect people and the natural world.
+103|Black Lightning|Outsiders|Jefferson Pierce is an educator and hero who controls electricity and stands up for his community.
+150|Captain Atom|Justice League|Nathaniel Adam becomes a hero with vast energy-manipulation abilities after a dangerous government experiment.
+551|Red Tornado|Justice League|An android with wind-based powers, Red Tornado seeks to understand humanity while serving the Justice League.
+535|The Question|Street-Level Heroes|Vic Sage is an investigative journalist and masked detective who relentlessly searches for hidden truths.
+8|Adam Strange|Cosmic Heroes|Transported to the planet Rann, Adam Strange becomes an interplanetary adventurer with a jetpack and ray gun.
+81|Big Barda|New Gods|An elite warrior from Apokolips, Big Barda escapes its cruelty and becomes a powerful defender of freedom.
+444|Mera|Atlantis|Mera is an Atlantean queen and warrior who manipulates water into powerful constructs.
+413|Lobo|Cosmic Antiheroes|A near-indestructible Czarnian bounty hunter, Lobo crosses the galaxy with a taste for chaos and violence.
+137|Brainiac 5|Legion of Super-Heroes|Querl Dox is a super-intelligent Coluan inventor who helps the Legion protect the distant future.
+407|Lightning Lad|Legion of Super-Heroes|Garth Ranzz controls electricity and is one of the Legion of Super-Heroes’ founding members.
+406|Lightning Lass|Legion of Super-Heroes|Ayla Ranzz is a Legion hero whose powers have included electricity and the ability to reduce objects’ weight.
+516|Phantom Girl|Legion of Super-Heroes|Tinya Wazzo passes through solid matter and serves with the future’s Legion of Super-Heroes.
+676|Triplicate Girl|Legion of Super-Heroes|Luornu Durgo can split into multiple bodies and is an early member of the Legion.
+559|Rip Hunter|Time Masters|Rip Hunter is a time-travelling adventurer who protects history from dangerous interference.
+692|Vibe|Justice League|Cisco Ramon uses vibrational powers that can interact with dimensional barriers and disrupt other energies.
+405|Lex Luthor|Superman Villains|A brilliant and ruthless industrialist, Lex Luthor views Superman as a threat to human ambition and his own supremacy.
+136|Brainiac|Superman Villains|An advanced alien intelligence, Brainiac collects cities and knowledge while endangering the worlds he visits.
+278|General Zod|Superman Villains|A Kryptonian military leader, Zod seeks power and the restoration of Krypton through conquest.
+230|Doomsday|Superman Villains|A brutal, adaptive creature of immense strength, Doomsday is infamous for battling Superman to mutual death.
+93|Bizarro|Superman Rivals|An imperfect duplicate of Superman, Bizarro has reversed logic and a troubled desire to belong.
+445|Metallo|Superman Villains|John Corben becomes a cyborg powered by kryptonite, making him a dangerous opponent for Superman.
+195|Cyborg Superman|Superman Villains|Hank Henshaw becomes a malevolent cybernetic being who impersonates Superman and seeks revenge.
+459|Mister Mxyzptlk|Superman Rivals|A mischievous fifth-dimensional imp bends reality and tests Superman through elaborate games.
+204|Darkseid|New Gods Villains|The tyrant of Apokolips seeks the Anti-Life Equation and absolute control over all free will.
+637|Steppenwolf|New Gods Villains|An Apokoliptian warlord and servant of Darkseid, Steppenwolf leads brutal campaigns of conquest.
+32|Anti-Monitor|Crisis Villains|A cosmic destroyer from the antimatter universe threatens entire realities across the multiverse.
+601|Sinestro|Green Lantern Villains|A former Green Lantern, Thaal Sinestro rules through fear and commands a corps powered by yellow rings.
+95|Black Adam|Shazam Rivals|Teth-Adam wields ancient magical power and fiercely protects Kahndaq through uncompromising methods.
+174|Cheetah|Wonder Woman Villains|Barbara Ann Minerva transforms into a powerful feline adversary and becomes one of Wonder Woman’s fiercest enemies.
+284|Giganta|Wonder Woman Villains|Doris Zuel can grow to enormous size, bringing immense strength to her battles with Wonder Woman.
+105|Black Manta|Aquaman Villains|A ruthless armoured mercenary, Black Manta wages a personal vendetta against Aquaman.
+528|Reverse-Flash|Flash Villains|Eobard Thawne travels through time to torment Barry Allen, using speed powered by the Negative Speed Force.
+731|Zoom|Flash Villains|Hunter Zolomon manipulates his experience of time and believes tragedy will make heroes stronger.
+152|Captain Cold|Flash Rogues|Leonard Snart uses a cold gun and a strict criminal code as a leading member of the Rogues.
+320|Heat Wave|Flash Rogues|Mick Rory is a fire-obsessed criminal whose heat gun makes him a dangerous member of the Rogues.
+294|Gorilla Grodd|Flash Villains|A highly intelligent gorilla with powerful telepathy, Grodd seeks domination over humans and his own kind.
+558|Riddler|Gotham Villains|Edward Nygma leaves riddles and puzzles at his crimes, driven to prove his intellect superior to Batman’s.
+514|Penguin|Gotham Villains|Oswald Cobblepot is a calculating Gotham crime lord known for his umbrella weapons and respectable public front.
+678|Two-Face|Gotham Villains|Former district attorney Harvey Dent becomes a scarred criminal whose decisions are often governed by a coin toss.
+576|Scarecrow|Gotham Villains|Jonathan Crane uses fear toxin and psychological manipulation to turn victims’ nightmares against them.
+60|Bane|Gotham Villains|A calculating strategist with exceptional strength, Bane becomes one of Batman’s most physically and mentally dangerous foes.
+522|Poison Ivy|Gotham Villains|Pamela Isley controls plant life and uses toxins in a fierce campaign to protect nature.
+457|Mister Freeze|Gotham Villains|Victor Fries uses cryogenic technology while pursuing a cure for his gravely ill wife Nora.
+538|Ra’s al Ghul|League of Assassins|The long-lived leader of the League of Assassins seeks to reshape the world through ruthless schemes.
+386|Killer Croc|Gotham Villains|Waylon Jones is a powerful outcast with reptilian features whose life becomes entwined with Gotham’s criminal underworld.
+427|Man-Bat|Gotham Villains|Scientist Kirk Langstrom transforms into a monstrous bat creature after experimenting with a serum.
+461|Victor Zsasz|Gotham Villains|A dangerous Gotham serial killer, Zsasz marks his body to count his victims.
+216|Deathstroke|Titans Villains|Slade Wilson is an enhanced soldier and master mercenary whose assignments frequently bring him into conflict with the Titans.
+214|Deadshot|Suicide Squad|Floyd Lawton is an exceptionally accurate marksman who undertakes dangerous missions with the Suicide Squad.
+557|Rick Flag|Suicide Squad|A disciplined military officer, Rick Flag leads the government’s expendable team of supervillain operatives.
+390|King Shark|Suicide Squad|Nanaue is a powerful shark-like being whose savage instincts complicate his role in the Suicide Squad.
+387|Killer Frost|Villains & Antiheroes|Caitlin Snow gains heat-absorbing powers and an icy form, struggling between survival and heroism.
+242|Enchantress|Suicide Squad|June Moone shares her existence with a powerful magical entity whose influence can turn her into a dangerous threat.
+609|Solomon Grundy|Gotham Villains|A resurrected corpse with immense strength, Solomon Grundy repeatedly returns to trouble Gotham and other heroes.
+20|Amazo|Justice League Villains|Professor Ivo’s android duplicates the powers of superheroes, making it a formidable opponent for the Justice League.
+233|Doctor Manhattan|Watchmen|Physicist Jon Osterman becomes a godlike being who perceives time differently and manipulates matter at a fundamental level.
+569|Rorschach|Watchmen|Walter Kovacs is an uncompromising masked investigator who uncovers a conspiracy involving former costumed heroes.
+508|Ozymandias|Watchmen|Adrian Veidt is a brilliant former hero whose plan for global peace demands a devastating moral compromise.
+657|The Comedian|Watchmen|Edward Blake is a cynical government operative whose violent career exposes the darker side of costumed heroism.
+565|Robin (Carrie Kelley)|Batman Family|Carrie Kelley becomes an older Batman’s determined young partner in The Dark Knight Returns timeline.
+158|Shazam Jr.|Shazam Family|Freddy Freeman shares the Shazam family’s magical power and becomes a hero in his own right.

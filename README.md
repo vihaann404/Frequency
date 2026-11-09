@@ -2,7 +2,20 @@
 
 A retrofuturistic fan app for exploring anime, television, and film characters, collecting favourites, and building independently ranked crossover lists.
 
-The initial catalogue contains **9 franchises and 54 characters**: Bleach, Naruto, Breaking Bad / Better Call Saul, Game of Thrones, Marvel, DC, Star Wars, Lord of the Rings, and Bungo Stray Dogs. Franchise cards use actual published logos and local artwork. The interface is generated from the catalogue, so adding another franchise does not require UI changes.
+The catalogue contains **9 franchises and 960 characters**: Bleach, Naruto, Breaking Bad / Better Call Saul, Game of Thrones, Marvel, DC, Star Wars, Lord of the Rings, and Bungo Stray Dogs. Franchise cards use actual published logos and local artwork. The interface is generated from the catalogue, so adding another franchise does not require UI changes.
+
+
+| Franchise | Characters |
+| --- | ---: |
+| Bleach | 163 |
+| Naruto | 96 |
+| Breaking Bad / Better Call Saul | 57 |
+| Game of Thrones | 108 |
+| Marvel | 196 |
+| DC | 135 |
+| Star Wars | 104 |
+| Lord of the Rings | 56 |
+| Bungo Stray Dogs | 45 |
 
 ## Run locally
 
@@ -38,8 +51,10 @@ Use the URL printed by Wrangler. Local development and built previews do not pub
 
 - A heart belongs to the shared collection. Toggling it updates the character everywhere it appears.
 - Each named list stores its own selected franchise IDs and character order. Any franchise combination is supported.
-- Lists include globally favourited characters from their selected franchises. Newly eligible favourites append to the end. Removing a heart removes that character from every list.
+- Lists start with every character from their selected franchises, regardless of likes. Hearts are independent of list membership and ranking.
 - Moving a character changes only the open list's ranking. Other lists retain their own order.
+- The × button removes a character from that list only. Removed IDs are saved independently for each list; Restore removed can add one or all of them back at the end.
+- Newly added catalogue characters append to relevant existing lists without disturbing custom rankings or restoring excluded characters.
 - Changing a list's franchise scope preserves the relative order of characters that remain eligible.
 - Unknown catalogue IDs are removed when saved data is reconciled. Keep IDs stable when renaming characters or franchises.
 
@@ -53,9 +68,9 @@ Follow [Adding or editing a franchise](docs/ADDING_FRANCHISES.md) for the short 
 
 Important project files:
 
-- `app/page.tsx`: the browsing, favourites, and ranking interface.
+- `components/frequency.tsx`: the browsing, favourites, and ranking interface.
 - `app/globals.css`: responsive synthwave and CRT-inspired styling.
-- `lib/collection.ts`: collection types, reconciliation, favourite toggling, and ordering.
+- `lib/collection.ts`: collection types, reconciliation, independent likes, per-list removal/restoration, and ordering.
 - `data/franchises.json`: the editable franchise and character catalogue.
 - `public/assets/`: downloaded logos, character pictures, cover art, and provenance records.
 - `scripts/validate-catalog.mjs`: catalogue and asset integrity checks.
