@@ -1,0 +1,10 @@
+{
+  "logos": {
+    "bigBang": "https://commons.wikimedia.org/wiki/File:The_Big_Bang_Theory_(Chuck_Lorre_Productions)_official_logo.svg",
+    "youngSheldon": "https://commons.wikimedia.org/wiki/File:Young_Sheldon_logo.svg",
+    "suits": "https://commons.wikimedia.org/wiki/File:Logo_Suits.svg",
+    "harryPotter": "https://commons.wikimedia.org/wiki/File:Harry_Potter_logo.svg"
+  },
+  "showCastData": "TVmaze show and cast APIs; imageSourceUrl recorded on each character",
+  "harryPotterData": "Potter DB REST API; source and image URLs recorded on each character"
+}

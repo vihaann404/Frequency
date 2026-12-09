@@ -39,7 +39,7 @@ Only developers edit the catalog and project asset files. There are no public ca
 
 ## Favourites and saved lists
 
-Hearts are independent global likes. Each named list starts with the complete character rosters of its selected franchises, with its own independent order. A list stores `order` and `excluded` character IDs. Removing a character adds its ID to that list’s exclusions; it never unlikes the character or affects another list. Restoring removes the exclusion and appends the character. Newly added catalogue characters append to relevant lists. Editing scope preserves retained ranks and exclusions.
+Hearts are independent global likes. A named list can start with the complete character rosters of selected franchises, or as an empty custom lineup. Custom lists can add characters individually from across the catalogue. Each list stores its own order and excluded character IDs. Removing a character adds its ID to that list’s exclusions; it never unlikes the character or affects another list. Restoring removes the exclusion and appends the character. Newly added catalogue characters append to franchise-roster lists; custom lineups keep their selected members. Editing scope preserves retained ranks and exclusions.
 
 Existing saved v1 lists migrate automatically: their previous order stays at the front and remaining selected-franchise characters are appended. Likes remain unchanged.
 

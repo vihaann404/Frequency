@@ -1,6 +1,6 @@
-export type Character = { id: string; name: string; image: string; description: string; franchise: string; section?: string; sourceUrl?: string; imageFit?: "cover" | "contain" };
+export type Character = { id: string; name: string; image: string; description: string; franchise: string; section?: string; sourceUrl?: string; imageFit?: "cover" | "contain"; imageSourceUrl?: string };
 export type Franchise = { id: string; name: string; category: string; tagline: string; description: string; accent: string; logo: string; secondaryLogo?: string; cover: string; sourceUrl?: string; characters: Character[] };
-export type FavoriteList = { id: string; name: string; franchises: string[]; order: string[]; excluded?: string[]; createdAt: string };
+export type FavoriteList = { id: string; name: string; franchises: string[]; order: string[]; excluded?: string[]; customCharacters?: boolean; included?: string[]; createdAt: string };
 export type Collection = { version: 1; favorites: string[]; lists: FavoriteList[] };
 export const STORAGE_KEY = "frequency.collection.v1";
 export const emptyCollection = (): Collection => ({ version: 1, favorites: [], lists: [] });
@@ -10,7 +10,9 @@ export function reconcile(data: Collection, catalog: Franchise[]): Collection {
   const favorites = [...new Set(data.favorites)].filter(id => characterFranchises.has(id));
   const lists = data.lists.map(list => {
     const franchises = [...new Set(list.franchises)].filter(id => known.has(id));
-    const roster = catalog.filter(f => franchises.includes(f.id)).flatMap(f => f.characters.map(c => c.id));
+    const roster = list.customCharacters
+      ? [...new Set(list.included || list.order)].filter(id => characterFranchises.has(id))
+      : catalog.filter(f => franchises.includes(f.id)).flatMap(f => f.characters.map(c => c.id));
     const rosterSet = new Set(roster);
     const excluded = [...new Set(list.excluded || [])].filter(id => rosterSet.has(id));
     const removed = new Set(excluded);
@@ -39,6 +41,15 @@ export function removeFromList(state: Collection, listId: string, characterId: s
 }
 export function restoreToList(state: Collection, listId: string, characterId: string | null, catalog: Franchise[]): Collection {
   return reconcile({ ...state, lists: state.lists.map(list => list.id === listId ? { ...list, excluded: characterId === null ? [] : (list.excluded || []).filter(id => id !== characterId) } : list) }, catalog);
+}
+export function addToList(state: Collection, listId: string, characterId: string, catalog: Franchise[]): Collection {
+  const franchise = catalog.find(f => f.characters.some(c => c.id === characterId));
+  if (!franchise) return state;
+  return reconcile({ ...state, lists: state.lists.map(list => {
+    if (list.id !== listId) return list;
+    const included = [...new Set([...(list.included || list.order), characterId])];
+    return { ...list, customCharacters: true, included, franchises: [...new Set([...list.franchises, franchise.id])], excluded: (list.excluded || []).filter(id => id !== characterId), order: [...list.order, characterId] };
+  }) }, catalog);
 }
 export function moveCharacter(order: string[], from: number, to: number): string[] {
   if (from < 0 || from >= order.length || to < 0 || to >= order.length || from === to) return order;

@@ -2,7 +2,7 @@
 
 A retrofuturistic fan app for exploring anime, television, and film characters, collecting favourites, and building independently ranked crossover lists.
 
-The catalogue contains **9 franchises and 960 characters**: Bleach, Naruto, Breaking Bad / Better Call Saul, Game of Thrones, Marvel, DC, Star Wars, Lord of the Rings, and Bungo Stray Dogs. Franchise cards use actual published logos and local artwork. The interface is generated from the catalogue, so adding another franchise does not require UI changes.
+The catalogue contains **12 franchises and 1,029 characters**: Bleach, Naruto, Breaking Bad / Better Call Saul, Game of Thrones, Marvel, DC, Star Wars, Lord of the Rings, Bungo Stray Dogs, The Big Bang Theory / Young Sheldon, Suits, and Harry Potter. Franchise cards use actual published logos and local artwork. The interface is generated from the catalogue, so adding another franchise does not require UI changes.
 
 
 | Franchise | Characters |
@@ -16,6 +16,9 @@ The catalogue contains **9 franchises and 960 characters**: Bleach, Naruto, Brea
 | Star Wars | 104 |
 | Lord of the Rings | 56 |
 | Bungo Stray Dogs | 45 |
+| The Big Bang Theory / Young Sheldon | 20 |
+| Suits | 9 |
+| Harry Potter | 40 |
 
 ## Run locally
 
@@ -51,10 +54,11 @@ Use the URL printed by Wrangler. Local development and built previews do not pub
 
 - A heart belongs to the shared collection. Toggling it updates the character everywhere it appears.
 - Each named list stores its own selected franchise IDs and character order. Any franchise combination is supported.
-- Lists start with every character from their selected franchises, regardless of likes. Hearts are independent of list membership and ranking.
+- A new list can start with every character from selected franchises or as an empty custom lineup. In a custom lineup, **Add characters** searches the complete catalogue across every franchise. Hearts are independent of list membership and ranking.
+- Adding an individual character to a franchise-roster list switches it to a custom lineup; additions do not like the character or change another list.
 - Moving a character changes only the open list's ranking. Other lists retain their own order.
 - The × button removes a character from that list only. Removed IDs are saved independently for each list; Restore removed can add one or all of them back at the end.
-- Newly added catalogue characters append to relevant existing lists without disturbing custom rankings or restoring excluded characters.
+- Newly added catalogue characters append to franchise-roster lists without disturbing custom rankings or restoring excluded characters. Custom lineups keep their chosen members.
 - Changing a list's franchise scope preserves the relative order of characters that remain eligible.
 - Unknown catalogue IDs are removed when saved data is reconciled. Keep IDs stable when renaming characters or franchises.
 
